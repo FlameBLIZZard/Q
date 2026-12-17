@@ -35,7 +35,7 @@ def main() -> None:
         preds = list(pool.map(one, data))
     secs = time.time() - t0
     with open(args.out / f"preds_{args.name}.jsonl", "w", encoding="utf-8") as f:
-        for i, (ex, p) in enumerate(zip(data, preds)):
+        for i, (ex, p) in enumerate(zip(data, preds, strict=True)):
             f.write(
                 json.dumps(
                     {

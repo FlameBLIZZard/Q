@@ -133,10 +133,12 @@ def run_model(
                 "summary": {**res.__dict__, "quiz_acc": res.quiz_acc},
                 "decode_tps_runs": decode,
                 "mmlu": [
-                    {"reply": r, "answer": q["answer"], "ok": ok} for r, q, ok in zip(m_replies, mmlu, m_ok, strict=True)
+                    {"reply": r, "answer": q["answer"], "ok": ok}
+                    for r, q, ok in zip(m_replies, mmlu, m_ok, strict=True)
                 ],
                 "gsm8k": [
-                    {"reply": r, "answer": q["answer"], "ok": ok} for r, q, ok in zip(g_replies, gsm, g_ok, strict=True)
+                    {"reply": r, "answer": q["answer"], "ok": ok}
+                    for r, q, ok in zip(g_replies, gsm, g_ok, strict=True)
                 ],
             },
             indent=1,
