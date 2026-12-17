@@ -1,4 +1,4 @@
-# How Q works: 14 short lessons
+# How Q works: 15 short lessons
 
 Think of this as a course where the project is the textbook. Each lesson covers one piece of Q: **what** it is, **how** it works, **why** it is built that way, and then **Try it yourself**, small exercises to do on your PC with the code open. Most lessons end with **Say it in an interview**, a two-line answer you should be able to give without notes.
 
@@ -11,7 +11,7 @@ winget install Ollama.Ollama      # or the installer from ollama.com
 ollama pull llama3.2:3b
 ollama pull qwen2.5:7b            # for lesson 9
 uv sync --extra pdf
-uv run pytest -q                  # expect: 38 passed, 2 skipped
+uv run pytest -q                  # expect: 44 passed, 2 skipped
 ```
 
 Lessons
@@ -29,7 +29,8 @@ Lessons
 11. Tests without a model (`tests/`)
 12. Packaging and CI (`pyproject.toml`, `uv`, GitHub Actions)
 13. Images on your own GPU (`img.py`, `commands/img.py`)
-14. What is not built yet
+14. Searching a folder with BM25 (`search.py`, `commands/find.py`)
+15. What is not built yet
 
 ---
 
@@ -358,7 +359,7 @@ Interviewers will ask "what stops your agent from deleting my home folder?" Here
 
 ## 11. Tests without a model (`tests/`)
 
-**What:** 40 tests (38 run, 2 skip on Windows without admin rights), run with `uv run pytest`. None needs Ollama or a GPU.
+**What:** 46 tests (44 run, 2 skip on Windows without admin rights), run with `uv run pytest`. None needs Ollama or a GPU.
 
 **How:** the tests *replace* the model with a fake:
 
@@ -419,6 +420,29 @@ Besides the tests, Q was run end to end against a fake Ollama *server* (a tiny H
 
 ---
 
-## 14. What is not built yet
+## 14. Searching a folder with BM25 (`search.py`, `commands/find.py`)
 
-From the guidebook, in order: Milestone 4 (`q find`, folder search), `q sql` (SQL-Sathi as a GGUF through Ollama), Milestone 6 (`q bench`, your unique angle: speed vs accuracy across quantizations, measured on your PC), Milestone 7 (publish to PyPI). Measured so far: `q img` (lesson 13). Every number on your resume must come from your own runs.
+**What:** `q find "attention mask" ~/notes` lists the passages in a folder that best match your words, with the file, the line (or PDF page) and a snippet.
+
+**How:**
+
+1. **Walk the folder** with `os.walk`, skipping hidden folders (`.git`, `.venv`), anything with a `pyvenv.cfg` (a virtual environment) and build output. Pruning matters: the first version used `rglob` and searched 20,445 files inside a virtual environment; pruning brought Q's own folder down to 32 files, indexed in 0.02 s.
+2. **Cut each file into passages** of 120 words that overlap by 30, so a sentence on a boundary is still found. Each passage remembers where it starts.
+3. **Tokenize**: lower-case words, split `read_text` and `readText` into `read text`, drop very common words ("the", "is").
+4. **Score with BM25.** For each query word: *how often it is in this passage* (with diminishing returns, set by `k1`), times *how rare it is across all passages* (idf), with long passages penalised a little (`b`). Add up over the query words.
+
+**Why BM25 first:** it needs no model, no GPU and no extra package, it is fast, and it is the baseline every search system is compared to. Its weakness: it only matches the *same words*. "car" will not find "automobile". Embeddings (vectors that capture meaning) fix that, and hybrid search (BM25 + embeddings) is what PaperPilot uses.
+
+**Try it yourself**
+
+1. `uv run q find "agent loop" .` then `uv run q find "loop of the agent" .`. Same results? Why (hint: stopwords)?
+2. In `search.py`, set `b = 0` and search again. What changes for long files?
+3. Search a folder of your PDFs (needs `uv sync --extra pdf`). Find a question where BM25 fails because you used a synonym.
+
+**Say it in an interview:** "q find is BM25 I wrote myself: overlapping passages, an inverted index of term frequencies, and the BM25 formula with idf and length normalisation. It's the lexical baseline; for meaning-based search you add embeddings and combine the two."
+
+---
+
+## 15. What is not built yet
+
+From the guidebook, in order: `q sql` (SQL-Sathi as a GGUF through Ollama), Milestone 6 (`q bench`, your unique angle: speed vs accuracy across quantizations, measured on your PC), Milestone 7 (publish to PyPI). Built since: `q img` (lesson 13) and `q find` (lesson 14). Every number on your resume must come from your own runs.

@@ -2,9 +2,9 @@
 
 A terminal assistant that chats with local LLMs through [Ollama](https://ollama.com). Everything runs on your own machine: no API keys, no data leaves your PC.
 
-> Status: early (v0.0.1). Streaming chat, one-shot questions about files, saved history, a tool-using agent and local image generation work. Folder search and a quantization benchmark are on the roadmap below.
+> Status: early (v0.0.1). Streaming chat, one-shot questions about files, saved history, a tool-using agent, folder search and local image generation work. A quantization benchmark is on the roadmap below.
 >
-> New to the code? Read [HOW_Q_WORKS.md](HOW_Q_WORKS.md): 14 short lessons, one per piece.
+> New to the code? Read [HOW_Q_WORKS.md](HOW_Q_WORKS.md): 15 short lessons, one per piece.
 
 ## Install (for development)
 
@@ -24,6 +24,7 @@ q chat                           # streaming chat, history saved to ~/.q/history
 q chat -m qwen2.5:7b -t 0.2      # pick a model and temperature
 q ask "explain this" -f notes.md # one-shot question about a text, code or PDF file
 q agent "which file here talks about attention? quote it"   # uses tools, asks before shell commands
+q find "attention mask" ~/notes  # BM25 search over a folder (text, code, PDFs)
 q img "a fox in the snow, watercolour"  # SD-Turbo on your GPU, saves a PNG
 q version
 ```
@@ -86,7 +87,7 @@ uv run ruff check .
 - [x] `q ask` with `-f` for text and PDF files
 - [x] Sandboxed file tools with tests
 - [x] `q agent`: tool-calling loop (read, list, search files; web fetch; shell with confirmation)
-- [ ] `q find`: search a folder (BM25 first, embeddings later)
+- [x] `q find`: search a folder with BM25 (written from scratch, no extra dependencies)
 - [ ] `q sql`: SQL-Sathi as a GGUF through Ollama
 - [x] `q img`: local images with SD-Turbo (optional extra), 0.09 s warm on an RX 7900 XTX
 - [ ] `q bench`: speed vs quiz accuracy across quantizations
