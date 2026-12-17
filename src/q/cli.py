@@ -8,6 +8,7 @@ from q.commands.ask import ask
 from q.commands.chat import chat
 from q.commands.find import find
 from q.commands.img import img
+from q.commands.sql import sql
 
 app = typer.Typer(
     help="Q: chat with local LLMs from your terminal.",
@@ -19,6 +20,7 @@ app.command()(ask)
 app.command()(agent)
 app.command()(img)
 app.command()(find)
+app.command()(sql)
 
 
 @app.command()

@@ -1,4 +1,4 @@
-# How Q works: 15 short lessons
+# How Q works: 16 short lessons
 
 Think of this as a course where the project is the textbook. Each lesson covers one piece of Q: **what** it is, **how** it works, **why** it is built that way, and then **Try it yourself**, small exercises to do on your PC with the code open. Most lessons end with **Say it in an interview**, a two-line answer you should be able to give without notes.
 
@@ -11,7 +11,7 @@ winget install Ollama.Ollama      # or the installer from ollama.com
 ollama pull llama3.2:3b
 ollama pull qwen2.5:7b            # for lesson 9
 uv sync --extra pdf
-uv run pytest -q                  # expect: 44 passed, 2 skipped
+uv run pytest -q                  # expect: 49 passed, 2 skipped
 ```
 
 Lessons
@@ -30,7 +30,8 @@ Lessons
 12. Packaging and CI (`pyproject.toml`, `uv`, GitHub Actions)
 13. Images on your own GPU (`img.py`, `commands/img.py`)
 14. Searching a folder with BM25 (`search.py`, `commands/find.py`)
-15. What is not built yet
+15. Questions to a database: `q sql` and SQL-Sathi as a GGUF (`sql.py`)
+16. What is not built yet
 
 ---
 
@@ -359,7 +360,7 @@ Interviewers will ask "what stops your agent from deleting my home folder?" Here
 
 ## 11. Tests without a model (`tests/`)
 
-**What:** 46 tests (44 run, 2 skip on Windows without admin rights), run with `uv run pytest`. None needs Ollama or a GPU.
+**What:** 51 tests (49 run, 2 skip on Windows without admin rights), run with `uv run pytest`. None needs Ollama or a GPU.
 
 **How:** the tests *replace* the model with a fake:
 
@@ -369,7 +370,7 @@ Interviewers will ask "what stops your agent from deleting my home folder?" Here
 
 **Why fakes:** real model output is random and slow, and CI machines have no GPU. Tests should check *your* logic (history, loop, safety), which is deterministic. Model quality is measured separately, by the benchmark (Milestone 6).
 
-Besides the tests, Q was run end to end against a fake Ollama *server* (a tiny HTTP server speaking Ollama's format) to check that the real `ollama` library, streaming and tool-call parsing all work together. It has **not yet** been run with a real model; that is your first step.
+Besides the tests, Q was run end to end against a fake Ollama *server* (a tiny HTTP server speaking Ollama's format) to check that the real `ollama` library, streaming and tool-call parsing all work together. It has since been run with qwen2.5:7b (see lesson 15).
 
 **Try it yourself**
 
@@ -443,6 +444,42 @@ Besides the tests, Q was run end to end against a fake Ollama *server* (a tiny H
 
 ---
 
-## 15. What is not built yet
+## 15. Questions to a database: `q sql` and SQL-Sathi as a GGUF (`sql.py`)
 
-From the guidebook, in order: `q sql` (SQL-Sathi as a GGUF through Ollama), Milestone 6 (`q bench`, your unique angle: speed vs accuracy across quantizations, measured on your PC), Milestone 7 (publish to PyPI). Built since: `q img` (lesson 13) and `q find` (lesson 14). Every number on your resume must come from your own runs.
+**What:** `q sql "which singers are older than 30?" -d concert.sqlite` writes the SQL with SQL-Sathi (your own fine-tuned 1.5B model), shows it, and runs it.
+
+**How the model got here:**
+
+1. **Merge.** A LoRA adapter is a small add-on. `merge_and_unload()` folds it into the base weights so there is one ordinary model (`sql-sathi/scripts/merge_lora.py`).
+2. **Convert.** llama.cpp's `convert_hf_to_gguf.py` writes that model as one GGUF file: the weights, the tokenizer and the chat template together.
+3. **Quantize.** `llama-quantize` stores weights in fewer bits: Q8_0 (8 bits, 1.65 GB) and Q4_K_M (about 5 bits on average, 0.99 GB, down from 3.1 GB).
+4. **Serve.** The GGUFs are on Hugging Face, and Ollama can pull straight from there: `ollama pull hf.co/AdityaBhoite/sql-sathi-qwen2.5-1.5b-lora:Q4_K_M`.
+
+**How `q sql` works:** read the database's `CREATE TABLE` statements, build exactly the prompt SQL-Sathi was trained on (same system message, same layout), ask at temperature 0, pull the SQL out of the reply, and run it on a connection opened with `mode=ro`. Read-only means a bad or malicious query can never change your data.
+
+**Measured (Spider dev, 1,034 questions, 2026-12-17/18):**
+
+| Build | Size | Execution accuracy |
+|---|---|---|
+| PyTorch bf16 (training repo) | 3.1 GB | 68.6% |
+| GGUF Q8_0 (llama-server) | 1.65 GB | 68.0% |
+| GGUF Q4_K_M (llama-server) | 0.99 GB | 67.0% |
+| **`q sql` end to end (Ollama, Q4_K_M)** | 0.99 GB | **67.0%** in 109 s |
+
+Quantizing to a third of the size cost 1.6 points. The last row is the number to quote: it is the shipped path, scored by `bench/eval_sql.py`.
+
+**First real runs with qwen2.5:7b (lesson 11 said this hadn't happened yet):** `q ask` answered in about 2 to 6 s including model load; `q agent` listed the folder and searched files correctly, but quoted a *comment* about idf instead of the line that computes it, because it answered from the search hit without opening the file. Small models take shortcuts; a system prompt that says "read the file before quoting" is a fix worth trying.
+
+**Try it yourself**
+
+1. Run `q sql` on any `.sqlite` file you have. Try `--no-run` to only see the query.
+2. Ask it to "delete all singers". What does the model write, and what stops it?
+3. Change one word of `SYSTEM` in `sql.py` and rerun `bench/eval_sql.py`. How much does accuracy move?
+
+**Say it in an interview:** "I merged my LoRA, converted it to GGUF with llama.cpp and quantized it. Q4_K_M is a third of the size and lost 1.6 points on Spider. Q's sql command serves it through Ollama, keeps the training prompt byte-for-byte, and opens the database read-only."
+
+---
+
+## 16. What is not built yet
+
+From the guidebook, in order: Milestone 6 (`q bench`, your unique angle: speed vs accuracy across quantizations, measured on your PC), Milestone 7 (publish to PyPI). Built since: `q img` (13), `q find` (14), `q sql` (15). Every number on your resume must come from your own runs.

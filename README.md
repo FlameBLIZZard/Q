@@ -2,9 +2,9 @@
 
 A terminal assistant that chats with local LLMs through [Ollama](https://ollama.com). Everything runs on your own machine: no API keys, no data leaves your PC.
 
-> Status: early (v0.0.1). Streaming chat, one-shot questions about files, saved history, a tool-using agent, folder search and local image generation work. A quantization benchmark is on the roadmap below.
+> Status: early (v0.0.1). Streaming chat, one-shot questions about files, saved history, a tool-using agent, folder search, text-to-SQL and local image generation work. A quantization benchmark is on the roadmap below.
 >
-> New to the code? Read [HOW_Q_WORKS.md](HOW_Q_WORKS.md): 15 short lessons, one per piece.
+> New to the code? Read [HOW_Q_WORKS.md](HOW_Q_WORKS.md): 16 short lessons, one per piece.
 
 ## Install (for development)
 
@@ -24,6 +24,7 @@ q chat                           # streaming chat, history saved to ~/.q/history
 q chat -m qwen2.5:7b -t 0.2      # pick a model and temperature
 q ask "explain this" -f notes.md # one-shot question about a text, code or PDF file
 q agent "which file here talks about attention? quote it"   # uses tools, asks before shell commands
+q sql "top 5 customers by spend" -d shop.db  # SQL-Sathi writes the query, runs it read-only
 q find "attention mask" ~/notes  # BM25 search over a folder (text, code, PDFs)
 q img "a fox in the snow, watercolour"  # SD-Turbo on your GPU, saves a PNG
 q version
@@ -40,6 +41,17 @@ Inside `q chat`:
 | `/exit` | quit |
 
 Set `Q_MODEL` to change the default model.
+
+## Text to SQL (`q sql`)
+
+Uses [SQL-Sathi](https://github.com/FlameBLIZZard/sql-sathi), a Qwen2.5-1.5B LoRA fine-tune, as a GGUF from [Hugging Face](https://huggingface.co/AdityaBhoite/sql-sathi-qwen2.5-1.5b-lora):
+
+```bash
+ollama pull hf.co/AdityaBhoite/sql-sathi-qwen2.5-1.5b-lora:Q4_K_M
+q sql "which singers are older than 30?" -d concert_singer.sqlite
+```
+
+The database is opened read-only. On Spider dev (1,034 questions), `q sql` with the 0.99 GB Q4_K_M build scores **67.0%** execution accuracy end to end, against 68.6% for the full-precision model ([bench/eval_sql.py](bench/eval_sql.py), [results/sql_eval.json](results/sql_eval.json)).
 
 ## Images (`q img`)
 
@@ -88,7 +100,7 @@ uv run ruff check .
 - [x] Sandboxed file tools with tests
 - [x] `q agent`: tool-calling loop (read, list, search files; web fetch; shell with confirmation)
 - [x] `q find`: search a folder with BM25 (written from scratch, no extra dependencies)
-- [ ] `q sql`: SQL-Sathi as a GGUF through Ollama
+- [x] `q sql`: SQL-Sathi as a Q4_K_M GGUF through Ollama, 67.0% execution accuracy on Spider dev
 - [x] `q img`: local images with SD-Turbo (optional extra), 0.09 s warm on an RX 7900 XTX
 - [ ] `q bench`: speed vs quiz accuracy across quantizations
 - [ ] Publish to PyPI
