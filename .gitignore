@@ -8,3 +8,4 @@ q-chat-*.md
 .outputs/
 chat.md
 .venv-gpu/
+bench/pull.log
