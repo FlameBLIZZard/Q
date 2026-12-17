@@ -6,6 +6,7 @@ from q import __version__
 from q.commands.agent import agent
 from q.commands.ask import ask
 from q.commands.chat import chat
+from q.commands.img import img
 
 app = typer.Typer(
     help="Q: chat with local LLMs from your terminal.",
@@ -15,6 +16,7 @@ app = typer.Typer(
 app.command()(chat)
 app.command()(ask)
 app.command()(agent)
+app.command()(img)
 
 
 @app.command()

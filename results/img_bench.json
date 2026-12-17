@@ -1,0 +1,22 @@
+{
+  "what": "SD-Turbo via Diffusers, 1 step, guidance 0, fp16",
+  "model": "stabilityai/sd-turbo",
+  "size": "512x512",
+  "device": "AMD Radeon RX 7900 XTX",
+  "torch": "2.9.1+rocm7.2.1",
+  "cpu": "AMD64 Family 26 Model 68 Stepping 0, AuthenticAMD",
+  "cold_start_s": 13.879,
+  "cold_breakdown_s": {
+    "python_start_to_import": 0.006,
+    "import_and_load_model": 9.624,
+    "first_image": 4.249
+  },
+  "warm_runs": 30,
+  "warm_median_s": 0.0917,
+  "warm_p90_s": 0.0948,
+  "warm_mean_s": 0.0915,
+  "warm_min_s": 0.0845,
+  "warm_max_s": 0.1012,
+  "timing_note": "per image: pipeline call (text encoder, 1 UNet step, VAE decode) with GPU sync; PNG saving excluded",
+  "measured_at": "2026-12-17T21:04:29+05:30"
+}

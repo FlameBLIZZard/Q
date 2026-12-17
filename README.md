@@ -2,9 +2,9 @@
 
 A terminal assistant that chats with local LLMs through [Ollama](https://ollama.com). Everything runs on your own machine: no API keys, no data leaves your PC.
 
-> Status: early (v0.0.1). Streaming chat, one-shot questions about files, saved history and a tool-using agent work. Folder search, local images and a quantization benchmark are on the roadmap below.
+> Status: early (v0.0.1). Streaming chat, one-shot questions about files, saved history, a tool-using agent and local image generation work. Folder search and a quantization benchmark are on the roadmap below.
 >
-> New to the code? Read [HOW_Q_WORKS.md](HOW_Q_WORKS.md): 13 short lessons, one per piece.
+> New to the code? Read [HOW_Q_WORKS.md](HOW_Q_WORKS.md): 14 short lessons, one per piece.
 
 ## Install (for development)
 
@@ -24,6 +24,7 @@ q chat                           # streaming chat, history saved to ~/.q/history
 q chat -m qwen2.5:7b -t 0.2      # pick a model and temperature
 q ask "explain this" -f notes.md # one-shot question about a text, code or PDF file
 q agent "which file here talks about attention? quote it"   # uses tools, asks before shell commands
+q img "a fox in the snow, watercolour"  # SD-Turbo on your GPU, saves a PNG
 q version
 ```
 
@@ -38,6 +39,25 @@ Inside `q chat`:
 | `/exit` | quit |
 
 Set `Q_MODEL` to change the default model.
+
+## Images (`q img`)
+
+Needs the `img` extra and a PyTorch build for your GPU (install the ROCm or CUDA wheel first):
+
+```bash
+uv pip install "q-local[img]"
+q img "a lighthouse at dusk, oil painting" --seed 1
+```
+
+Measured on an RX 7900 XTX (ROCm 7.2.1, PyTorch 2.9.1), SD-Turbo, 1 step, 512x512, fp16 ([bench/bench_img.py](bench/bench_img.py)):
+
+| | Seconds |
+| --- | --- |
+| Warm image, median of 30 | 0.092 |
+| Warm image, p90 | 0.095 |
+| Cold start (new process: imports, load, first image) | 13.9 |
+
+Raw numbers: [results/img_bench.json](results/img_bench.json), [results/img_timings.csv](results/img_timings.csv).
 
 ## How it works
 
@@ -66,8 +86,9 @@ uv run ruff check .
 - [x] `q ask` with `-f` for text and PDF files
 - [x] Sandboxed file tools with tests
 - [x] `q agent`: tool-calling loop (read, list, search files; web fetch; shell with confirmation)
-- [ ] `q index` / `q search`: embed a folder into ChromaDB and search it
-- [ ] `q img`: local images with SD-Turbo (optional extra)
+- [ ] `q find`: search a folder (BM25 first, embeddings later)
+- [ ] `q sql`: SQL-Sathi as a GGUF through Ollama
+- [x] `q img`: local images with SD-Turbo (optional extra), 0.09 s warm on an RX 7900 XTX
 - [ ] `q bench`: speed vs quiz accuracy across quantizations
 - [ ] Publish to PyPI
 

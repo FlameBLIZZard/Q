@@ -1,4 +1,4 @@
-# How Q works: 13 short lessons
+# How Q works: 14 short lessons
 
 Think of this as a course where the project is the textbook. Each lesson covers one piece of Q: **what** it is, **how** it works, **why** it is built that way, and then **Try it yourself**, small exercises to do on your PC with the code open. Most lessons end with **Say it in an interview**, a two-line answer you should be able to give without notes.
 
@@ -11,7 +11,7 @@ winget install Ollama.Ollama      # or the installer from ollama.com
 ollama pull llama3.2:3b
 ollama pull qwen2.5:7b            # for lesson 9
 uv sync --extra pdf
-uv run pytest -q                  # expect: 36 passed
+uv run pytest -q                  # expect: 38 passed, 2 skipped
 ```
 
 Lessons
@@ -28,7 +28,8 @@ Lessons
 10. Safety, honestly
 11. Tests without a model (`tests/`)
 12. Packaging and CI (`pyproject.toml`, `uv`, GitHub Actions)
-13. What is not built yet
+13. Images on your own GPU (`img.py`, `commands/img.py`)
+14. What is not built yet
 
 ---
 
@@ -357,7 +358,7 @@ Interviewers will ask "what stops your agent from deleting my home folder?" Here
 
 ## 11. Tests without a model (`tests/`)
 
-**What:** 36 tests, run with `uv run pytest`. None needs Ollama or a GPU.
+**What:** 40 tests (38 run, 2 skip on Windows without admin rights), run with `uv run pytest`. None needs Ollama or a GPU.
 
 **How:** the tests *replace* the model with a fake:
 
@@ -392,6 +393,32 @@ Besides the tests, Q was run end to end against a fake Ollama *server* (a tiny H
 
 ---
 
-## 13. What is not built yet
+## 13. Images on your own GPU (`img.py`, `commands/img.py`)
 
-From the guidebook, in order: Milestone 4 (`q index` / `q search` with embeddings and ChromaDB), Milestone 5 (`q img` with SD-Turbo), Milestone 6 (`q bench`, your unique angle: speed vs accuracy across quantizations, measured on your PC), Milestone 7 (publish to PyPI). No measured numbers exist yet; every number on your resume must come from your own runs.
+**What:** `q img "a fox in the snow, watercolour"` makes a 512x512 picture with SD-Turbo, on your GPU, and saves it as a PNG named after the prompt.
+
+**How:**
+
+- `img.py` has a `Generator` class. Creating it loads SD-Turbo with Hugging Face Diffusers (`AutoPipelineForText2Image`) in half precision (fp16) and moves it to the GPU. On AMD, PyTorch's ROCm build still calls the GPU `cuda`, so the same code runs on NVIDIA and AMD.
+- `make()` runs the pipeline with **1 step and no guidance** (`num_inference_steps=1, guidance_scale=0.0`). SD-Turbo was distilled to do in one step what Stable Diffusion needs 25 to 50 for. One call = text encoder (prompt to vectors), one UNet step (noise to a picture in latent space), VAE decode (latents to pixels).
+- Torch and Diffusers are imported **inside** `Generator`, not at the top of the file. They take seconds to import and are an optional extra (`q-local[img]`), so `q chat` stays fast and works without them.
+- Timing calls `torch.cuda.synchronize()` before stopping the clock. GPU work is asynchronous: without the sync you would time how long it took to *queue* the work, not to do it.
+
+**Measured on your PC** (`bench/bench_img.py`, RX 7900 XTX, ROCm 7.2.1, 2026-12-17): once the model is loaded, an image takes **0.092 s median, 0.095 s p90** over 30 runs. A fresh process (cold start: imports, loading 2.5 GB of weights, first image) took **13.9 s** the first time; the first image alone was 4.2 s, because AMD's MIOpen compiles kernels on first use. Later one-off runs of `q img` take about 1.6 s for the image plus about 3 s to load, because those kernels are cached. Raw timings are in `results/img_timings.csv`.
+
+**Why it matters:** "under 1 s" is true only for warm runs. Saying "0.09 s once loaded, about 14 s cold" is the honest version, and interviewers like that you know the difference.
+
+**Try it yourself**
+
+1. `.venv-gpu\Scripts\q img "a robot reading in a library" --seed 1` twice. Same seed, same picture. Change the seed.
+2. Try `--steps 4`. Is it better? How much slower? (SD-Turbo is tuned for 1 to 4 steps.)
+3. Run `bench/bench_img.py --runs 10` and compare your median with `results/img_bench.json`.
+4. Read `tests/test_img.py`: how does it test the command with no GPU?
+
+**Say it in an interview:** "q img runs SD-Turbo through Diffusers in fp16. It's distilled for single-step sampling, so on my 7900 XTX it makes a 512 by 512 image in about 90 milliseconds once the model is loaded. Cold start is about 14 seconds, mostly loading weights and compiling GPU kernels."
+
+---
+
+## 14. What is not built yet
+
+From the guidebook, in order: Milestone 4 (`q find`, folder search), `q sql` (SQL-Sathi as a GGUF through Ollama), Milestone 6 (`q bench`, your unique angle: speed vs accuracy across quantizations, measured on your PC), Milestone 7 (publish to PyPI). Measured so far: `q img` (lesson 13). Every number on your resume must come from your own runs.

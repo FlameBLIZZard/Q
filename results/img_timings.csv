@@ -1,0 +1,35 @@
+i,phase,prompt,seconds
+0,first,"a red fox in fresh snow, watercolour",4.2490395000004355
+1,warmup,"a lighthouse on a cliff at sunset, oil painting",0.10036609999951907
+2,warmup,"a bowl of ramen, studio photo",0.08531409999886819
+3,warmup,"a robot reading a book in a library, digital art",0.08675679999942076
+4,warm,"a red fox in fresh snow, watercolour",0.08728080000037153
+5,warm,"a lighthouse on a cliff at sunset, oil painting",0.09190160000071046
+6,warm,"a bowl of ramen, studio photo",0.09446570000000065
+7,warm,"a robot reading a book in a library, digital art",0.09351470000001427
+8,warm,"a mountain lake at dawn, photo",0.09336759999860078
+9,warm,"an astronaut riding a bicycle, comic style",0.10119839999970281
+10,warm,"a red fox in fresh snow, watercolour",0.09703020000051765
+11,warm,"a lighthouse on a cliff at sunset, oil painting",0.08766890000151761
+12,warm,"a bowl of ramen, studio photo",0.09075950000078592
+13,warm,"a robot reading a book in a library, digital art",0.09456700000009732
+14,warm,"a mountain lake at dawn, photo",0.09167499999966822
+15,warm,"an astronaut riding a bicycle, comic style",0.09131689999958326
+16,warm,"a red fox in fresh snow, watercolour",0.09288209999976971
+17,warm,"a lighthouse on a cliff at sunset, oil painting",0.08956829999988258
+18,warm,"a bowl of ramen, studio photo",0.09230220000063127
+19,warm,"a robot reading a book in a library, digital art",0.09131779999916034
+20,warm,"a mountain lake at dawn, photo",0.09244220000073256
+21,warm,"an astronaut riding a bicycle, comic style",0.09184559999994235
+22,warm,"a red fox in fresh snow, watercolour",0.09173329999975977
+23,warm,"a lighthouse on a cliff at sunset, oil painting",0.08874130000003788
+24,warm,"a bowl of ramen, studio photo",0.09288670000023558
+25,warm,"a robot reading a book in a library, digital art",0.09213149999959569
+26,warm,"a mountain lake at dawn, photo",0.09090819999983069
+27,warm,"an astronaut riding a bicycle, comic style",0.09154920000037237
+28,warm,"a red fox in fresh snow, watercolour",0.09070550000069488
+29,warm,"a lighthouse on a cliff at sunset, oil painting",0.09640810000018973
+30,warm,"a bowl of ramen, studio photo",0.08451869999953487
+31,warm,"a robot reading a book in a library, digital art",0.08658130000003439
+32,warm,"a mountain lake at dawn, photo",0.08625240000037593
+33,warm,"an astronaut riding a bicycle, comic style",0.08707300000060059
