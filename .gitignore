@@ -9,3 +9,4 @@ q-chat-*.md
 chat.md
 .venv-gpu/
 bench/pull.log
+results/bench_smoke/

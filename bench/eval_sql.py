@@ -36,10 +36,28 @@ def main() -> None:
     secs = time.time() - t0
     with open(args.out / f"preds_{args.name}.jsonl", "w", encoding="utf-8") as f:
         for i, (ex, p) in enumerate(zip(data, preds)):
-            f.write(json.dumps({"i": i, "db_id": ex["db_id"], "question": ex["question"],
-                                "gold": ex["query"], "reply": p, "pred": p}, ensure_ascii=False) + "\n")
-    meta = {"name": args.name, "runtime": "Ollama via q sql", "model": args.model, "n": len(data),
-            "seconds": round(secs, 1), "parallel_requests": args.workers}
+            f.write(
+                json.dumps(
+                    {
+                        "i": i,
+                        "db_id": ex["db_id"],
+                        "question": ex["question"],
+                        "gold": ex["query"],
+                        "reply": p,
+                        "pred": p,
+                    },
+                    ensure_ascii=False,
+                )
+                + "\n"
+            )
+    meta = {
+        "name": args.name,
+        "runtime": "Ollama via q sql",
+        "model": args.model,
+        "n": len(data),
+        "seconds": round(secs, 1),
+        "parallel_requests": args.workers,
+    }
     (args.out / f"preds_{args.name}.meta.json").write_text(json.dumps(meta, indent=2))
     print(json.dumps(meta), flush=True)
 

@@ -5,6 +5,7 @@ import typer
 from q import __version__
 from q.commands.agent import agent
 from q.commands.ask import ask
+from q.commands.bench import bench
 from q.commands.chat import chat
 from q.commands.find import find
 from q.commands.img import img
@@ -21,6 +22,7 @@ app.command()(agent)
 app.command()(img)
 app.command()(find)
 app.command()(sql)
+app.command()(bench)
 
 
 @app.command()
