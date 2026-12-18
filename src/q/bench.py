@@ -90,6 +90,17 @@ def _chat(model: str, prompt: str, num_predict: int) -> dict:
     )
 
 
+def _answer(model: str, prompt: str, num_predict: int) -> str:
+    """A quiz reply. If Ollama stops the model (for example "token repeat limit reached" when it loops),
+    the question counts as wrong instead of ending the whole run."""
+    try:
+        return _chat(model, prompt, num_predict)["message"]["content"]
+    except ollama.ResponseError as err:
+        if err.status_code == 404:
+            raise
+        return f"[error] {err.error}"
+
+
 def run_model(
     model: str, data_dir: Path, out_dir: Path, workers: int = 4, limit: int | None = None
 ) -> ModelResult:
@@ -109,8 +120,8 @@ def run_model(
     ]
 
     with ThreadPoolExecutor(workers) as pool:
-        m_replies = list(pool.map(lambda q: _chat(model, mmlu_prompt(q), 8)["message"]["content"], mmlu))
-        g_replies = list(pool.map(lambda q: _chat(model, gsm_prompt(q), 512)["message"]["content"], gsm))
+        m_replies = list(pool.map(lambda q: _answer(model, mmlu_prompt(q), 8), mmlu))
+        g_replies = list(pool.map(lambda q: _answer(model, gsm_prompt(q), 512), gsm))
     m_ok = [parse_letter(r) == q["answer"] for r, q in zip(m_replies, mmlu, strict=True)]
     g_ok = [parse_number(r) == q["answer"] for r, q in zip(g_replies, gsm, strict=True)]
     ollama.generate(model=model, prompt="", keep_alive=0)  # free the GPU for the next model
@@ -132,6 +143,7 @@ def run_model(
             {
                 "summary": {**res.__dict__, "quiz_acc": res.quiz_acc},
                 "decode_tps_runs": decode,
+                "aborted_replies": sum(r.startswith("[error]") for r in m_replies + g_replies),
                 "mmlu": [
                     {"reply": r, "answer": q["answer"], "ok": ok}
                     for r, q, ok in zip(m_replies, mmlu, m_ok, strict=True)
