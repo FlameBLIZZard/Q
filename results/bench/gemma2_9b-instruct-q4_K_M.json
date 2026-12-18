@@ -1,0 +1,3774 @@
+{
+ "summary": {
+  "model": "gemma2:9b-instruct-q4_K_M",
+  "mmlu_acc": 0.726,
+  "gsm8k_acc": 0.896,
+  "decode_tps": 99.2690646387245,
+  "prompt_tps": 580.5385611575045,
+  "load_s": 11.22454,
+  "size_gb": 5.761067555,
+  "seconds": 473.2757692337036,
+  "quiz_acc": 0.8109999999999999
+ },
+ "decode_tps_runs": [
+  98.96512172215147,
+  100.15369577702153,
+  99.57254675037375,
+  98.96287436874783,
+  99.2690646387245
+ ],
+ "mmlu": [
+  {
+   "reply": "C",
+   "answer": "C",
+   "ok": true
+  },
+  {
+   "reply": "A",
+   "answer": "A",
+   "ok": true
+  },
+  {
+   "reply": "D.  \n",
+   "answer": "D",
+   "ok": true
+  },
+  {
+   "reply": "C \n",
+   "answer": "C",
+   "ok": true
+  },
+  {
+   "reply": "B",
+   "answer": "B",
+   "ok": true
+  },
+  {
+   "reply": "A \n",
+   "answer": "B",
+   "ok": false
+  },
+  {
+   "reply": "C \n",
+   "answer": "D",
+   "ok": false
+  },
+  {
+   "reply": "C",
+   "answer": "C",
+   "ok": true
+  },
+  {
+   "reply": "B",
+   "answer": "B",
+   "ok": true
+  },
+  {
+   "reply": "A \n",
+   "answer": "A",
+   "ok": true
+  },
+  {
+   "reply": "C",
+   "answer": "C",
+   "ok": true
+  },
+  {
+   "reply": "D",
+   "answer": "D",
+   "ok": true
+  },
+  {
+   "reply": "B \n",
+   "answer": "D",
+   "ok": false
+  },
+  {
+   "reply": "A",
+   "answer": "A",
+   "ok": true
+  },
+  {
+   "reply": "D",
+   "answer": "D",
+   "ok": true
+  },
+  {
+   "reply": "A \n",
+   "answer": "A",
+   "ok": true
+  },
+  {
+   "reply": "A \n",
+   "answer": "A",
+   "ok": true
+  },
+  {
+   "reply": "B",
+   "answer": "B",
+   "ok": true
+  },
+  {
+   "reply": "D \n",
+   "answer": "A",
+   "ok": false
+  },
+  {
+   "reply": "D",
+   "answer": "D",
+   "ok": true
+  },
+  {
+   "reply": "D \n",
+   "answer": "A",
+   "ok": false
+  },
+  {
+   "reply": "C \n",
+   "answer": "C",
+   "ok": true
+  },
+  {
+   "reply": "A",
+   "answer": "B",
+   "ok": false
+  },
+  {
+   "reply": "C",
+   "answer": "C",
+   "ok": true
+  },
+  {
+   "reply": "D \n",
+   "answer": "A",
+   "ok": false
+  },
+  {
+   "reply": "C",
+   "answer": "C",
+   "ok": true
+  },
+  {
+   "reply": "C \n",
+   "answer": "D",
+   "ok": false
+  },
+  {
+   "reply": "D \n",
+   "answer": "C",
+   "ok": false
+  },
+  {
+   "reply": "C \n",
+   "answer": "D",
+   "ok": false
+  },
+  {
+   "reply": "D",
+   "answer": "D",
+   "ok": true
+  },
+  {
+   "reply": "D",
+   "answer": "D",
+   "ok": true
+  },
+  {
+   "reply": "B \n",
+   "answer": "B",
+   "ok": true
+  },
+  {
+   "reply": "B.  \n",
+   "answer": "A",
+   "ok": false
+  },
+  {
+   "reply": "C",
+   "answer": "C",
+   "ok": true
+  },
+  {
+   "reply": "B \n",
+   "answer": "C",
+   "ok": false
+  },
+  {
+   "reply": "C",
+   "answer": "C",
+   "ok": true
+  },
+  {
+   "reply": "D \n",
+   "answer": "D",
+   "ok": true
+  },
+  {
+   "reply": "D",
+   "answer": "D",
+   "ok": true
+  },
+  {
+   "reply": "C",
+   "answer": "C",
+   "ok": true
+  },
+  {
+   "reply": "B \n",
+   "answer": "C",
+   "ok": false
+  },
+  {
+   "reply": "C",
+   "answer": "C",
+   "ok": true
+  },
+  {
+   "reply": "D \n",
+   "answer": "D",
+   "ok": true
+  },
+  {
+   "reply": "C \n",
+   "answer": "C",
+   "ok": true
+  },
+  {
+   "reply": "C \n",
+   "answer": "A",
+   "ok": false
+  },
+  {
+   "reply": "C",
+   "answer": "C",
+   "ok": true
+  },
+  {
+   "reply": "B \n",
+   "answer": "D",
+   "ok": false
+  },
+  {
+   "reply": "C",
+   "answer": "A",
+   "ok": false
+  },
+  {
+   "reply": "D",
+   "answer": "D",
+   "ok": true
+  },
+  {
+   "reply": "D \n",
+   "answer": "D",
+   "ok": true
+  },
+  {
+   "reply": "C",
+   "answer": "D",
+   "ok": false
+  },
+  {
+   "reply": "B",
+   "answer": "B",
+   "ok": true
+  },
+  {
+   "reply": "D \n",
+   "answer": "C",
+   "ok": false
+  },
+  {
+   "reply": "D \n",
+   "answer": "D",
+   "ok": true
+  },
+  {
+   "reply": "C \n",
+   "answer": "D",
+   "ok": false
+  },
+  {
+   "reply": "C \n",
+   "answer": "C",
+   "ok": true
+  },
+  {
+   "reply": "C \n",
+   "answer": "D",
+   "ok": false
+  },
+  {
+   "reply": "A",
+   "answer": "A",
+   "ok": true
+  },
+  {
+   "reply": "B \n",
+   "answer": "B",
+   "ok": true
+  },
+  {
+   "reply": "D \n",
+   "answer": "B",
+   "ok": false
+  },
+  {
+   "reply": "B \n",
+   "answer": "A",
+   "ok": false
+  },
+  {
+   "reply": "B \n",
+   "answer": "B",
+   "ok": true
+  },
+  {
+   "reply": "A \n",
+   "answer": "A",
+   "ok": true
+  },
+  {
+   "reply": "C",
+   "answer": "C",
+   "ok": true
+  },
+  {
+   "reply": "B \n",
+   "answer": "B",
+   "ok": true
+  },
+  {
+   "reply": "B \n",
+   "answer": "B",
+   "ok": true
+  },
+  {
+   "reply": "B \n",
+   "answer": "B",
+   "ok": true
+  },
+  {
+   "reply": "B \n",
+   "answer": "D",
+   "ok": false
+  },
+  {
+   "reply": "B \n",
+   "answer": "B",
+   "ok": true
+  },
+  {
+   "reply": "C",
+   "answer": "C",
+   "ok": true
+  },
+  {
+   "reply": "B \n",
+   "answer": "D",
+   "ok": false
+  },
+  {
+   "reply": "D",
+   "answer": "D",
+   "ok": true
+  },
+  {
+   "reply": "B \n",
+   "answer": "B",
+   "ok": true
+  },
+  {
+   "reply": "A",
+   "answer": "A",
+   "ok": true
+  },
+  {
+   "reply": "C",
+   "answer": "C",
+   "ok": true
+  },
+  {
+   "reply": "A",
+   "answer": "A",
+   "ok": true
+  },
+  {
+   "reply": "B",
+   "answer": "C",
+   "ok": false
+  },
+  {
+   "reply": "A \n",
+   "answer": "C",
+   "ok": false
+  },
+  {
+   "reply": "C",
+   "answer": "C",
+   "ok": true
+  },
+  {
+   "reply": "C \n",
+   "answer": "D",
+   "ok": false
+  },
+  {
+   "reply": "C",
+   "answer": "C",
+   "ok": true
+  },
+  {
+   "reply": "C",
+   "answer": "C",
+   "ok": true
+  },
+  {
+   "reply": "A",
+   "answer": "A",
+   "ok": true
+  },
+  {
+   "reply": "B \n",
+   "answer": "A",
+   "ok": false
+  },
+  {
+   "reply": "A",
+   "answer": "A",
+   "ok": true
+  },
+  {
+   "reply": "B \n",
+   "answer": "B",
+   "ok": true
+  },
+  {
+   "reply": "C",
+   "answer": "B",
+   "ok": false
+  },
+  {
+   "reply": "A \n",
+   "answer": "A",
+   "ok": true
+  },
+  {
+   "reply": "B \n",
+   "answer": "B",
+   "ok": true
+  },
+  {
+   "reply": "D \n",
+   "answer": "D",
+   "ok": true
+  },
+  {
+   "reply": "A \n",
+   "answer": "B",
+   "ok": false
+  },
+  {
+   "reply": "C",
+   "answer": "C",
+   "ok": true
+  },
+  {
+   "reply": "C",
+   "answer": "B",
+   "ok": false
+  },
+  {
+   "reply": "B",
+   "answer": "B",
+   "ok": true
+  },
+  {
+   "reply": "C",
+   "answer": "C",
+   "ok": true
+  },
+  {
+   "reply": "B",
+   "answer": "B",
+   "ok": true
+  },
+  {
+   "reply": "C",
+   "answer": "A",
+   "ok": false
+  },
+  {
+   "reply": "C",
+   "answer": "C",
+   "ok": true
+  },
+  {
+   "reply": "B \n",
+   "answer": "B",
+   "ok": true
+  },
+  {
+   "reply": "B.  \n",
+   "answer": "B",
+   "ok": true
+  },
+  {
+   "reply": "A \n",
+   "answer": "A",
+   "ok": true
+  },
+  {
+   "reply": "D \n",
+   "answer": "D",
+   "ok": true
+  },
+  {
+   "reply": "C",
+   "answer": "D",
+   "ok": false
+  },
+  {
+   "reply": "A",
+   "answer": "A",
+   "ok": true
+  },
+  {
+   "reply": "B",
+   "answer": "C",
+   "ok": false
+  },
+  {
+   "reply": "A \n",
+   "answer": "A",
+   "ok": true
+  },
+  {
+   "reply": "A \n",
+   "answer": "A",
+   "ok": true
+  },
+  {
+   "reply": "A.  \n",
+   "answer": "A",
+   "ok": true
+  },
+  {
+   "reply": "C",
+   "answer": "C",
+   "ok": true
+  },
+  {
+   "reply": "C",
+   "answer": "C",
+   "ok": true
+  },
+  {
+   "reply": "D \n",
+   "answer": "D",
+   "ok": true
+  },
+  {
+   "reply": "A \n",
+   "answer": "A",
+   "ok": true
+  },
+  {
+   "reply": "D \n",
+   "answer": "D",
+   "ok": true
+  },
+  {
+   "reply": "B \n",
+   "answer": "D",
+   "ok": false
+  },
+  {
+   "reply": "C",
+   "answer": "D",
+   "ok": false
+  },
+  {
+   "reply": "A \n",
+   "answer": "B",
+   "ok": false
+  },
+  {
+   "reply": "A \n",
+   "answer": "A",
+   "ok": true
+  },
+  {
+   "reply": "D \n",
+   "answer": "D",
+   "ok": true
+  },
+  {
+   "reply": "A \n",
+   "answer": "B",
+   "ok": false
+  },
+  {
+   "reply": "A \n",
+   "answer": "C",
+   "ok": false
+  },
+  {
+   "reply": "B \n",
+   "answer": "C",
+   "ok": false
+  },
+  {
+   "reply": "C \n",
+   "answer": "D",
+   "ok": false
+  },
+  {
+   "reply": "A",
+   "answer": "A",
+   "ok": true
+  },
+  {
+   "reply": "A",
+   "answer": "A",
+   "ok": true
+  },
+  {
+   "reply": "B \n",
+   "answer": "D",
+   "ok": false
+  },
+  {
+   "reply": "B \n",
+   "answer": "B",
+   "ok": true
+  },
+  {
+   "reply": "C",
+   "answer": "A",
+   "ok": false
+  },
+  {
+   "reply": "B \n",
+   "answer": "B",
+   "ok": true
+  },
+  {
+   "reply": "C",
+   "answer": "C",
+   "ok": true
+  },
+  {
+   "reply": "C",
+   "answer": "C",
+   "ok": true
+  },
+  {
+   "reply": "C",
+   "answer": "C",
+   "ok": true
+  },
+  {
+   "reply": "B \n",
+   "answer": "B",
+   "ok": true
+  },
+  {
+   "reply": "B \n",
+   "answer": "B",
+   "ok": true
+  },
+  {
+   "reply": "C \n",
+   "answer": "B",
+   "ok": false
+  },
+  {
+   "reply": "D \n",
+   "answer": "A",
+   "ok": false
+  },
+  {
+   "reply": "C \n",
+   "answer": "B",
+   "ok": false
+  },
+  {
+   "reply": "C",
+   "answer": "B",
+   "ok": false
+  },
+  {
+   "reply": "D \n",
+   "answer": "A",
+   "ok": false
+  },
+  {
+   "reply": "D \n",
+   "answer": "A",
+   "ok": false
+  },
+  {
+   "reply": "A \n",
+   "answer": "B",
+   "ok": false
+  },
+  {
+   "reply": "B",
+   "answer": "B",
+   "ok": true
+  },
+  {
+   "reply": "C",
+   "answer": "C",
+   "ok": true
+  },
+  {
+   "reply": "C \n",
+   "answer": "C",
+   "ok": true
+  },
+  {
+   "reply": "A \n",
+   "answer": "C",
+   "ok": false
+  },
+  {
+   "reply": "C",
+   "answer": "C",
+   "ok": true
+  },
+  {
+   "reply": "A",
+   "answer": "A",
+   "ok": true
+  },
+  {
+   "reply": "B",
+   "answer": "B",
+   "ok": true
+  },
+  {
+   "reply": "A \n",
+   "answer": "A",
+   "ok": true
+  },
+  {
+   "reply": "B \n",
+   "answer": "B",
+   "ok": true
+  },
+  {
+   "reply": "A",
+   "answer": "A",
+   "ok": true
+  },
+  {
+   "reply": "B \n",
+   "answer": "D",
+   "ok": false
+  },
+  {
+   "reply": "A \n",
+   "answer": "A",
+   "ok": true
+  },
+  {
+   "reply": "A",
+   "answer": "A",
+   "ok": true
+  },
+  {
+   "reply": "A",
+   "answer": "A",
+   "ok": true
+  },
+  {
+   "reply": "A \n",
+   "answer": "B",
+   "ok": false
+  },
+  {
+   "reply": "A",
+   "answer": "A",
+   "ok": true
+  },
+  {
+   "reply": "C",
+   "answer": "C",
+   "ok": true
+  },
+  {
+   "reply": "C \n",
+   "answer": "C",
+   "ok": true
+  },
+  {
+   "reply": "D \n",
+   "answer": "D",
+   "ok": true
+  },
+  {
+   "reply": "B \n",
+   "answer": "B",
+   "ok": true
+  },
+  {
+   "reply": "B \n",
+   "answer": "B",
+   "ok": true
+  },
+  {
+   "reply": "B \n",
+   "answer": "B",
+   "ok": true
+  },
+  {
+   "reply": "D. \n",
+   "answer": "D",
+   "ok": true
+  },
+  {
+   "reply": "B \n",
+   "answer": "B",
+   "ok": true
+  },
+  {
+   "reply": "B \n",
+   "answer": "D",
+   "ok": false
+  },
+  {
+   "reply": "A \n",
+   "answer": "A",
+   "ok": true
+  },
+  {
+   "reply": "C",
+   "answer": "C",
+   "ok": true
+  },
+  {
+   "reply": "C",
+   "answer": "C",
+   "ok": true
+  },
+  {
+   "reply": "C",
+   "answer": "C",
+   "ok": true
+  },
+  {
+   "reply": "D \n",
+   "answer": "B",
+   "ok": false
+  },
+  {
+   "reply": "A \n",
+   "answer": "A",
+   "ok": true
+  },
+  {
+   "reply": "D \n",
+   "answer": "D",
+   "ok": true
+  },
+  {
+   "reply": "C \n",
+   "answer": "A",
+   "ok": false
+  },
+  {
+   "reply": "C",
+   "answer": "C",
+   "ok": true
+  },
+  {
+   "reply": "C",
+   "answer": "C",
+   "ok": true
+  },
+  {
+   "reply": "D",
+   "answer": "D",
+   "ok": true
+  },
+  {
+   "reply": "B \n",
+   "answer": "B",
+   "ok": true
+  },
+  {
+   "reply": "B \n",
+   "answer": "B",
+   "ok": true
+  },
+  {
+   "reply": "B \n",
+   "answer": "D",
+   "ok": false
+  },
+  {
+   "reply": "A \n",
+   "answer": "A",
+   "ok": true
+  },
+  {
+   "reply": "C",
+   "answer": "D",
+   "ok": false
+  },
+  {
+   "reply": "B \n",
+   "answer": "B",
+   "ok": true
+  },
+  {
+   "reply": "D \n",
+   "answer": "D",
+   "ok": true
+  },
+  {
+   "reply": "B",
+   "answer": "B",
+   "ok": true
+  },
+  {
+   "reply": "D \n",
+   "answer": "D",
+   "ok": true
+  },
+  {
+   "reply": "B \n",
+   "answer": "B",
+   "ok": true
+  },
+  {
+   "reply": "A",
+   "answer": "A",
+   "ok": true
+  },
+  {
+   "reply": "C",
+   "answer": "C",
+   "ok": true
+  },
+  {
+   "reply": "B \n",
+   "answer": "A",
+   "ok": false
+  },
+  {
+   "reply": "B",
+   "answer": "B",
+   "ok": true
+  },
+  {
+   "reply": "B \n",
+   "answer": "B",
+   "ok": true
+  },
+  {
+   "reply": "B",
+   "answer": "B",
+   "ok": true
+  },
+  {
+   "reply": "C \n",
+   "answer": "C",
+   "ok": true
+  },
+  {
+   "reply": "C",
+   "answer": "C",
+   "ok": true
+  },
+  {
+   "reply": "C",
+   "answer": "C",
+   "ok": true
+  },
+  {
+   "reply": "A",
+   "answer": "A",
+   "ok": true
+  },
+  {
+   "reply": "C",
+   "answer": "C",
+   "ok": true
+  },
+  {
+   "reply": "B",
+   "answer": "B",
+   "ok": true
+  },
+  {
+   "reply": "D.  \n",
+   "answer": "B",
+   "ok": false
+  },
+  {
+   "reply": "A",
+   "answer": "A",
+   "ok": true
+  },
+  {
+   "reply": "D \n",
+   "answer": "D",
+   "ok": true
+  },
+  {
+   "reply": "D",
+   "answer": "D",
+   "ok": true
+  },
+  {
+   "reply": "C \n",
+   "answer": "B",
+   "ok": false
+  },
+  {
+   "reply": "C \n",
+   "answer": "A",
+   "ok": false
+  },
+  {
+   "reply": "B \n",
+   "answer": "B",
+   "ok": true
+  },
+  {
+   "reply": "B \n",
+   "answer": "B",
+   "ok": true
+  },
+  {
+   "reply": "B \n",
+   "answer": "B",
+   "ok": true
+  },
+  {
+   "reply": "C",
+   "answer": "C",
+   "ok": true
+  },
+  {
+   "reply": "D \n",
+   "answer": "D",
+   "ok": true
+  },
+  {
+   "reply": "D",
+   "answer": "D",
+   "ok": true
+  },
+  {
+   "reply": "D.  \n",
+   "answer": "D",
+   "ok": true
+  },
+  {
+   "reply": "B \n",
+   "answer": "B",
+   "ok": true
+  },
+  {
+   "reply": "B \n",
+   "answer": "A",
+   "ok": false
+  },
+  {
+   "reply": "A \n",
+   "answer": "D",
+   "ok": false
+  },
+  {
+   "reply": "A \n",
+   "answer": "A",
+   "ok": true
+  },
+  {
+   "reply": "D",
+   "answer": "D",
+   "ok": true
+  },
+  {
+   "reply": "C \n",
+   "answer": "B",
+   "ok": false
+  },
+  {
+   "reply": "A \n",
+   "answer": "A",
+   "ok": true
+  },
+  {
+   "reply": "D \n",
+   "answer": "D",
+   "ok": true
+  },
+  {
+   "reply": "A",
+   "answer": "A",
+   "ok": true
+  },
+  {
+   "reply": "B",
+   "answer": "B",
+   "ok": true
+  },
+  {
+   "reply": "A \n",
+   "answer": "B",
+   "ok": false
+  },
+  {
+   "reply": "C \n",
+   "answer": "D",
+   "ok": false
+  },
+  {
+   "reply": "C \n",
+   "answer": "C",
+   "ok": true
+  },
+  {
+   "reply": "D",
+   "answer": "D",
+   "ok": true
+  },
+  {
+   "reply": "B",
+   "answer": "B",
+   "ok": true
+  },
+  {
+   "reply": "A \n",
+   "answer": "C",
+   "ok": false
+  },
+  {
+   "reply": "C \n",
+   "answer": "C",
+   "ok": true
+  },
+  {
+   "reply": "D \n",
+   "answer": "D",
+   "ok": true
+  },
+  {
+   "reply": "C",
+   "answer": "C",
+   "ok": true
+  },
+  {
+   "reply": "A \n",
+   "answer": "A",
+   "ok": true
+  },
+  {
+   "reply": "C",
+   "answer": "C",
+   "ok": true
+  },
+  {
+   "reply": "C",
+   "answer": "C",
+   "ok": true
+  },
+  {
+   "reply": "D \n",
+   "answer": "A",
+   "ok": false
+  },
+  {
+   "reply": "B \n",
+   "answer": "B",
+   "ok": true
+  },
+  {
+   "reply": "B",
+   "answer": "B",
+   "ok": true
+  },
+  {
+   "reply": "D \n",
+   "answer": "D",
+   "ok": true
+  },
+  {
+   "reply": "D \n",
+   "answer": "D",
+   "ok": true
+  },
+  {
+   "reply": "C",
+   "answer": "C",
+   "ok": true
+  },
+  {
+   "reply": "D \n",
+   "answer": "D",
+   "ok": true
+  },
+  {
+   "reply": "A. \n",
+   "answer": "A",
+   "ok": true
+  },
+  {
+   "reply": "B \n",
+   "answer": "D",
+   "ok": false
+  },
+  {
+   "reply": "D",
+   "answer": "D",
+   "ok": true
+  },
+  {
+   "reply": "C",
+   "answer": "C",
+   "ok": true
+  },
+  {
+   "reply": "A \n",
+   "answer": "A",
+   "ok": true
+  },
+  {
+   "reply": "D \n",
+   "answer": "D",
+   "ok": true
+  },
+  {
+   "reply": "D \n",
+   "answer": "D",
+   "ok": true
+  },
+  {
+   "reply": "A \n",
+   "answer": "B",
+   "ok": false
+  },
+  {
+   "reply": "B",
+   "answer": "B",
+   "ok": true
+  },
+  {
+   "reply": "B",
+   "answer": "B",
+   "ok": true
+  },
+  {
+   "reply": "C \n",
+   "answer": "C",
+   "ok": true
+  },
+  {
+   "reply": "D \n",
+   "answer": "D",
+   "ok": true
+  },
+  {
+   "reply": "C \n",
+   "answer": "C",
+   "ok": true
+  },
+  {
+   "reply": "B \n",
+   "answer": "B",
+   "ok": true
+  },
+  {
+   "reply": "A",
+   "answer": "C",
+   "ok": false
+  },
+  {
+   "reply": "A \n",
+   "answer": "A",
+   "ok": true
+  },
+  {
+   "reply": "B \n",
+   "answer": "B",
+   "ok": true
+  },
+  {
+   "reply": "A",
+   "answer": "A",
+   "ok": true
+  },
+  {
+   "reply": "B",
+   "answer": "B",
+   "ok": true
+  },
+  {
+   "reply": "B",
+   "answer": "B",
+   "ok": true
+  },
+  {
+   "reply": "B \n",
+   "answer": "B",
+   "ok": true
+  },
+  {
+   "reply": "B \n",
+   "answer": "D",
+   "ok": false
+  },
+  {
+   "reply": "A \n",
+   "answer": "A",
+   "ok": true
+  },
+  {
+   "reply": "C",
+   "answer": "B",
+   "ok": false
+  },
+  {
+   "reply": "A \n",
+   "answer": "B",
+   "ok": false
+  },
+  {
+   "reply": "C",
+   "answer": "C",
+   "ok": true
+  },
+  {
+   "reply": "C",
+   "answer": "C",
+   "ok": true
+  },
+  {
+   "reply": "C",
+   "answer": "C",
+   "ok": true
+  },
+  {
+   "reply": "D",
+   "answer": "B",
+   "ok": false
+  },
+  {
+   "reply": "A",
+   "answer": "B",
+   "ok": false
+  },
+  {
+   "reply": "C",
+   "answer": "C",
+   "ok": true
+  },
+  {
+   "reply": "A \n",
+   "answer": "A",
+   "ok": true
+  },
+  {
+   "reply": "B \n",
+   "answer": "B",
+   "ok": true
+  },
+  {
+   "reply": "D \n",
+   "answer": "A",
+   "ok": false
+  },
+  {
+   "reply": "A \n",
+   "answer": "A",
+   "ok": true
+  },
+  {
+   "reply": "C \n",
+   "answer": "C",
+   "ok": true
+  },
+  {
+   "reply": "B \n",
+   "answer": "B",
+   "ok": true
+  },
+  {
+   "reply": "C",
+   "answer": "D",
+   "ok": false
+  },
+  {
+   "reply": "C",
+   "answer": "C",
+   "ok": true
+  },
+  {
+   "reply": "B",
+   "answer": "B",
+   "ok": true
+  },
+  {
+   "reply": "B \n",
+   "answer": "B",
+   "ok": true
+  },
+  {
+   "reply": "C",
+   "answer": "C",
+   "ok": true
+  },
+  {
+   "reply": "D",
+   "answer": "D",
+   "ok": true
+  },
+  {
+   "reply": "B \n",
+   "answer": "B",
+   "ok": true
+  },
+  {
+   "reply": "B \n",
+   "answer": "B",
+   "ok": true
+  },
+  {
+   "reply": "A",
+   "answer": "A",
+   "ok": true
+  },
+  {
+   "reply": "C \n",
+   "answer": "C",
+   "ok": true
+  },
+  {
+   "reply": "A \n",
+   "answer": "A",
+   "ok": true
+  },
+  {
+   "reply": "C",
+   "answer": "C",
+   "ok": true
+  },
+  {
+   "reply": "C",
+   "answer": "D",
+   "ok": false
+  },
+  {
+   "reply": "C",
+   "answer": "C",
+   "ok": true
+  },
+  {
+   "reply": "B \n",
+   "answer": "B",
+   "ok": true
+  },
+  {
+   "reply": "C \n",
+   "answer": "C",
+   "ok": true
+  },
+  {
+   "reply": "A \n",
+   "answer": "A",
+   "ok": true
+  },
+  {
+   "reply": "C",
+   "answer": "C",
+   "ok": true
+  },
+  {
+   "reply": "C \n",
+   "answer": "C",
+   "ok": true
+  },
+  {
+   "reply": "D",
+   "answer": "D",
+   "ok": true
+  },
+  {
+   "reply": "A",
+   "answer": "A",
+   "ok": true
+  },
+  {
+   "reply": "C",
+   "answer": "C",
+   "ok": true
+  },
+  {
+   "reply": "B \n",
+   "answer": "B",
+   "ok": true
+  },
+  {
+   "reply": "B \n",
+   "answer": "B",
+   "ok": true
+  },
+  {
+   "reply": "C",
+   "answer": "D",
+   "ok": false
+  },
+  {
+   "reply": "C",
+   "answer": "C",
+   "ok": true
+  },
+  {
+   "reply": "C",
+   "answer": "C",
+   "ok": true
+  },
+  {
+   "reply": "This question is incomplete and cannot be answered",
+   "answer": "A",
+   "ok": false
+  },
+  {
+   "reply": "B \n",
+   "answer": "B",
+   "ok": true
+  },
+  {
+   "reply": "B",
+   "answer": "B",
+   "ok": true
+  },
+  {
+   "reply": "A \n",
+   "answer": "B",
+   "ok": false
+  },
+  {
+   "reply": "B \n",
+   "answer": "B",
+   "ok": true
+  },
+  {
+   "reply": "D",
+   "answer": "D",
+   "ok": true
+  },
+  {
+   "reply": "C",
+   "answer": "A",
+   "ok": false
+  },
+  {
+   "reply": "B \n",
+   "answer": "B",
+   "ok": true
+  },
+  {
+   "reply": "D \n",
+   "answer": "D",
+   "ok": true
+  },
+  {
+   "reply": "A \n",
+   "answer": "C",
+   "ok": false
+  },
+  {
+   "reply": "B \n",
+   "answer": "D",
+   "ok": false
+  },
+  {
+   "reply": "D \n",
+   "answer": "D",
+   "ok": true
+  },
+  {
+   "reply": "D \n",
+   "answer": "D",
+   "ok": true
+  },
+  {
+   "reply": "D \n",
+   "answer": "D",
+   "ok": true
+  },
+  {
+   "reply": "B \n",
+   "answer": "B",
+   "ok": true
+  },
+  {
+   "reply": "C \n",
+   "answer": "B",
+   "ok": false
+  },
+  {
+   "reply": "C",
+   "answer": "A",
+   "ok": false
+  },
+  {
+   "reply": "C",
+   "answer": "B",
+   "ok": false
+  },
+  {
+   "reply": "A \n",
+   "answer": "A",
+   "ok": true
+  },
+  {
+   "reply": "C \n",
+   "answer": "C",
+   "ok": true
+  },
+  {
+   "reply": "D \n",
+   "answer": "D",
+   "ok": true
+  },
+  {
+   "reply": "B \n",
+   "answer": "B",
+   "ok": true
+  },
+  {
+   "reply": "A",
+   "answer": "A",
+   "ok": true
+  },
+  {
+   "reply": "D \n",
+   "answer": "B",
+   "ok": false
+  },
+  {
+   "reply": "D \n",
+   "answer": "D",
+   "ok": true
+  },
+  {
+   "reply": "C",
+   "answer": "C",
+   "ok": true
+  },
+  {
+   "reply": "D \n",
+   "answer": "D",
+   "ok": true
+  },
+  {
+   "reply": "B \n",
+   "answer": "B",
+   "ok": true
+  },
+  {
+   "reply": "A",
+   "answer": "C",
+   "ok": false
+  },
+  {
+   "reply": "A \n",
+   "answer": "A",
+   "ok": true
+  },
+  {
+   "reply": "D \n",
+   "answer": "C",
+   "ok": false
+  },
+  {
+   "reply": "C",
+   "answer": "B",
+   "ok": false
+  },
+  {
+   "reply": "B",
+   "answer": "B",
+   "ok": true
+  },
+  {
+   "reply": "C",
+   "answer": "C",
+   "ok": true
+  },
+  {
+   "reply": "B \n",
+   "answer": "C",
+   "ok": false
+  },
+  {
+   "reply": "B \n",
+   "answer": "D",
+   "ok": false
+  },
+  {
+   "reply": "A \n",
+   "answer": "A",
+   "ok": true
+  },
+  {
+   "reply": "C",
+   "answer": "C",
+   "ok": true
+  },
+  {
+   "reply": "C",
+   "answer": "C",
+   "ok": true
+  },
+  {
+   "reply": "C \n",
+   "answer": "C",
+   "ok": true
+  },
+  {
+   "reply": "D \n",
+   "answer": "D",
+   "ok": true
+  },
+  {
+   "reply": "D \n",
+   "answer": "D",
+   "ok": true
+  },
+  {
+   "reply": "A \n",
+   "answer": "A",
+   "ok": true
+  },
+  {
+   "reply": "A \n",
+   "answer": "C",
+   "ok": false
+  },
+  {
+   "reply": "C \n",
+   "answer": "B",
+   "ok": false
+  },
+  {
+   "reply": "B \n",
+   "answer": "C",
+   "ok": false
+  },
+  {
+   "reply": "A",
+   "answer": "A",
+   "ok": true
+  },
+  {
+   "reply": "C \n",
+   "answer": "C",
+   "ok": true
+  },
+  {
+   "reply": "C",
+   "answer": "C",
+   "ok": true
+  },
+  {
+   "reply": "C",
+   "answer": "C",
+   "ok": true
+  },
+  {
+   "reply": "B",
+   "answer": "B",
+   "ok": true
+  },
+  {
+   "reply": "B",
+   "answer": "B",
+   "ok": true
+  },
+  {
+   "reply": "C \n",
+   "answer": "D",
+   "ok": false
+  },
+  {
+   "reply": "A \n",
+   "answer": "B",
+   "ok": false
+  },
+  {
+   "reply": "C \n",
+   "answer": "C",
+   "ok": true
+  },
+  {
+   "reply": "B",
+   "answer": "B",
+   "ok": true
+  },
+  {
+   "reply": "B \n",
+   "answer": "B",
+   "ok": true
+  },
+  {
+   "reply": "A \n",
+   "answer": "C",
+   "ok": false
+  },
+  {
+   "reply": "C",
+   "answer": "A",
+   "ok": false
+  },
+  {
+   "reply": "B",
+   "answer": "D",
+   "ok": false
+  },
+  {
+   "reply": "A \n",
+   "answer": "A",
+   "ok": true
+  },
+  {
+   "reply": "D \n",
+   "answer": "B",
+   "ok": false
+  },
+  {
+   "reply": "C",
+   "answer": "C",
+   "ok": true
+  },
+  {
+   "reply": "A \n",
+   "answer": "A",
+   "ok": true
+  },
+  {
+   "reply": "D \n",
+   "answer": "D",
+   "ok": true
+  },
+  {
+   "reply": "B",
+   "answer": "A",
+   "ok": false
+  },
+  {
+   "reply": "A \n",
+   "answer": "A",
+   "ok": true
+  },
+  {
+   "reply": "A \n",
+   "answer": "D",
+   "ok": false
+  },
+  {
+   "reply": "C",
+   "answer": "A",
+   "ok": false
+  },
+  {
+   "reply": "A \n",
+   "answer": "B",
+   "ok": false
+  },
+  {
+   "reply": "D \n",
+   "answer": "D",
+   "ok": true
+  },
+  {
+   "reply": "C \n",
+   "answer": "C",
+   "ok": true
+  },
+  {
+   "reply": "C",
+   "answer": "C",
+   "ok": true
+  },
+  {
+   "reply": "A \n",
+   "answer": "A",
+   "ok": true
+  },
+  {
+   "reply": "C",
+   "answer": "D",
+   "ok": false
+  },
+  {
+   "reply": "A \n",
+   "answer": "B",
+   "ok": false
+  },
+  {
+   "reply": "A",
+   "answer": "A",
+   "ok": true
+  },
+  {
+   "reply": "B \n",
+   "answer": "B",
+   "ok": true
+  },
+  {
+   "reply": "D \n",
+   "answer": "B",
+   "ok": false
+  },
+  {
+   "reply": "C",
+   "answer": "C",
+   "ok": true
+  },
+  {
+   "reply": "C",
+   "answer": "C",
+   "ok": true
+  },
+  {
+   "reply": "C \n",
+   "answer": "A",
+   "ok": false
+  },
+  {
+   "reply": "C",
+   "answer": "C",
+   "ok": true
+  },
+  {
+   "reply": "C",
+   "answer": "C",
+   "ok": true
+  },
+  {
+   "reply": "B \n",
+   "answer": "A",
+   "ok": false
+  },
+  {
+   "reply": "B \n",
+   "answer": "C",
+   "ok": false
+  },
+  {
+   "reply": "A \n",
+   "answer": "D",
+   "ok": false
+  },
+  {
+   "reply": "B \n",
+   "answer": "B",
+   "ok": true
+  },
+  {
+   "reply": "D",
+   "answer": "D",
+   "ok": true
+  },
+  {
+   "reply": "A \n",
+   "answer": "A",
+   "ok": true
+  },
+  {
+   "reply": "D",
+   "answer": "D",
+   "ok": true
+  },
+  {
+   "reply": "D \n",
+   "answer": "B",
+   "ok": false
+  },
+  {
+   "reply": "D \n",
+   "answer": "D",
+   "ok": true
+  },
+  {
+   "reply": "C",
+   "answer": "C",
+   "ok": true
+  },
+  {
+   "reply": "A",
+   "answer": "A",
+   "ok": true
+  },
+  {
+   "reply": "B \n",
+   "answer": "B",
+   "ok": true
+  },
+  {
+   "reply": "D",
+   "answer": "C",
+   "ok": false
+  },
+  {
+   "reply": "D \n",
+   "answer": "D",
+   "ok": true
+  },
+  {
+   "reply": "B \n",
+   "answer": "B",
+   "ok": true
+  },
+  {
+   "reply": "B",
+   "answer": "B",
+   "ok": true
+  },
+  {
+   "reply": "C \n",
+   "answer": "C",
+   "ok": true
+  },
+  {
+   "reply": "A",
+   "answer": "A",
+   "ok": true
+  },
+  {
+   "reply": "A \n",
+   "answer": "C",
+   "ok": false
+  },
+  {
+   "reply": "C \n",
+   "answer": "C",
+   "ok": true
+  },
+  {
+   "reply": "D \n",
+   "answer": "D",
+   "ok": true
+  },
+  {
+   "reply": "A \n",
+   "answer": "A",
+   "ok": true
+  },
+  {
+   "reply": "C \n",
+   "answer": "C",
+   "ok": true
+  },
+  {
+   "reply": "C \n",
+   "answer": "C",
+   "ok": true
+  },
+  {
+   "reply": "D",
+   "answer": "D",
+   "ok": true
+  },
+  {
+   "reply": "D \n",
+   "answer": "D",
+   "ok": true
+  },
+  {
+   "reply": "A",
+   "answer": "A",
+   "ok": true
+  },
+  {
+   "reply": "D \n",
+   "answer": "D",
+   "ok": true
+  },
+  {
+   "reply": "B \n",
+   "answer": "B",
+   "ok": true
+  },
+  {
+   "reply": "A",
+   "answer": "B",
+   "ok": false
+  },
+  {
+   "reply": "C \n",
+   "answer": "C",
+   "ok": true
+  },
+  {
+   "reply": "D \n",
+   "answer": "D",
+   "ok": true
+  },
+  {
+   "reply": "C \n",
+   "answer": "C",
+   "ok": true
+  },
+  {
+   "reply": "C",
+   "answer": "C",
+   "ok": true
+  },
+  {
+   "reply": "A.  \n",
+   "answer": "B",
+   "ok": false
+  },
+  {
+   "reply": "A.  \n",
+   "answer": "A",
+   "ok": true
+  },
+  {
+   "reply": "D \n",
+   "answer": "D",
+   "ok": true
+  },
+  {
+   "reply": "D \n",
+   "answer": "C",
+   "ok": false
+  },
+  {
+   "reply": "B \n",
+   "answer": "A",
+   "ok": false
+  },
+  {
+   "reply": "A",
+   "answer": "A",
+   "ok": true
+  },
+  {
+   "reply": "C",
+   "answer": "C",
+   "ok": true
+  },
+  {
+   "reply": "A \n",
+   "answer": "A",
+   "ok": true
+  },
+  {
+   "reply": "D \n",
+   "answer": "D",
+   "ok": true
+  },
+  {
+   "reply": "C",
+   "answer": "C",
+   "ok": true
+  },
+  {
+   "reply": "B",
+   "answer": "B",
+   "ok": true
+  },
+  {
+   "reply": "C",
+   "answer": "B",
+   "ok": false
+  },
+  {
+   "reply": "D",
+   "answer": "D",
+   "ok": true
+  },
+  {
+   "reply": "B",
+   "answer": "B",
+   "ok": true
+  },
+  {
+   "reply": "B \n",
+   "answer": "B",
+   "ok": true
+  },
+  {
+   "reply": "C \n",
+   "answer": "C",
+   "ok": true
+  },
+  {
+   "reply": "C \n",
+   "answer": "D",
+   "ok": false
+  },
+  {
+   "reply": "D \n",
+   "answer": "D",
+   "ok": true
+  },
+  {
+   "reply": "B \n",
+   "answer": "C",
+   "ok": false
+  },
+  {
+   "reply": "D \n",
+   "answer": "D",
+   "ok": true
+  },
+  {
+   "reply": "B",
+   "answer": "B",
+   "ok": true
+  },
+  {
+   "reply": "A \n",
+   "answer": "A",
+   "ok": true
+  },
+  {
+   "reply": "B \n",
+   "answer": "C",
+   "ok": false
+  },
+  {
+   "reply": "C",
+   "answer": "C",
+   "ok": true
+  },
+  {
+   "reply": "C",
+   "answer": "C",
+   "ok": true
+  },
+  {
+   "reply": "A",
+   "answer": "A",
+   "ok": true
+  },
+  {
+   "reply": "B \n",
+   "answer": "B",
+   "ok": true
+  },
+  {
+   "reply": "C \n",
+   "answer": "C",
+   "ok": true
+  },
+  {
+   "reply": "B",
+   "answer": "B",
+   "ok": true
+  },
+  {
+   "reply": "D",
+   "answer": "D",
+   "ok": true
+  },
+  {
+   "reply": "D",
+   "answer": "D",
+   "ok": true
+  },
+  {
+   "reply": "C",
+   "answer": "C",
+   "ok": true
+  },
+  {
+   "reply": "B",
+   "answer": "B",
+   "ok": true
+  },
+  {
+   "reply": "A \n",
+   "answer": "A",
+   "ok": true
+  },
+  {
+   "reply": "D \n",
+   "answer": "D",
+   "ok": true
+  },
+  {
+   "reply": "B \n",
+   "answer": "B",
+   "ok": true
+  },
+  {
+   "reply": "A \n",
+   "answer": "A",
+   "ok": true
+  },
+  {
+   "reply": "B",
+   "answer": "B",
+   "ok": true
+  },
+  {
+   "reply": "B",
+   "answer": "B",
+   "ok": true
+  },
+  {
+   "reply": "B",
+   "answer": "B",
+   "ok": true
+  },
+  {
+   "reply": "B",
+   "answer": "B",
+   "ok": true
+  },
+  {
+   "reply": "C \n",
+   "answer": "A",
+   "ok": false
+  },
+  {
+   "reply": "D \n",
+   "answer": "D",
+   "ok": true
+  },
+  {
+   "reply": "A \n",
+   "answer": "A",
+   "ok": true
+  },
+  {
+   "reply": "C",
+   "answer": "C",
+   "ok": true
+  },
+  {
+   "reply": "D.  \n",
+   "answer": "D",
+   "ok": true
+  },
+  {
+   "reply": "C",
+   "answer": "C",
+   "ok": true
+  },
+  {
+   "reply": "A \n",
+   "answer": "A",
+   "ok": true
+  },
+  {
+   "reply": "B \n",
+   "answer": "B",
+   "ok": true
+  },
+  {
+   "reply": "B",
+   "answer": "C",
+   "ok": false
+  },
+  {
+   "reply": "C",
+   "answer": "C",
+   "ok": true
+  },
+  {
+   "reply": "C",
+   "answer": "C",
+   "ok": true
+  },
+  {
+   "reply": "C \n",
+   "answer": "C",
+   "ok": true
+  },
+  {
+   "reply": "A",
+   "answer": "A",
+   "ok": true
+  },
+  {
+   "reply": "C",
+   "answer": "C",
+   "ok": true
+  },
+  {
+   "reply": "B",
+   "answer": "B",
+   "ok": true
+  },
+  {
+   "reply": "D \n",
+   "answer": "B",
+   "ok": false
+  },
+  {
+   "reply": "D \n",
+   "answer": "D",
+   "ok": true
+  },
+  {
+   "reply": "B",
+   "answer": "B",
+   "ok": true
+  },
+  {
+   "reply": "C",
+   "answer": "A",
+   "ok": false
+  },
+  {
+   "reply": "C",
+   "answer": "B",
+   "ok": false
+  },
+  {
+   "reply": "A \n",
+   "answer": "B",
+   "ok": false
+  },
+  {
+   "reply": "D \n",
+   "answer": "A",
+   "ok": false
+  },
+  {
+   "reply": "A \n",
+   "answer": "B",
+   "ok": false
+  },
+  {
+   "reply": "B",
+   "answer": "B",
+   "ok": true
+  },
+  {
+   "reply": "C \n",
+   "answer": "D",
+   "ok": false
+  },
+  {
+   "reply": "D",
+   "answer": "D",
+   "ok": true
+  },
+  {
+   "reply": "C",
+   "answer": "C",
+   "ok": true
+  },
+  {
+   "reply": "D \n",
+   "answer": "D",
+   "ok": true
+  },
+  {
+   "reply": "C \n",
+   "answer": "C",
+   "ok": true
+  },
+  {
+   "reply": "D \n",
+   "answer": "D",
+   "ok": true
+  },
+  {
+   "reply": "C \n",
+   "answer": "C",
+   "ok": true
+  },
+  {
+   "reply": "D \n",
+   "answer": "D",
+   "ok": true
+  },
+  {
+   "reply": "C",
+   "answer": "D",
+   "ok": false
+  },
+  {
+   "reply": "B \n",
+   "answer": "A",
+   "ok": false
+  },
+  {
+   "reply": "A",
+   "answer": "A",
+   "ok": true
+  },
+  {
+   "reply": "D",
+   "answer": "D",
+   "ok": true
+  },
+  {
+   "reply": "D",
+   "answer": "D",
+   "ok": true
+  },
+  {
+   "reply": "B \n",
+   "answer": "B",
+   "ok": true
+  }
+ ],
+ "gsm8k": [
+  {
+   "reply": "Here's how to solve the problem step-by-step:\n\n1. **Calculate the combined distance of the second and third leg:** 75 miles + 100 miles = 175 miles\n\n2. **Calculate the distance of the third leg:** 175 miles - 50 miles = 125 miles\n\n3. **Calculate the total distance of one round trip:** 75 miles + 100 miles + 125 miles = 300 miles\n\n4. **Calculate the total distance traveled in a day:** 300 miles * 3 trips = 900 miles\n\n5. **Calculate the number of days between services:** 18,000 miles / 900 miles/day = 20 days\n\n\nAnswer: 20 \n",
+   "answer": "20",
+   "ok": true
+  },
+  {
+   "reply": "Here's how to solve the problem step-by-step:\n\n* **Day 2:** Sloane counted 100 + 50 = 150 customers on the second day.\n* **Total for Day 1 & 2:** Over the first two days, she counted 100 + 150 = 250 customers.\n* **Day 3:** To reach a total of 500 customers by the third day, she counted 500 - 250 = 250 customers on the third day.\n\n\nAnswer: 250 \n",
+   "answer": "250",
+   "ok": true
+  },
+  {
+   "reply": "1. **Calculate wheels needed for cars:** 57 cars * 4 wheels/car = 228 wheels\n2. **Calculate wheels needed for motorcycles:** 73 motorcycles * 2 wheels/motorcycle = 146 wheels\n3. **Calculate total wheels needed:** 228 wheels + 146 wheels = 374 wheels\n4. **Calculate remaining wheels:** 650 wheels - 374 wheels = 276 wheels\n\n\nAnswer: 276 \n",
+   "answer": "276",
+   "ok": true
+  },
+  {
+   "reply": "1. **Calculate the total number of employees:** 3 groups * 200 employees/group = 600 employees\n2. **Calculate the total number of tour guides:** 3 groups * 7 tour guides/group = 21 tour guides\n3. **Calculate the total number of people:** 600 employees + 21 tour guides = 621 people\n\nAnswer: 621 \n",
+   "answer": "621",
+   "ok": true
+  },
+  {
+   "reply": "Here's how to solve the problem step-by-step:\n\n1. **Let \"x\" represent the number in the train.**\n\n2. **\"Starting value plus half the number\"**: 20 + (x/2)\n\n3. **\"Divided by 5\"**: (20 + (x/2)) / 5\n\n4. **\"The resulting value multiplied by the starting value minus 12\"**: [(20 + (x/2)) / 5] * (20 - 12)\n\n5. **Simplify**: [(20 + (x/2)) / 5] * 8\n\n6. **Further simplification**: (160 + 4x) / 5 * 8\n\n7. **Final simplification**: (1280 + 32x) / 5\n\n**Answer: **  (1280 + 32x) / 5 \n",
+   "answer": "48",
+   "ok": false
+  },
+  {
+   "reply": "Here's how to solve the problem step-by-step:\n\n1. **Dishwasher earnings:** Jason earned $0.50 per dishwasher emptying, and he emptied it 6 times, so he earned 0.50 * 6 = $3.00 from emptying the dishwasher.\n\n2. **Laundry earnings:** Jason earned $3.00 for doing his laundry once.\n\n3. **Trash earnings:** Jason earned $0.75 per trash removal, and he took the trash out twice, so he earned 0.75 * 2 = $1.50 from taking out the trash.\n\n4. **Room cleaning earnings:** Jason earned $1.50 for cleaning his room once.\n\n5. **Total earnings:** To find his total earnings, add up all his earnings: $3.00 + $3.00 + $1.50 + $1.50 = $9.00\n\n\nAnswer: 9.00 \n",
+   "answer": "9",
+   "ok": true
+  },
+  {
+   "reply": "Here's how to solve this problem step-by-step:\n\n1. **Set up variables:**\n   * Let 's' represent the number of sheep.\n   * Let 'g' represent the number of geese.\n\n2. **Formulate equations based on the given information:**\n   *  We know that each sheep has 4 legs and each goose has 2 legs. The total number of legs is 70, so: 4s + 2g = 70\n   * We also know that each animal has 1 head. The total number of heads is 20, so: s + g = 20\n\n3. **Solve for one variable in terms of the other:**\n   * From the second equation (s + g = 20), we can solve for 's': \n      s = 20 - g\n\n4. **Substitute the value of 's' into the first equation:**\n   * 4(20 - g) + 2g = 70\n\n5. **Simplify and solve for 'g':**\n   * 80 - 4g + 2g = 70\n   * -2g = -10\n   * g = 5\n\n6. **Substitute the value of 'g' back into the equation for 's':**\n   * s = 20 - 5\n   * s = 15\n\n\nAnswer: 15 \n",
+   "answer": "15",
+   "ok": true
+  },
+  {
+   "reply": "1. **Find the number of boys:** (2/5) * 200 students = 80 boys\n\n2. **Find the number of girls:** 200 students - 80 boys = 120 girls\n\n3. **Find the number of girls in the Girl Scouts:** (2/3) * 120 girls = 80 girls\n\n4. **Find the number of girls not in the Girl Scouts:** 120 girls - 80 girls = 40 girls\n\nAnswer: 40 \n",
+   "answer": "40",
+   "ok": true
+  },
+  {
+   "reply": "1. **Find the number of regular chairs:** Since the restaurant has 5 times as many regular chairs as high chairs, there are 5 * 8 = 40 regular chairs.\n\n2. **Find the total number of chairs:** In total, Mia has 40 + 8 = 48 chairs.\n\n3. **Find the total number of people:** There will be 42 + 15 = 57 people at the function.\n\n4. **Find the number of chairs needed:** Mia needs 57 chairs to accommodate everyone.\n\n5. **Find the number of chairs to get:** Mia needs to get 57 - 48 = 9 more chairs.\n\n\nAnswer: 9 \n",
+   "answer": "9",
+   "ok": true
+  },
+  {
+   "reply": "Here's how to solve the problem step-by-step:\n\n1. **Calculate the distance traveled in the first leg:**\n   Distance = Rate x Time\n   Distance = 8 miles/hour x 4 hours = 32 miles\n\n2. **Calculate the distance traveled in the second leg:**\n   Distance = Rate x Time\n   Distance = 8 miles/hour x 6 hours = 48 miles\n\n3. **Calculate the total distance traveled:**\n   Total Distance = Distance (leg 1) + Distance (leg 2)\n   Total Distance = 32 miles + 48 miles = 80 miles\n\n\nAnswer: 80 \n",
+   "answer": "80",
+   "ok": true
+  },
+  {
+   "reply": "1. **Find the number of teachers who were not sick:** 82 teachers - 13 sick teachers = 69 teachers\n2. **Add the substitute teachers to the number of teachers who were not sick:** 69 teachers + 9 substitute teachers = 78 teachers\n\nAnswer: 78 \n",
+   "answer": "78",
+   "ok": true
+  },
+  {
+   "reply": "1. **Find the total number of puppies:** 8 puppies (Jennifer's) + 12 puppies (Brandon's) = 20 puppies\n2. **Find the total number of spotted puppies:** 3 puppies (Jennifer's) + 4 puppies (Brandon's) = 7 puppies\n3. **Divide the number of spotted puppies by the total number of puppies:** 7 puppies / 20 puppies = 0.35\n4. **Multiply the result by 100% to express it as a percentage:** 0.35 * 100% = 35%\n\nAnswer: 35 \n",
+   "answer": "35",
+   "ok": true
+  },
+  {
+   "reply": "Let's break this problem down step by step:\n\n1. **Let's use variables:**\n   * Let 'x' represent the number of eggs Arnold and Madeline painted each.\n   * Let 'y' represent the number of eggs Sarah painted.\n\n2. **Set up equations based on the given information:**\n   *  x + x + y + (y + 12) = 56  (Total eggs painted)\n   *  y + (y + 12) = 30 (Camden and Sarah's eggs)\n\n3. **Simplify the equations:**\n   * 2x + 2y + 12 = 56\n   * 2y + 12 = 30\n\n4. **Solve for 'y' (Sarah's eggs):**\n   * 2y = 18\n   * y = 9\n\n5. **Substitute the value of 'y' back into the equation for Camden's eggs:**\n   * Camden's eggs = 9 + 12 = 21\n\n6. **Solve for 'x' (Arnold's eggs):**\n   * 2x + 2(9) + 12 = 56\n   * 2x + 18 + 12 = 56\n   * 2x = 26\n   * x = 13\n\n7. **Find the difference between Camden's and Arnold's eggs:**\n   * 21 - 13 = 8\n\n\nAnswer: 8 \n",
+   "answer": "8",
+   "ok": true
+  },
+  {
+   "reply": "1. **Calculate the area to be tiled:** Two-thirds of the bathroom is (2/3) * 36 sq ft = 24 sq ft.\n\n2. **Calculate the total number of tiles needed:**  Mr. Boarden needs 24 tiles per square foot, so for 24 sq ft he needs 24 sq ft * 24 tiles/sq ft = 576 tiles.\n\n\nAnswer: 576 \n",
+   "answer": "576",
+   "ok": true
+  },
+  {
+   "reply": "Here's how to solve the problem step-by-step:\n\n* **Tuesday's cakes:** Rose bought 4 cakes * 3 = 12 cakes on Tuesday.\n* **Wednesday's cakes:** She bought 12 cakes * 5 = 60 cakes on Wednesday.\n* **Total cakes:** Rose bought a total of 4 cakes + 12 cakes + 60 cakes = 76 cakes.\n\nAnswer: 76 \n",
+   "answer": "76",
+   "ok": true
+  },
+  {
+   "reply": "1. **Calculate the total amount Johnny started with:** $20 + $10 = $30\n\n2. **Calculate how much money he had after the investment tripled:** $30 * 3 = $90\n\nAnswer: 90 \n",
+   "answer": "90",
+   "ok": true
+  },
+  {
+   "reply": "Here's how to solve the problem step-by-step:\n\n1. **Charleston's sheep:** Charleston has 4 times as many sheep as Seattle, which has 20 sheep. So Charleston has 4 * 20 = 80 sheep.\n\n2. **Toulouse's sheep:** Toulouse has twice as many sheep as Charleston, which has 80 sheep. So Toulouse has 2 * 80 = 160 sheep.\n\n3. **Total sheep:** To find the total number of sheep, add the number of sheep in each city: 160 + 80 + 20 = 260 sheep.\n\n\nAnswer: 260 \n",
+   "answer": "260",
+   "ok": true
+  },
+  {
+   "reply": "1. **Calculate the total weight of the adults:** 8 adults * 80 kg/adult = 640 kg\n2. **Calculate the total weight including Jack:** 640 kg + 80 kg = 720 kg\n3. **Calculate the excess weight:** 720 kg - 700 kg = 20 kg\n\nAnswer: 20 \n",
+   "answer": "20",
+   "ok": true
+  },
+  {
+   "reply": "Here's how to solve the problem step-by-step:\n\n1. **Calculate weekly water usage:** Gary uses 20 gallons/load * 2 loads/week = 40 gallons of water per week.\n\n2. **Calculate weekly water cost:** 40 gallons/week * $0.15/gallon = $6.00 per week.\n\n3. **Calculate yearly water cost:** $6.00/week * 52 weeks/year = $312.00 per year.\n\n\nAnswer: 312.00 \n",
+   "answer": "312",
+   "ok": true
+  },
+  {
+   "reply": "Here's how to solve the problem step-by-step:\n\n1. **Seagull's share:** The seagull ate half the amount Dave ate, which is 14 / 2 = 7 fries.\n\n2. **Fries after seagull:**  There were 14 - 7 = 7 fries left.\n\n3. **Pigeons' share:** The three pigeons ate a total of 3 * 3 = 9 fries.\n\n4. **Fries after pigeons:** There were 7 - 9 = -2 fries. This means the seagull must have eaten more than half of the fries Dave ate, so we need to adjust our thinking. Let's assume the seagull ate 'x' fries.\n\n5. **Raccoon's share:** The raccoon stole 2/3 of the remaining fries after the pigeons.  We need to figure out how many fries were left after the pigeons.\n\n6. **Working backwards:** We know 5 fries were left after the ants took one. This means there were 5 + 1 = 6 fries before the ants.\n\n7. **Finding the original amount:** We can now work backwards to find the original amount of fries. \n\n\nAnswer:  \n",
+   "answer": "48",
+   "ok": false
+  },
+  {
+   "reply": "1. **Find Mom's pace:** Mom places half as many pieces as Kalinda, so she adds 4 / 2 = 2 pieces per minute.\n\n2. **Calculate combined pace:** Together, they add 4 + 2 = 6 pieces per minute.\n\n3. **Find total minutes:** It will take them 360 / 6 = 60 minutes to complete the puzzle.\n\n4. **Convert minutes to hours:** There are 60 minutes in an hour, so it will take them 60 / 60 = 1 hour.\n\nAnswer: 1 \n",
+   "answer": "1",
+   "ok": true
+  },
+  {
+   "reply": "1. **Calculate Prince's daily meat sales:** 15 kg/hour * 10 hours/day = 150 kg/day\n2. **Divide the bull's weight by Prince's daily sales:** 750 kg / 150 kg/day = 5 days\n\n\nAnswer: 5 \n",
+   "answer": "5",
+   "ok": true
+  },
+  {
+   "reply": "1. **Calculate total miles driven in a month:** 100 miles/day * 30 days = 3000 miles\n2. **Divide total miles by the tune-up interval:** 3000 miles / 1000 miles/tune-up = 3 tune-ups \n\n\nAnswer: 3 \n",
+   "answer": "3",
+   "ok": true
+  },
+  {
+   "reply": "1. **Carl's weight:** Carl weighs 16 kg more than Martin, so Carl's weight is 55 kg + 16 kg = 71 kg.\n\n2. **Christian's weight:** Christian weighs 8 kg more than Carl, so Christian's weight is 71 kg + 8 kg = 79 kg.\n\n3. **Harry's weight:** Harry weighs 5 kg less than Christian, so Harry's weight is 79 kg - 5 kg = 74 kg.\n\nAnswer: 74 \n",
+   "answer": "74",
+   "ok": true
+  },
+  {
+   "reply": "1. **Calculate the number of red shoeboxes used:** Tim uses (1/3) * 9 red shoeboxes = 3 red shoeboxes.\n\n2. **Calculate the number of red shoeboxes remaining:** Tim has 9 red shoeboxes - 3 red shoeboxes = 6 red shoeboxes left.\n\n3. **Calculate the number of blue shoeboxes remaining:** Tim has 7 blue shoeboxes - 3 blue shoeboxes = 4 blue shoeboxes left.\n\n4. **Total shoeboxes remaining:** Tim has 6 red shoeboxes + 4 blue shoeboxes = 10 shoeboxes left.\n\n\nAnswer: 10 \n",
+   "answer": "10",
+   "ok": true
+  },
+  {
+   "reply": "1. **Find the total number of students in each class:** 80 students / 2 classes = 40 students per class.\n\n2. **Calculate the number of girls in each class:** 40 students * 40% = 16 girls per class.\n\n3. **Calculate the number of boys in each class:** 40 students - 16 girls = 24 boys per class.\n\nAnswer: 24 \n",
+   "answer": "24",
+   "ok": true
+  },
+  {
+   "reply": "Here's the solution step-by-step:\n\n1. **After the rain:** The water volume doubles from 4000 gallons to 4000 * 2 = 8000 gallons.\n\n2. **On the third day:** The volume increases by 6000 gallons, so the total volume becomes 8000 + 6000 = 14000 gallons.\n\n\nAnswer: 14000 \n",
+   "answer": "14000",
+   "ok": true
+  },
+  {
+   "reply": "1. **Calculate the number of remaining pen pals:** Mike had 5 pen pals and stopped being pen pals with 2, so he has 5 - 2 = 3 pen pals left.\n\n2. **Calculate the total number of letters received per week:** Each pen pal sends 2 letters a week, and he has 3 pen pals, so he receives 2 * 3 = 6 letters per week.\n\n3. **Calculate the total number of pages received per week:** Each letter is 5 pages long, and he receives 6 letters, so he receives 5 * 6 = 30 pages per week.\n\n4. **Calculate the total number of pages Mike needs to write per week:** Since he responds in kind, he also needs to write 30 pages per week.\n\n5. **Calculate the total writing time in minutes:** He writes one page every 6 minutes, and he needs to write 30 pages, so it takes him 6 * 30 = 180 minutes.\n\n6. **Calculate the total writing time in hours:** There are 60 minutes in an hour, so he spends 180 / 60 = 3 hours writing per week.\n\nAnswer: 3 \n",
+   "answer": "3",
+   "ok": true
+  },
+  {
+   "reply": "Here's how to solve the problem step-by-step:\n\n1. **Calculate the value of the twenties:** 10 twenties * $20/twenty = $200\n\n2. **Calculate the amount spent from the twenties:** $200 * (3/5) = $120\n\n3. **Calculate the value of the quarters:** 140 quarters * $0.25/quarter = $35\n\n4. **Calculate the total amount spent:** $120 + $35 = $155\n\n\nAnswer: 155 \n",
+   "answer": "155",
+   "ok": true
+  },
+  {
+   "reply": "Here's how to solve this problem step-by-step:\n\n**1. Probability of rolling a number greater than 3:**\n\n* There are three numbers greater than 3 on a six-sided die (4, 5, 6).\n* There are six total possible outcomes.\n* The probability of rolling a number greater than 3 is 3/6 = 1/2.\n\n**2. Probability of rolling two even numbers in a row:**\n\n*  Here's how to think about this:\n    * The first roll can be any even number (2, 4, or 6) - that's 3/6 = 1/2 probability.\n    *  Given that the first roll was even, the second roll can also be any even number (again, 1/2 probability).\n* To get the probability of both events happening, we multiply the individual probabilities: (1/2) * (1/2) = 1/4\n\n**3.  The difference in probability:**\n\n* Subtract the probability of rolling two even numbers from the probability of rolling a number greater than 3: (1/2) - (1/4) = 1/4\n\n**4. Express the difference as a percentage:**\n\n* Multiply the result by 100%: (1/4) * 100% = 25%\n\n\nAnswer: 25 \n",
+   "answer": "25",
+   "ok": true
+  },
+  {
+   "reply": "1. **Understand the ratio:** The ratio 7:13 means that for every 7 teaspoons of sugar, Katy uses 13 cups of water.\n\n2. **Find the total ratio parts:** Add the two parts of the ratio: 7 + 13 = 20\n\n3. **Calculate the value of one ratio part:** Divide the total amount of ingredients (120) by the total ratio parts (20): 120 / 20 = 6\n\n4. **Determine the number of teaspoons of sugar:** Multiply the value of one ratio part (6) by the sugar ratio part (7): 6 * 7 = 42\n\n\nAnswer: 42 \n",
+   "answer": "42",
+   "ok": true
+  },
+  {
+   "reply": "Here's how to solve the problem step-by-step:\n\n1. **Calculate labor cost:** 2.25 hours * $35/hour = $78.75\n\n2. **Calculate total cost:** $40 (visit fee) + $78.75 (labor) + $60 (parts) = $178.75\n\n\nAnswer: 178.75 \n",
+   "answer": "205",
+   "ok": false
+  },
+  {
+   "reply": "1. **Calculate the total number of flowers:** 10 rows * 20 flowers/row = 200 flowers\n2. **Calculate the number of bloomed flowers:** 200 flowers * (4/5) = 160 flowers\n\nAnswer: 160 \n",
+   "answer": "160",
+   "ok": true
+  },
+  {
+   "reply": "Here's the solution step-by-step:\n\n1. **Calculate the total distance traveled in the first four days:** 200 kilometers/day * 4 days = 800 kilometers\n\n2. **Calculate the distance traveled in the next two days:** 800 kilometers * 30% = 240 kilometers\n\n3. **Calculate the total distance traveled in the first six days:** 800 kilometers + 240 kilometers = 1040 kilometers\n\n4. **Calculate the total distance traveled during the second week:** 300 kilometers/day * 7 days = 2100 kilometers\n\n5. **Calculate the total distance traveled during the entire trip:** 1040 kilometers + 2100 kilometers = 3140 kilometers\n\n\nAnswer: 3140 \n",
+   "answer": "3140",
+   "ok": true
+  },
+  {
+   "reply": "Here's how to solve the problem step-by-step:\n\n1. **Calculate the earnings from brownies:** 43 brownies * $3/brownie = $129\n\n2. **Calculate the earnings from cheesecake:** 23 cheesecakes * $4/cheesecake = $92\n\n3. **Add the earnings from both items:** $129 + $92 = $221\n\n\nAnswer: 221 \n",
+   "answer": "221",
+   "ok": true
+  },
+  {
+   "reply": "Here's how to solve the problem step-by-step:\n\n1. **Calculate the total amount removed in a year:** $100/month * 12 months/year = $1200/year\n\n2. **Calculate the total amount removed in two years:** $1200/year * 2 years = $2400\n\n3. **Subtract the total amount removed from the initial savings:** $3000 - $2400 = $600\n\n\nAnswer: 600 \n",
+   "answer": "600",
+   "ok": true
+  },
+  {
+   "reply": "1. **Calculate the total vlogs made in the first three weeks:** 18 + 21 + 15 = 54 vlogs\n\n2. **Subtract the total vlogs made from the target number of vlogs:** 72 - 54 = 18 vlogs\n\nAnswer: 18 \n",
+   "answer": "18",
+   "ok": true
+  },
+  {
+   "reply": "Let 'x' be the original length of the dress.\n\n1. **Extend the length:** Shania extends the dress by 50% of its original length, which is 0.50x.\n\n2. **Total length after extension:** The dress is now x + 0.50x = 1.50x long.\n\n3. **Add the lace trim:** Shania adds 20cm to the bottom, making the final length 1.50x + 20cm.\n\n4. **Set up the equation:** We know the final length is 140cm, so: 1.50x + 20 = 140\n\n5. **Solve for x:**\n   * Subtract 20 from both sides: 1.50x = 120\n   * Divide both sides by 1.50: x = 80\n\nAnswer: 80 \n",
+   "answer": "80",
+   "ok": true
+  },
+  {
+   "reply": "Here's how to solve the problem step-by-step:\n\n1. **Calculate the brokerage fee:** 5% of $350,000 = (5/100) * $350,000 = $17,500\n\n2. **Calculate the transfer fee:** 12% of $350,000 = (12/100) * $350,000 = $42,000\n\n3. **Calculate the total cost of the house:** $350,000 + $17,500 + $42,000 = $410,500\n\n4. **Calculate the difference between the total cost and Mrs. Cruz's budget:** $410,500 - $400,000 = $10,500\n\n\nAnswer: 10500 \n",
+   "answer": "9500",
+   "ok": false
+  },
+  {
+   "reply": "1. **Find half of Raymond's jewels:** 40 jewels / 2 = 20 jewels\n2. **Find how many jewels Aaron has:** 20 jewels + 5 jewels = 25 jewels\n3. **Find how many jewels Siobhan has:** 25 jewels - 2 jewels = 23 jewels\n\nAnswer: 23 \n",
+   "answer": "23",
+   "ok": true
+  },
+  {
+   "reply": "1. A dozen has 12 items, so Mrs. Sherman made 12 bread rolls.\n2. She fed 6 children, leaving 12 - 6 = 6 rolls.\n3. She broke each of the remaining rolls into 8 pieces, so she had 6 * 8 = 48 pieces.\n\n\nAnswer: 48 \n",
+   "answer": "48",
+   "ok": true
+  },
+  {
+   "reply": "1. **Calculate the discount:** 40% of $100 is (40/100) * $100 = $40.\n\n2. **Calculate the price of the red car:** The red car is $40 cheaper than the blue car, so it costs $100 - $40 = $60.\n\n3. **Calculate the total cost:** The total cost of both cars is $100 + $60 = $160.\n\nAnswer: 160 \n",
+   "answer": "160",
+   "ok": true
+  },
+  {
+   "reply": "Here's how to solve the problem step-by-step:\n\n1. **Calculate the usual daily rides:** They ride thrice a day, so that's 3 rides/day.\n\n2. **Calculate total usual rides:** Over 5 days, they ride 3 rides/day * 5 days = 15 rides.\n\n3. **Calculate rides on the extra days:** They ride twice the usual amount on two days, so that's 3 rides/day * 2 = 6 rides/day.\n\n4. **Calculate total rides on the extra days:** Over two days, they ride 6 rides/day * 2 days = 12 rides.\n\n5. **Calculate the total rides for the week:**  Add the usual rides and the extra rides: 15 rides + 12 rides = 27 rides.\n\n\nAnswer: 27 \n",
+   "answer": "54",
+   "ok": false
+  },
+  {
+   "reply": "1. **Find Ella's hourly rate:** Divide her total earnings by the number of hours worked: $33 / 3 hours = $11 per hour.\n\n2. **Calculate earnings for 12 hours:** Multiply her hourly rate by the new number of hours: $11/hour * 12 hours = $132.\n\nAnswer: 132 \n",
+   "answer": "132",
+   "ok": true
+  },
+  {
+   "reply": "Here's how to solve the problem step-by-step:\n\n1. **Friends of invitees:** 100 invited people * 2 friends each = 200 additional people\n2. **Total from invitations:** 100 invited people + 200 friends = 300 people\n3. **Friends Alex invited:** 10 friends * 8 spouses = 80 spouses\n4. **Total attendees:** 300 people + 80 spouses = 380 people\n\n\nAnswer: 380 \n",
+   "answer": "319",
+   "ok": false
+  },
+  {
+   "reply": "Here's how to solve the problem step-by-step:\n\n1. **Calculate the cost for the first half of the year:**\n   * There are 6 months in half a year.\n   * Cost for the first half = $140/month * 6 months = $840\n\n2. **Calculate the discount for the second half of the year:**\n   * Discount = 10% of $140/month = $14/month\n\n3. **Calculate the cost for the second half of the year:**\n   * Cost for the second half = $140/month - $14/month = $126/month\n   * Total cost for the second half = $126/month * 6 months = $756\n\n4. **Calculate the total cost for the year:**\n   * Total cost = Cost for the first half + Cost for the second half\n   * Total cost = $840 + $756 = $1596\n\n\nAnswer: 1596 \n",
+   "answer": "1596",
+   "ok": true
+  },
+  {
+   "reply": "1. **Find the number of photographs Brittany's phone can hold:**\n   * Jamal's phone holds 1800 photographs, and that's 6 times more than Brittany's.\n   * Divide Jamal's capacity by 6: 1800 photographs / 6 = 300 photographs\n\n2. **Find the number of birds in Jamal's photograph:**\n   * Brittany's phone can hold 300 photographs, which is 50 times more than the number of birds in Jamal's photo.\n   * Divide Brittany's capacity by 50: 300 photographs / 50 = 6 birds\n\nAnswer: 6 \n",
+   "answer": "6",
+   "ok": true
+  },
+  {
+   "reply": "1. **Find Robert's candies:** Since John has twice as many candies as Robert, and John has 54 candies, Robert has 54 / 2 = 27 candies.\n\n2. **Find James' candies:** James has 6 more candies than Robert, so James has 27 + 6 = 33 candies.\n\n3. **Find the difference:** John has 54 candies and James has 33 candies, so John has 54 - 33 = 21 more candies than James.\n\nAnswer: 21 \n",
+   "answer": "21",
+   "ok": true
+  },
+  {
+   "reply": "Here's how to solve the problem step-by-step:\n\n1. **Calculate the number of flashlights:** There are 4 people, and each person gets a flashlight, so there are 4 flashlights.\n\n2. **Calculate the number of rooms with small candles:** Half the rooms have small candles, so that's 8 rooms / 2 = 4 rooms.\n\n3. **Calculate the number of small candles:** Each of those 4 rooms has 4 small candles, for a total of 4 rooms * 4 candles/room = 16 small candles.\n\n4. **Calculate the number of rooms with medium candles:** The other half of the rooms have medium candles, so that's also 8 rooms / 2 = 4 rooms.\n\n5. **Calculate the number of medium candles:** Each of those 4 rooms has 5 medium candles, for a total of 4 rooms * 5 candles/room = 20 medium candles.\n\n6. **Calculate the total number of candles:** There are 16 small candles + 20 medium candles = 36 candles.\n\n7. **Calculate the total number of candles and flashlights:** There are 36 candles + 4 flashlights = 40 candles and flashlights.\n\n\nAnswer: 40 \n",
+   "answer": "56",
+   "ok": false
+  },
+  {
+   "reply": "1. **Calculate Toni's plants:**\n   - Toni has 60% more plants than Frederick's 10 plants.\n   - 60% of 10 is (60/100) * 10 = 6 plants.\n   - Toni has 10 + 6 = 16 plants.\n\n2. **Calculate Shondra's plants:**\n   - Shondra has 7 fewer plants than Toni's 16 plants.\n   - Shondra has 16 - 7 = 9 plants.\n\nAnswer: 9 \n",
+   "answer": "9",
+   "ok": true
+  },
+  {
+   "reply": "1. **Calculate the number of red hats:** Half of the 100 hats are red, so Skyler has 100 / 2 = 50 red hats.\n\n2. **Calculate the number of hats that are not red:**  This is 100 - 50 = 50 hats.\n\n3. **Calculate the number of blue hats:** 3/5 of the remaining hats are blue, so Skyler has (3/5) * 50 = 30 blue hats.\n\n4. **Calculate the number of white hats:** The rest of the hats are white, so Skyler has 50 - 30 = 20 white hats.\n\nAnswer: 20 \n",
+   "answer": "20",
+   "ok": true
+  },
+  {
+   "reply": "Here's how to solve the problem step-by-step:\n\n1. **Find Dana's running speed:** Since she skips at half her running speed, her running speed is 3 miles per hour * 2 = 6 miles per hour.\n\n2. **Find Dana's walking speed:** Her running speed is four times her walking speed, so her walking speed is 6 miles per hour / 4 = 1.5 miles per hour.\n\n3. **Calculate the time spent running and walking:** She spends one-third of the time running, which is 6 hours * (1/3) = 2 hours.  She spends two-thirds of the time walking, which is 6 hours * (2/3) = 4 hours.\n\n4. **Calculate the distance covered running:** She runs for 2 hours at 6 miles per hour, covering 2 hours * 6 miles per hour = 12 miles.\n\n5. **Calculate the distance covered walking:** She walks for 4 hours at 1.5 miles per hour, covering 4 hours * 1.5 miles per hour = 6 miles.\n\n6. **Calculate the total distance traveled:**  She travels a total of 12 miles + 6 miles = 18 miles.\n\n\nAnswer: 18 \n",
+   "answer": "18",
+   "ok": true
+  },
+  {
+   "reply": "1. **Find the total number of pages:** 4 + 20 + 7 + 8 = 39 pages\n2. **Find the number of pages left to read:** 39 - 15 = 24 pages\n3. **Divide the remaining pages by the number of days:** 24 / 4 = 6 pages\n\n\nAnswer: 6 \n",
+   "answer": "6",
+   "ok": true
+  },
+  {
+   "reply": "Let's break this problem down:\n\n* **Let 'x' represent the number of strawberry cubes.**\n\n* **Blueberry cubes:** Mary makes 5 times the number of strawberry cubes minus 4, so she makes 5x - 4 blueberry cubes.\n\n* **Total cubes:** The total number of ice cubes is the sum of strawberry and blueberry cubes: x + (5x - 4) = 116\n\n* **Combine like terms:** 6x - 4 = 116\n\n* **Add 4 to both sides:** 6x = 120\n\n* **Divide both sides by 6:** x = 20\n\n* **Blueberry cubes:** Now that we know x = 20 (strawberry cubes), we can find the number of blueberry cubes: 5 * 20 - 4 = 100 - 4 = 96\n\nAnswer: 96 \n",
+   "answer": "96",
+   "ok": true
+  },
+  {
+   "reply": "Here's how to solve the problem step-by-step:\n\n1. **Calculate the total time needed:**\n   - Baking time: 30 minutes\n   - Cooling time: 2 hours = 120 minutes\n   - Frosting time: 10 minutes\n   - Batter time: 20 minutes\n   - Total time: 30 + 120 + 10 + 20 = 180 minutes\n\n2. **Convert total time to hours and minutes:**\n   - 180 minutes / 60 minutes/hour = 3 hours\n\n3. **Subtract the total time from the desired serving time:**\n   - 5:00 pm - 3 hours = 2:00 pm\n\n\nAnswer: 1400 \n",
+   "answer": "2",
+   "ok": false
+  },
+  {
+   "reply": "Here's how to solve the problem step-by-step:\n\n1. **Calculate apples from shortest trees:** Joanne gathered half the amount from the shortest trees compared to the tallest trees, so she gathered 30 apples / 2 = 15 apples from the shortest trees.\n\n2. **Calculate sister's apples from tallest trees:** Joanne's sister gathered twice the amount from the tallest trees compared to Joanne, so she gathered 30 apples * 2 = 60 apples from the tallest trees.\n\n3. **Calculate sister's apples from shortest trees:** Joanne's sister gathered three times the amount from the shortest trees compared to Joanne, so she gathered 15 apples * 3 = 45 apples from the shortest trees.\n\n4. **Calculate total apples gathered by the sisters from tallest and shortest trees:** Together, they gathered 60 apples + 30 apples + 45 apples + 15 apples = 150 apples from the tallest and shortest trees.\n\n5. **Calculate apples gathered from average trees:** Since they gathered a combined total of 500 apples, Joanne must have gathered 500 apples - 150 apples = 350 apples from the average trees.\n\n\nAnswer: 350 \n",
+   "answer": "350",
+   "ok": true
+  },
+  {
+   "reply": "Here's how to solve the problem step-by-step:\n\n1. **Calculate the total cost for one week:** 7 days * $12/day = $84\n\n2. **Calculate the total cost for two weeks:** $84/week * 2 weeks = $168\n\n\nAnswer: 168 \n",
+   "answer": "168",
+   "ok": true
+  },
+  {
+   "reply": "1. **Birds flying overhead:** (2/3) * 6 birds = 4 birds\n2. **Birds feeding:** 3 groups * 8 birds/group = 24 birds\n3. **Total birds:** 6 birds + 4 birds + 24 birds = 34 birds \n\nAnswer: 34 \n",
+   "answer": "34",
+   "ok": true
+  },
+  {
+   "reply": "1. **Find Beth's age:** Beth is 5 years older than Erica, who is 30. So, Beth is 30 + 5 = 35 years old.\n\n2. **Find Alice's age:** Alice is 7 years older than Beth, who is 35. So, Alice is 35 + 7 = 42 years old.\n\n3. **Find the age difference:** The difference between Alice's age (42) and Erica's age (30) is 42 - 30 = 12.\n\nAnswer: 12 \n",
+   "answer": "12",
+   "ok": true
+  },
+  {
+   "reply": "1. **Calculate total pages:** Mike needs to read 200 pages.\n2. **Calculate total days:** Mike has 30 days to complete the assignment.\n3. **Calculate days to finish:** Mike reads 10 pages per day, so he'll take 200 pages / 10 pages/day = 20 days to finish.\n4. **Calculate days before deadline:** Mike will finish 30 days - 20 days = 10 days before the deadline. \n\nAnswer: 10 \n",
+   "answer": "10",
+   "ok": true
+  },
+  {
+   "reply": "Here's how to solve the problem step-by-step:\n\n1. **Calculate the initial yearly cost:** Pauline visits 3 times a year at $2 per visit, so she spends 3 * $2 = $6 per year.\n\n2. **Calculate the cost increase:** The price increases by 150%, so the new price is $2 * 1.50 = $3 per visit.\n\n3. **Calculate the yearly cost after the increase:**  After the price increase, Pauline spends 3 * $3 = $9 per year.\n\n4. **Calculate the total cost for the first 5 years:** Over 5 years, she spends $6 * 5 = $30.\n\n5. **Calculate the total cost for the next 3 years:** Over the next 3 years, she spends $9 * 3 = $27.\n\n6. **Calculate the total cost:** Pauline spent a total of $30 + $27 = $57.\n\n\nAnswer: 57 \n",
+   "answer": "75",
+   "ok": false
+  },
+  {
+   "reply": "1. **Calculate the total number of plants Mary already has:** 2 plants/ledge * 40 ledges = 80 plants\n2. **Calculate the total number of plants Mary has now:** 80 plants + 18 plants = 98 plants\n3. **Calculate the number of plants Mary will give away:** 40 ledges * 1 plant/ledge = 40 plants\n4. **Calculate the number of plants Mary will have left:** 98 plants - 40 plants = 58 plants\n\n\nAnswer: 58 \n",
+   "answer": "58",
+   "ok": true
+  },
+  {
+   "reply": "Here's how to solve the problem step-by-step:\n\n1. **Jim's points:** Jim has 3 points less than Mike's 21 points, so Jim has 21 - 3 = 18 points.\n\n2. **Tony's points:** Tony has 2 times more points than Mike's 21 points, so Tony has 21 * 2 = 42 points.\n\n3. **Total points before round 4:**  Before the extra points, the total points are 21 + 18 + 42 = 81 points.\n\n4. **Extra points:** Mike and Tony both have over 20 points, so they each get an extra point.\n\n5. **Final points:**\n   * Mike: 21 + 1 = 22 points\n   * Jim: 18 points \n   * Tony: 42 + 1 = 43 points\n\n6. **Total points after round 4:** The total points after the extra points are 22 + 18 + 43 = 83 points.\n\n\nAnswer: 83 \n",
+   "answer": "83",
+   "ok": true
+  },
+  {
+   "reply": "Here's how to solve the problem step-by-step:\n\n1. **Calculate Matteo's distance:**\n   * Distance = Speed x Time\n   * Distance = 55 miles/hour * 4 hours\n   * Distance = 220 miles\n\n2. **Calculate Shandy's distance:**\n   * Distance = Speed x Time\n   * Distance = 45 miles/hour * 10 hours\n   * Distance = 450 miles\n\n3. **Find the difference in distance:**\n   * Difference = Shandy's distance - Matteo's distance\n   * Difference = 450 miles - 220 miles\n   * Difference = 230 miles\n\nAnswer: 230 \n",
+   "answer": "230",
+   "ok": true
+  },
+  {
+   "reply": "1. **Calculate the total width of the windows:** 5 windows * 35 inches/window = 175 inches\n2. **Calculate the amount of fabric Luke needs:** 175 inches * 2 = 350 inches\n\nAnswer: 350 \n",
+   "answer": "350",
+   "ok": true
+  },
+  {
+   "reply": "1. **Calculate the cost of the milk:** 5 packs * $3/pack = $15\n2. **Calculate the cost of the apples:** 4 apples * $1.50/apple = $6\n3. **Calculate the total cost of the chicken, milk, and apples:** $12 + $15 + $6 = $33\n4. **Subtract the cost of the chicken, milk, and apples from the total cost to find the cost of the pizza:** $50 - $33 = $17\n5. **Divide the cost of the pizza by the price per box to find the number of boxes:** $17 / $8.50/box = 2\n\n\nAnswer: 2 \n",
+   "answer": "2",
+   "ok": true
+  },
+  {
+   "reply": "Here's the solution step-by-step:\n\n**Day 1:**\n\n* Pushups: 100\n* Squats: 50\n* Dumbbell Presses: 20\n* Total Day 1: 100 + 50 + 20 = 170\n\n**Day 2:**\n\n* Pushups: 100 + 20 = 120\n* Squats: 50 - 10 = 40\n* Dumbbell Presses: 20 * 2 = 40\n* Total Day 2: 120 + 40 + 40 = 200\n\n**Total for Two Days:**\n\n* Total: 170 + 200 = 370\n\n\nAnswer: 370 \n",
+   "answer": "370",
+   "ok": true
+  },
+  {
+   "reply": "1. **Calculate the total number of stuffed animals Bubbles has:** 3 puppies + 5 koalas + 2 zebras + 4 frogs = 14 stuffed animals.\n\n2. **Calculate the desired number of stuffed goats:** 30% of 14 = (30/100) * 14 = 4.2 stuffed goats.\n\n3. **Since Bubbles can't buy parts of stuffed animals, round up to the nearest whole number:** 4.2 rounds up to 5.\n\n\nAnswer: 5 \n",
+   "answer": "6",
+   "ok": false
+  },
+  {
+   "reply": "1. **Calculate earnings from eggplants:** 20 eggplants * $3/eggplant = $60\n\n2. **Calculate remaining earnings needed:** $135 - $60 = $75\n\n3. **Calculate the price per ear of corn:** $75 / 25 ears = $3/ear\n\nAnswer: 3 \n",
+   "answer": "3",
+   "ok": true
+  },
+  {
+   "reply": "1. Find half of Leila's money: $100 / 2 = $50\n2. Add Leila's gift to Ali's original amount: $21 + $50 = $71\n\nAnswer: 71 \n",
+   "answer": "71",
+   "ok": true
+  },
+  {
+   "reply": "1. **Anne's height:** Anne is twice Albert's size, so Anne is 36\" * 2 = 72\" tall.\n\n2. **Jackie's current height:** Jackie is 2\" shorter than Anne, so Jackie is 72\" - 2\" = 70\" tall.\n\n3. **Jackie's height before summer:** Jackie grew 3\" over the summer, so before summer she was 70\" - 3\" = 67\" tall.\n\n\nAnswer: 67 \n",
+   "answer": "67",
+   "ok": true
+  },
+  {
+   "reply": "1. **Calculate the total number of people:** 25 men + 15 women = 40 people\n\n2. **Calculate the number of people who left:** (1/4) * 40 people = 10 people\n\n3. **Calculate the number of people who stayed:** 40 people - 10 people = 30 people\n\n4. **Calculate the number of women who left:**  Since 22 men stayed, the remaining 30 - 22 = 8 people must be women.\n\nAnswer: 8 \n",
+   "answer": "8",
+   "ok": true
+  },
+  {
+   "reply": "1. **Calculate the night temperature:** 45 degrees (day) - 33 degrees = 12 degrees.\n\n2. **Determine the temperature difference:** 32 degrees (freezing point) - 12 degrees (night temperature) = 20 degrees.\n\n3. **Calculate the number of logs needed:** 20 degrees / 5 degrees per log = 4 logs.\n\n\nAnswer: 4 \n",
+   "answer": "4",
+   "ok": true
+  },
+  {
+   "reply": "1. **Calculate total hot dogs needed:** 20 guests * 2 hot dogs/guest = 40 hot dogs\n2. **Calculate hot dogs to buy:** 40 hot dogs - 4 hot dogs (leftover) = 36 hot dogs\n3. **Calculate the number of packs needed:** 36 hot dogs / 6 hot dogs/pack = 6 packs\n4. **Calculate the total cost:** 6 packs * $2/pack = $12\n\n\nAnswer: 12 \n",
+   "answer": "12",
+   "ok": true
+  },
+  {
+   "reply": "1. **Convert Rob's time to minutes:** 2 hours * 60 minutes/hour = 120 minutes\n\n2. **Calculate double Rob's time:** 120 minutes * 2 = 240 minutes\n\n3. **Add the extra time Royce takes:** 240 minutes + 40 minutes = 280 minutes\n\nAnswer: 280 \n",
+   "answer": "280",
+   "ok": true
+  },
+  {
+   "reply": "Let's break this problem down step by step:\n\n**Let's use variables:**\n\n* Let Wendy's current age be \"W\"\n* Let Colin's current age be \"C\"\n\n**Set up equations based on the given information:**\n\n* **Statement 1:** Wendy is five times as old as Colin will be seven years from now.\n   * Colin's age in seven years: C + 7\n   * Equation: W = 5(C + 7) \n\n* **Statement 2:** In 25 years, Colin will be a third as old as Wendy is now.\n   * Colin's age in 25 years: C + 25\n   * Wendy's age in 25 years: W + 25\n   * Equation: C + 25 = (1/3)(W)\n\n**Now we have two equations, and we can solve for our two unknowns:**\n\n1. **Simplify the equations:**\n   * Equation 1: W = 5C + 35\n   * Equation 2: C + 25 = (W/3)\n\n2. **Solve for W in Equation 1:**\n   * W = 5C + 35\n\n3. **Substitute this value of W into Equation 2:**\n   * C + 25 = (5C + 35) / 3\n\n4. **Solve for C:**\n   * 3C + 75 = 5C + 35\n   * 40 = 2C\n   * C = 20\n\n**Answer: 20**",
+   "answer": "20",
+   "ok": true
+  },
+  {
+   "reply": "1. **Add up all the scores:** 50 + 80 + 80 + 60 + 40 + 90 + 100 + 70 + 60 = 630\n\n2. **Count the total number of scores:** There are 9 scores.\n\n3. **Divide the sum of the scores by the number of scores:** 630 / 9 = 70\n\nAnswer: 70 \n",
+   "answer": "70",
+   "ok": true
+  },
+  {
+   "reply": "1. **Calculate total days:** Three weeks is equal to 3 weeks * 7 days/week = 21 days.\n\n2. **Calculate total walking time:** Jason wants to walk for 240 minutes in total.\n\n3. **Calculate daily walking time:**  He walks 4 days a week, so he needs to walk 240 minutes / 4 days = 60 minutes per day.\n\n\nAnswer: 60 \n",
+   "answer": "20",
+   "ok": false
+  },
+  {
+   "reply": "1. **Calculate the total number of apple juice bottles:** 9 coupons * 100 bottles/coupon = 900 bottles\n2. **Calculate the total apple juice needed for the students:** 29 students * 2 bottles/student = 58 bottles\n3. **Calculate the remaining apple juice:** 900 bottles - 58 bottles = 842 bottles\n \nAnswer: 842 \n",
+   "answer": "842",
+   "ok": true
+  },
+  {
+   "reply": "1. **Find the speed of the slow lane car:** The slow lane car travels at half the speed of the fast lane car, so its speed is 60 miles/hour / 2 = 30 miles/hour.\n\n2. **Calculate the time taken by the fast lane car:**  Time = Distance / Speed.  The fast lane car traveled 480 miles at 60 miles/hour, so it took 480 miles / 60 miles/hour = 8 hours.\n\n3. **Calculate the time taken by the slow lane car:**  The slow lane car also traveled 480 miles but at 30 miles/hour. Therefore, it took 480 miles / 30 miles/hour = 16 hours.\n\nAnswer: 16 \n",
+   "answer": "16",
+   "ok": true
+  },
+  {
+   "reply": "1. **Find the total candy:** 3 pounds + 5 pounds + 4 pounds = 12 pounds\n2. **Divide the total candy by the number of people:** 12 pounds / 3 people = 4 pounds per person\n\nAnswer: 4 \n",
+   "answer": "4",
+   "ok": true
+  },
+  {
+   "reply": "Here's how to solve the problem step-by-step:\n\n1. **Calculate Bill's share:** (1/3) * 12 slices = 4 slices\n\n2. **Calculate Mark's share:** (1/4) * 12 slices = 3 slices\n\n3. **Calculate the total slices eaten by Bill and Mark:** 4 slices + 3 slices = 7 slices\n\n4. **Calculate the total slices eaten:** 7 slices + 2 slices = 9 slices\n\n5. **Calculate the number of slices left:** 12 slices - 9 slices = 3 slices\n\n\nAnswer: 3 \n",
+   "answer": "3",
+   "ok": true
+  },
+  {
+   "reply": "1. **Find the number of groups:** 90 people / 9 people per group = 10 groups\n2. **Find the number of groups that brought back seashells:** (3/5) * 10 groups = 6 groups\n3. **Calculate the total seashells brought back:** 6 groups * 2 seashells per group = 12 seashells\n\nAnswer: 12 \n",
+   "answer": "108",
+   "ok": false
+  },
+  {
+   "reply": "1. **Calculate the total number of basketball cards:** 6 decks * 25 cards/deck = 150 cards\n2. **Calculate the total number of baseball cards:** 5 boxes * 40 cards/box = 200 cards\n3. **Calculate the total number of cards:** 150 cards + 200 cards = 350 cards\n4. **Calculate the number of cards given to students:** 350 cards - 50 cards = 300 cards\n5. **Calculate the number of students:** 300 cards / 10 cards/student = 30 students\n\n\nAnswer: 30 \n",
+   "answer": "30",
+   "ok": true
+  },
+  {
+   "reply": "1. **Calculate the amount of blood a shark has:** A shark has three times the blood of a whale, so a shark has 40 gallons * 3 = 120 gallons of blood.\n\n2. **Calculate the total blood of ten sharks:** Ten sharks have a total of 120 gallons/shark * 10 sharks = 1200 gallons of blood.\n\nAnswer: 1200 \n",
+   "answer": "1200",
+   "ok": true
+  },
+  {
+   "reply": "Here's how to solve the problem step-by-step:\n\n1. **Calculate the dog food needed for the first 180 days:** 1 cup/day * 180 days = 180 cups\n\n2. **Calculate the number of bags needed for the first 180 days:** 180 cups / 110 cups/bag = 1.64 bags. Since Cecilia can't buy parts of bags, she'll need 2 bags.\n\n3. **Calculate the number of bags needed for the rest of the year:**  There are 365 days in a year, so Cecilia needs dog food for 365 days - 180 days = 185 days.\n\n4. **Calculate the dog food needed for the remaining days:** 185 days * 2 cups/day = 370 cups\n\n5. **Calculate the number of bags needed for the remaining days:** 370 cups / 110 cups/bag = 3.36 bags. Again, Cecilia can't buy parts of bags, so she'll need 4 bags.\n\n6. **Calculate the total number of bags needed for the year:** 2 bags + 4 bags = 6 bags\n\n\n\nAnswer: 6 \n",
+   "answer": "5",
+   "ok": false
+  },
+  {
+   "reply": "Let 'x' represent the number of coffee mugs.\n\n1. **Set up the equation:**\n   Four times the number of mugs is 4x.\n   Eight more than that is 4x + 8.\n   This equals 40: 4x + 8 = 40\n\n2. **Solve for x:**\n   Subtract 8 from both sides: 4x = 32\n   Divide both sides by 4: x = 8\n\nAnswer: 8 \n",
+   "answer": "8",
+   "ok": true
+  },
+  {
+   "reply": "Here's how to solve the problem step-by-step:\n\n1. **Calculate pizzas eaten by the glee club:** 20 pizzas * 70% = 14 pizzas\n\n2. **Calculate pizzas left from the glee club:** 20 pizzas - 14 pizzas = 6 pizzas\n\n3. **Calculate pizzas ordered by the football team:** 20 pizzas * 2 = 40 pizzas\n\n4. **Calculate pizzas eaten by the football team:** 40 pizzas * 80% = 32 pizzas\n\n5. **Calculate pizzas left from the football team:** 40 pizzas - 32 pizzas = 8 pizzas\n\n6. **Calculate the total pizzas left:** 6 pizzas + 8 pizzas = 14 pizzas\n\n\nAnswer: 14 \n",
+   "answer": "14",
+   "ok": true
+  },
+  {
+   "reply": "1. **Dachshund's weight:** The Dachshund weighed twice as much as the Affenpinscher, who weighed 10 pounds. So the Dachshund weighed 2 * 10 = 20 pounds.\n\n2. **Papillon's weight:** The Papillon weighed one-fourth as much as the Dachshund, who weighed 20 pounds. So the Papillon weighed 20 / 4 = 5 pounds.\n\n3. **Mastiff's weight:** The Mastiff weighed 44 times the weight of the Papillon, who weighed 5 pounds. So the Mastiff weighed 44 * 5 = 220 pounds.\n\nAnswer: 220 \n",
+   "answer": "220",
+   "ok": true
+  },
+  {
+   "reply": "Here's how to solve the problem step-by-step:\n\n1. **Jeffrey's balls:** Jason carried twice as many balls as Jeffrey, and Jason carried 2 balls. So Jeffrey carried 2 / 2 = 1 ball.\n\n2. **Jordan's balls:** Jordan carried twice as many balls as Jason, who carried 2 balls. So Jordan carried 2 * 2 = 4 balls.\n\n3. **Total balls:** To find the total number of balls, add the number carried by each boy: 1 + 2 + 4 = 7 balls.\n\n\nAnswer: 7 \n",
+   "answer": "7",
+   "ok": true
+  },
+  {
+   "reply": "Here's how to solve the problem step-by-step:\n\n1. **Calculate the total cost of the cars:** 12 cars * $20,000/car = $240,000\n\n2. **Calculate the tax amount:** $240,000 * 0.10 = $24,000\n\n3. **Calculate the total registration cost:** 12 cars * $1,000/car = $12,000\n\n4. **Calculate the total cost:** $240,000 + $24,000 + $12,000 = $276,000\n\n\nAnswer: 276000 \n",
+   "answer": "276000",
+   "ok": true
+  },
+  {
+   "reply": "Here's how to solve the problem step-by-step:\n\n1. **Anna's silver pesos:** Anna has twice as many silver pesos as Axel, who has 50. So Anna has 2 * 50 = 100 silver pesos.\n\n2. **Anna's gold pesos:** Anna has 40 more gold pesos than Axel, who has 80. So Anna has 80 + 40 = 120 gold pesos.\n\n3. **Axel's total pesos:** Axel has 50 silver pesos + 80 gold pesos = 130 pesos.\n\n4. **Anna's total pesos:** Anna has 100 silver pesos + 120 gold pesos = 220 pesos.\n\n5. **Total pesos together:** Together they have 130 pesos + 220 pesos = 350 pesos.\n\n\nAnswer: 350 \n",
+   "answer": "350",
+   "ok": true
+  },
+  {
+   "reply": "1. **Start with Mulan's initial amount:** $40\n2. **Add her father's gift:** $40 + $100 = $140\n3. **Calculate the cost of the jeans:** 2 pairs * $30/pair = $60\n4. **Calculate the total amount spent:** $60 + $20 = $80\n5. **Subtract the total spending from her total money:** $140 - $80 = $60\n\n\nAnswer: 60 \n",
+   "answer": "60",
+   "ok": true
+  },
+  {
+   "reply": "Here's how to solve the problem step-by-step:\n\n**Step 1: Calculate the distance covered in the first four weeks**\n\n* Distance per week: 5 rides * 25 kilometers/ride = 125 kilometers\n* Total distance in four weeks: 125 kilometers/week * 4 weeks = 500 kilometers\n\n**Step 2: Calculate the distance covered in the next three weeks**\n\n* Distance per week: 2 rides * 60 kilometers/ride = 120 kilometers\n* Total distance in three weeks: 120 kilometers/week * 3 weeks = 360 kilometers\n\n**Step 3: Calculate the total distance covered**\n\n* Total distance: 500 kilometers + 360 kilometers = 860 kilometers\n\n\nAnswer: 860 \n",
+   "answer": "860",
+   "ok": true
+  },
+  {
+   "reply": "Here's how to solve the problem step-by-step:\n\n1. **Convert feet to inches:** 6 feet * 12 inches/foot = 72 inches\n\n2. **Second child's height:** 72 inches + 2 inches = 74 inches\n\n3. **Third child's height:** 74 inches - 5 inches = 69 inches\n\n4. **Fourth child's height:** 69 inches + 3 inches = 72 inches\n\n\nAnswer: 72 \n",
+   "answer": "72",
+   "ok": true
+  },
+  {
+   "reply": "Here's how to solve the problem step-by-step:\n\n1. **Find Adrian's age:**\n   - Harriet is 21 years old, and Adrian is three times her age.\n   - Adrian's age = 3 * 21 = 63 years old\n\n2. **Find Zack's age:**\n   - Harriet is half Zack's age.\n   - Zack's age = 2 * 21 = 42 years old\n\n3. **Calculate the total age in three years:**\n   - Harriet's age in three years = 21 + 3 = 24 years\n   - Adrian's age in three years = 63 + 3 = 66 years\n   - Zack's age in three years = 42 + 3 = 45 years\n   - Total age in three years = 24 + 66 + 45 = 135 years\n\n4. **Calculate the average age in three years:**\n   - Average age = Total age / Number of people\n   - Average age = 135 / 3 = 45 years\n\n\nAnswer: 45 \n",
+   "answer": "45",
+   "ok": true
+  },
+  {
+   "reply": "1. **Calculate the total earnings:** Sarah will earn 20 meters * $2/meter = $40.\n2. **Calculate the cost of the new rope:** The new rope will cost 20 meters * $1.5/meter = $30.\n3. **Calculate the profit:** Sarah's profit will be $40 - $30 = $10.\n\n\nAnswer: 10 \n",
+   "answer": "10",
+   "ok": true
+  },
+  {
+   "reply": "1. Calculate the amount saved by making the wallpaper DIY: $400 * 0.20 = $80\n2. Subtract the savings from the original price: $400 - $80 = $320\n\n\nAnswer: 320 \n",
+   "answer": "320",
+   "ok": true
+  },
+  {
+   "reply": "Here's how to solve the problem step-by-step:\n\n1. **Calculate candidate B's votes:**\n   - Candidate B got 50% more than candidate A's 20% votes.\n   - 50% of 20% is (50/100) * 20 = 10%\n   - Candidate B got 20% + 10% = 30% of the votes.\n\n2. **Calculate the total votes for candidates A and B:**\n   - Together, they got 20% + 30% = 50% of the votes.\n\n3. **Calculate candidate C's votes:**\n   - Candidate C got the remaining votes, which is 100% - 50% = 50% of the votes.\n\n4. **Calculate the number of votes candidate C received:**\n   -  50% of 100 voters is (50/100) * 100 = 50 votes.\n\n\nAnswer: 50 \n",
+   "answer": "50",
+   "ok": true
+  },
+  {
+   "reply": "1. **Servings needed:** Cynthia eats 1 serving per night for 60 days, so she needs 1 * 60 = 60 servings.\n\n2. **Cartons needed:** Each carton has 15 servings, so she needs 60 / 15 = 4 cartons.\n\n3. **Total cost:** Each carton costs $4.00, so 4 cartons will cost 4 * $4.00 = $16.00.\n\n\nAnswer: 16 \n",
+   "answer": "16",
+   "ok": true
+  },
+  {
+   "reply": "Here's how to solve the problem step-by-step:\n\n1. **Calculate daily doughnut production:** 10 dozen doughnuts * 12 doughnuts/dozen = 120 doughnuts\n\n2. **Calculate daily earnings:** 120 doughnuts * $2/doughnut = $240\n\n3. **Calculate June earnings:** June has 30 days * $240/day = $7200\n\nAnswer: 7200 \n",
+   "answer": "7200",
+   "ok": true
+  },
+  {
+   "reply": "Here's how to solve the problem step-by-step:\n\n1. **Find the number of apples sold on Monday:** Lucy sold $56 worth of apples at $4 each, so she sold $56 / $4 = 14 apples on Monday.\n\n2. **Find the number of apples picked on Wednesday:** Lucy picked double the number of apples on Wednesday compared to Tuesday, so she picked 12 * 2 = 24 apples on Wednesday.\n\n3. **Find the total number of apples picked:** Lucy picked a total of 14 + 12 + 24 = 50 apples over the three days.\n\n\nAnswer: 50 \n",
+   "answer": "50",
+   "ok": true
+  },
+  {
+   "reply": "Here's how to solve this problem step-by-step:\n\n1. **Exploding Candles:** \n   *  Since 99% of the candles are guaranteed not to explode, 1% are likely to explode.\n   *  Calculate the number of exploding candles: 50000 candles * 0.01 = 500 candles\n\n2. **Wet Dog Smell:**\n   * 5% of the exploding candles also have the wet dog smell defect.\n   * Calculate the number of exploding candles with the wet dog smell: 500 candles * 0.05 = 25 candles\n\nAnswer: 25 \n",
+   "answer": "25",
+   "ok": true
+  },
+  {
+   "reply": "1. **Find Jane's age:** Jane is 3 years younger than Quinn, who is 30. So Jane is 30 - 3 = 27 years old.\n\n2. **Find Trent's age:** Trent is 5 years older than Jane, who is 27. So Trent is 27 + 5 = 32 years old.\n\nAnswer: 32 \n",
+   "answer": "32",
+   "ok": true
+  },
+  {
+   "reply": "1. **Find the number of Pomeranians:** (2/3) * 27 puppies = 18 Pomeranians\n2. **Find the number of girl Pomeranians:** (1/3) * 18 Pomeranians = 6 girl Pomeranians\n\nAnswer: 6 \n",
+   "answer": "6",
+   "ok": true
+  },
+  {
+   "reply": "1. **Calculate the total jello cups needed:** 30 kids * 4 jello cups/kid = 120 jello cups\n2. **Calculate the number of jello boxes needed:** 120 jello cups / 10 jello cups/box = 12 boxes\n3. **Calculate the total cost:** 12 boxes * $1.25/box = $15.00\n\nAnswer: 15.00 \n",
+   "answer": "15",
+   "ok": true
+  },
+  {
+   "reply": "Here's how to solve the problem step-by-step:\n\n1. **Calculate the discount:** 80% of $400 is (80/100) * $400 = $320\n\n2. **Calculate the price of the used radiator:** $400 - $320 = $80\n\n3. **Calculate the mechanic's labor cost:** 3 hours * $50/hour = $150\n\n4. **Calculate the total cost:** $80 + $150 = $230\n\n\nAnswer: 230 \n",
+   "answer": "230",
+   "ok": true
+  },
+  {
+   "reply": "Here's how to solve the problem step-by-step:\n\n**Week 1:**\n\n* Alani: 20 stories\n* Braylen: 40 stories\n* Margot: 60 stories\n* Total week 1 stories: 20 + 40 + 60 = 120 stories\n\n**Week 2:**\n\n* Alani: 20 * 2 = 40 stories\n* Braylen: 40 * 2 = 80 stories\n* Margot: 60 * 2 = 120 stories\n* Total week 2 stories: 40 + 80 + 120 = 240 stories\n\n**Total Stories:**\n\n* Total stories written: 120 + 240 = 360 stories\n\n\nAnswer: 360 \n",
+   "answer": "360",
+   "ok": true
+  },
+  {
+   "reply": "Here's how to solve the problem step-by-step:\n\n1. **Calculate the total number of pencils:** 30 students * 10 pencils/student = 300 pencils\n\n2. **Calculate the number of pencils used after two months:** 300 pencils * (1/5) = 60 pencils\n\n3. **Calculate the number of pencils remaining after two months:** 300 pencils - 60 pencils = 240 pencils\n\n4. **Calculate the number of pencils left at the end of the year:** 240 pencils * (1/3) = 80 pencils\n\n\nAnswer: 80 \n",
+   "answer": "80",
+   "ok": true
+  },
+  {
+   "reply": "Here's how to solve the problem step-by-step:\n\n* **Weekday miles:** Pancho walks 20 miles/day * 5 weekdays = 100 miles\n* **Weekend miles:** Pancho walks 10 miles/day * 2 weekend days = 20 miles\n* **Total weekly miles:** 100 miles (weekday) + 20 miles (weekend) = 120 miles\n\nAnswer: 120 \n",
+   "answer": "120",
+   "ok": true
+  },
+  {
+   "reply": "Here's how to solve the problem step-by-step:\n\n1. **Lemons per year:** Tim gets 5 trees * 6 lemons/tree = 30 lemons per year.\n\n2. **Lemons per decade:** A decade is 10 years, so he gets 30 lemons/year * 10 years = 300 lemons.\n\n\nAnswer: 300 \n",
+   "answer": "300",
+   "ok": true
+  },
+  {
+   "reply": "1. **Calculate the number of girls:** 52 members * 50% = 26 girls\n2. **Calculate the number of girls who couldn't make it:** 26 girls / 2 = 13 girls\n3. **Calculate the number of girls who performed:** 26 girls - 13 girls = 13 girls\n4. **Calculate the total number of performers:** 13 girls + 3 teachers = 16 people\n\n\nAnswer: 16 \n",
+   "answer": "16",
+   "ok": true
+  },
+  {
+   "reply": "Here's how to solve the problem step-by-step:\n\n1. **Calculate Jairus' earnings:** Jairus earns $0.8 per task and completed 20 tasks, so he earned $0.8 * 20 = $16.\n\n2. **Calculate Jenny's earnings:** Jenny earns $0.5 per task and completed 20 tasks, so she earned $0.5 * 20 = $10.\n\n3. **Find the difference in earnings:** Jairus earned $16 and Jenny earned $10, so Jairus earned $16 - $10 = $6 more than Jenny.\n\n\nAnswer: 6 \n",
+   "answer": "6",
+   "ok": true
+  },
+  {
+   "reply": "Here's how to solve the problem step-by-step:\n\n1. **Find how many pages Denise read today:** Denise read 5 more pages than Daniel read yesterday, so she read 13 + 5 = 18 pages today.\n\n2. **Find the total pages Denise read:** Denise read a total of 10 + 18 = 28 pages.\n\n3. **Find the total pages Daniel read:** Daniel read a total of 13 pages.\n\n4. **Find the difference in pages read:** Denise read 28 - 13 = 15 more pages than Daniel.\n\n\nAnswer: 15 \n",
+   "answer": "15",
+   "ok": true
+  },
+  {
+   "reply": "Here's how to solve the problem step-by-step:\n\n1. **Calculate the total number of clients:** Kim has 3 current clients + 5 potential clients = 8 clients.\n\n2. **Calculate the cost of bleach per client:** 2 bottles of bleach * $2/bottle = $4 per client.\n\n3. **Calculate the total cost of bleach for all clients:** 8 clients * $4/client = $32.\n\n4. **Calculate the cost of cloths per client:** $5 per client.\n\n5. **Calculate the total cost of cloths for all clients:** 8 clients * $5/client = $40.\n\n6. **Calculate the total expenses:** $32 (bleach) + $40 (cloths) = $72.\n\n7. **Calculate the profit:** $92 (income) - $72 (expenses) = $20.\n\n\nAnswer: 20 \n",
+   "answer": "20",
+   "ok": true
+  },
+  {
+   "reply": "Here's how to solve the problem step-by-step:\n\n1. **Elijah's first dog:** Elijah's first dog weighs one-fourth of Kory's dog, so it weighs (1/4) * 60 pounds = 15 pounds.\n\n2. **Elijah's second dog:** Elijah's second dog weighs half of Kory's dog, so it weighs (1/2) * 60 pounds = 30 pounds.\n\n3. **Total weight of Elijah's dogs:** Elijah's dogs weigh a total of 15 pounds + 30 pounds = 45 pounds.\n\n4. **Total weight of both dogs:** Together, Elijah and Kory's dogs weigh 45 pounds + 60 pounds = 105 pounds.\n\n\nAnswer: 105 \n",
+   "answer": "105",
+   "ok": true
+  },
+  {
+   "reply": "Here's how to solve the problem step-by-step:\n\n1. **Calculate the inner dimensions:**\n   - Length: 5 inches - 1 inch - 1 inch = 3 inches\n   - Width: 6 inches - 1 inch - 1 inch = 4 inches\n   - Height: 4 inches - 1 inch - 1 inch = 2 inches\n\n2. **Calculate the volume of one box:**\n   - Volume = Length x Width x Height\n   - Volume = 3 inches x 4 inches x 2 inches = 24 cubic inches\n\n3. **Calculate the total volume of three boxes:**\n   - Total Volume = Volume of one box x 3\n   - Total Volume = 24 cubic inches x 3 = 72 cubic inches\n\nAnswer: 72 \n",
+   "answer": "72",
+   "ok": true
+  },
+  {
+   "reply": "1. **Find Lee's old time:** Lee runs the 400-meter hurdles in 38 seconds, and he used to be 2 seconds faster than Gerald. So, Gerald's old time was 38 + 2 = 40 seconds.\n\n2. **Calculate Gerald's improvement:** Gerald's speed improved by 10%, so his improvement is 40 * 0.10 = 4 seconds.\n\n3. **Find Gerald's new time:** Subtract his improvement from his old time: 40 - 4 = 36 seconds.\n\n\nAnswer: 36 \n",
+   "answer": "36",
+   "ok": true
+  },
+  {
+   "reply": "1. **Find Valerie's brother's salary:** Valerie earns half of her brother's salary, so her brother earns $5000 * 2 = $10000 per month.\n\n2. **Find their combined salary:** Valerie and her brother earn a total of $5000 + $10000 = $15000 per month.\n\n3. **Find their mother's salary:** Their mother earns twice their combined salary, so she earns $15000 * 2 = $30000 per month.\n\n4. **Find their total combined earnings:** Together, they earn $5000 + $10000 + $30000 = $45000 per month.\n\n\nAnswer: 45000 \n",
+   "answer": "45000",
+   "ok": true
+  },
+  {
+   "reply": "Here's how to solve the problem step-by-step:\n\n1. **Calculate the total number of employees after three months:**\n   - New employees per month: 20\n   - Total new employees in three months: 20 * 3 = 60\n   - Total employees after three months: 200 + 60 = 260\n\n2. **Calculate the total monthly payroll:**\n   - Salary per employee: $4000\n   - Total monthly payroll: 260 * $4000 = $1,040,000\n\n3. **Calculate the total payroll for three months:**\n   - Total monthly payroll: $1,040,000\n   - Total payroll for three months: $1,040,000 * 3 = $3,120,000\n\nAnswer: 3120000 \n",
+   "answer": "2880000",
+   "ok": false
+  },
+  {
+   "reply": "1. **Find out how many pages Sheila has already written:**\n   * Multiply the total number of pages by the fraction she has completed: 15 pages * (1/3) = 5 pages\n\n2. **Subtract the completed pages from the total number of pages:**\n   * 15 pages - 5 pages = 10 pages\n\nAnswer: 10 \n",
+   "answer": "10",
+   "ok": true
+  },
+  {
+   "reply": "1. Erin starts with 7 lollipops.\n2. Her mother gives her 10 more lollipops: 7 + 10 = 17 lollipops.\n3. Erin gives 3 lollipops to Ella: 17 - 3 = 14 lollipops.\n\nAnswer: 14 \n",
+   "answer": "14",
+   "ok": true
+  },
+  {
+   "reply": "1. **Calculate the total number of units:** 15 floors * 8 units/floor = 120 units\n\n2. **Calculate the number of occupied units:** 120 units * (3/4) = 90 units\n\n3. **Calculate the number of unoccupied units:** 120 units - 90 units = 30 units\n\nAnswer: 30 \n",
+   "answer": "30",
+   "ok": true
+  },
+  {
+   "reply": "Here's how to solve the problem step-by-step:\n\n1. **Calculate the cost of the super ticket with popcorn and soda:** $20 + $1 = $21\n\n2. **Calculate the cost of the regular ticket and popcorn and soda:** $12 + $3 + popcorn price = $15 + popcorn price\n\n3. **Set up an equation to represent the savings:** $21 - ($15 + popcorn price) = $2\n\n4. **Simplify the equation:** $6 - popcorn price = $2\n\n5. **Solve for the popcorn price:** popcorn price = $6 - $2 = $4\n\n\n\nAnswer: 4 \n",
+   "answer": "4",
+   "ok": true
+  },
+  {
+   "reply": "1. **Find the number of bugs:** Dax found half as many bugs as ants, so there were 50 ants / 2 = 25 bugs.\n\n2. **Calculate the total number of insects:**  Add the number of ants and bugs: 50 ants + 25 bugs = 75 insects.\n\nAnswer: 75 \n",
+   "answer": "75",
+   "ok": true
+  },
+  {
+   "reply": "Here's how to solve the problem step-by-step:\n\n1. **Calculate slices from large apples:** 3 large apples * 5 slices/apple = 15 slices\n2. **Calculate slices from small apples:** 5 small apples * 3 slices/apple = 15 slices\n3. **Calculate total slices:** 15 slices + 15 slices = 30 slices\n4. **Calculate remaining slices:** 30 slices - 15 slices = 15 slices\n\n\nAnswer: 15 \n",
+   "answer": "15",
+   "ok": true
+  },
+  {
+   "reply": "Here's how to solve the problem step-by-step:\n\n1. **Calculate the number of seeds in a small sunflower:** A dozen has 12 items, so 3 dozen seeds is 3 * 12 = 36 seeds.\n\n2. **Calculate the number of extra seeds in a large sunflower:** 50% of 36 seeds is (50/100) * 36 = 18 seeds.\n\n3. **Calculate the number of seeds in a large sunflower:** A large sunflower has 36 + 18 = 54 seeds.\n\n4. **Calculate the total number of seeds:**  There are 36 + 54 = 90 sunflower seeds altogether.\n\n\nAnswer: 90 \n",
+   "answer": "90",
+   "ok": true
+  },
+  {
+   "reply": "1. **Add the highest temperatures:** -48 + 21 + (-3) = -20\n\n2. **Divide the sum by the number of countries:** -20 / 3 = -6.67\n\n\nAnswer: -6.67 \n",
+   "answer": "-10",
+   "ok": false
+  },
+  {
+   "reply": "1. **Find the number of pens Timothy has:** Timothy has three times the number of pens George has, so Timothy has 3 * 18 = 54 pens.\n\n2. **Find the number of pens Sarah has:** Sarah has half as many pens as Timothy, so Sarah has 54 / 2 = 27 pens.\n\nAnswer: 27 \n",
+   "answer": "27",
+   "ok": true
+  },
+  {
+   "reply": "Here's how to solve the problem step-by-step:\n\n1. **Calculate the legs from the 4-legged tables:** 40 tables * 4 legs/table = 160 legs\n\n2. **Calculate the legs from the 3-legged tables:** 50 tables * 3 legs/table = 150 legs\n\n3. **Add the legs from both types of tables:** 160 legs + 150 legs = 310 legs\n\n\nAnswer: 310 \n",
+   "answer": "310",
+   "ok": true
+  },
+  {
+   "reply": "1. **Calculate the number of soda bottles:** 24 feet / 3 feet per bottle = 8 bottles\n\n2. **Calculate the time to travel between each bottle:** 5 seconds per bottle\n\n3. **Calculate the total time:** 8 bottles * 5 seconds per bottle = 40 seconds\n\nAnswer: 40 \n",
+   "answer": "35",
+   "ok": false
+  },
+  {
+   "reply": "Here's how to solve the problem step-by-step:\n\n1. **Calculate spending on wooden figures:** Peter spent $5 per wooden figure and bought them for 4 days (Sunday-Wednesday), so he spent 4 * $5 = $20 on wooden figures.\n\n2. **Calculate remaining money:** Peter started with $70 and spent $20, leaving him with $70 - $20 = $50.\n\n3. **Calculate the number of plastic figures:** Each plastic figure costs $2, so Peter can buy $50 / $2 = 25 plastic figures.\n\n4. **Calculate the number of wooden figures:** Peter bought 4 days * $5 per day = 20 wooden figures.\n\n5. **Calculate the total number of figures:** Peter has 20 wooden figures + 25 plastic figures = 45 action figures in total.\n\n\nAnswer: 45 \n",
+   "answer": "23",
+   "ok": false
+  },
+  {
+   "reply": "1. **Calculate the total oranges Ashley brought:** 5 boxes * 10 oranges/box = 50 oranges\n2. **Calculate the total oranges Brianne brought:** 50 oranges + 20 oranges = 70 oranges\n3. **Calculate the total oranges they have:** 50 oranges + 70 oranges = 120 oranges\n4. **Calculate the number of pies they can make:** 120 oranges / 3 oranges/pie = 40 pies\n\n\nAnswer: 40 \n",
+   "answer": "40",
+   "ok": true
+  },
+  {
+   "reply": "1. Mara starts with 2 slices and adds 3 more: 2 + 3 = 5 slices\n2. She triples the number of slices: 5 x 3 = 15 slices\n3. Mara eats 2 slices: 15 - 2 = 13 slices\n4. Her friend steals 5 slices: 13 - 5 = 8 slices\n\n\nAnswer: 8 \n",
+   "answer": "8",
+   "ok": true
+  },
+  {
+   "reply": "Here's how to solve the problem step-by-step:\n\n1. **Calculate the cost of the blouses:** 5 blouses * $5.00/blouse = $25.00\n2. **Calculate the cost of the skirt:** 1 skirt * $6.00/skirt = $6.00\n3. **Calculate the cost of the pants:** 2 pants * $8.00/pant = $16.00\n4. **Calculate the total weekly cost:** $25.00 + $6.00 + $16.00 = $47.00\n5. **Calculate the total cost over 5 weeks:** $47.00/week * 5 weeks = $235.00\n\nAnswer: 235 \n",
+   "answer": "235",
+   "ok": true
+  },
+  {
+   "reply": "Here's how to solve the problem step-by-step:\n\n1. **Find the square footage of each level:**\n   * Level 2: 16 * 2 = 32 square feet\n   * Level 3: 32 * 2 = 64 square feet\n   * Level 4: 64 * 2 = 128 square feet\n\n2. **Calculate the total square footage:**\n   * 16 + 32 + 64 + 128 = 240 square feet\n\n3. **Divide the total square footage by the number of levels:**\n   * 240 / 4 = 60 square feet\n\n\nAnswer: 60 \n",
+   "answer": "60",
+   "ok": true
+  },
+  {
+   "reply": "1. **Calculate packages per hour:** Colby completes 50 - 10 = 40 packages per hour.\n\n2. **Calculate earnings per hour:** He earns 40 * $0.20 = $8.00 per hour.\n\n3. **Calculate total daily earnings:** He earns $8.00/hour * 8 hours = $64.00 per day.\n\nAnswer: 64 \n",
+   "answer": "64",
+   "ok": true
+  },
+  {
+   "reply": "Let's break this problem down step by step:\n\n**1. Define Variables:**\n\n* Let 'y' represent the length of the yellow rope.\n* Let 'b' represent the length of the blue rope.\n* Let 'r' represent the length of the red rope.\n\n**2. Set Up Equations Based on the Given Information:**\n\n*  \"The red rope was four times the length of the blue rope\":  r = 4b\n*  \"The blue rope was 7 centimeters shorter than the yellow rope\": b = y - 7\n*  \"If the 3 ropes had a combined length of 37 centimeters\": r + b + y = 37\n\n**3. Solve for the Lengths:**\n\n* **Substitute** the expressions for 'b' and 'r' from the first two equations into the third equation:\n   4b + b + y = 37\n\n* **Simplify** the equation:\n   5b + y = 37\n\n* **Substitute** 'y - 7' for 'b' in the simplified equation:\n   5(y - 7) + y = 37\n\n* **Expand** the equation:\n   5y - 35 + y = 37\n\n* **Combine** like terms:\n   6y - 35 = 37\n\n* **Add** 35 to both sides:\n   6y = 72\n\n* **Divide** both sides by 6:\n   y = 12 \n\n* Now that you know 'y' (the length of the yellow rope), you can find 'b' (the length of the blue rope) using the equation b = y - 7:\n   b = 12 - 7 = 5\n\n* Finally, find 'r' (the length of the red rope) using the equation r = 4b:\n   r = 4 * 5 = 20\n\nAnswer: 20 \n",
+   "answer": "20",
+   "ok": true
+  },
+  {
+   "reply": "1. **Find the perimeter:** The perimeter of a rectangle is found by adding up the lengths of all its sides. \n2. **Calculate:** Perimeter = 2 * (length + width) = 2 * (20 feet + 15 feet) = 2 * 35 feet = 70 feet.\n\nAnswer: 70 \n",
+   "answer": "70",
+   "ok": true
+  },
+  {
+   "reply": "Here's how to solve the problem step-by-step:\n\n1. **Calculate the revenue from red balls:** 3 red balls * $9/ball = $27\n\n2. **Calculate the revenue from blue balls:** 11 blue balls * $5/ball = $55\n\n3. **Calculate the revenue from green balls:** 25 green balls * $3/ball = $75\n\n4. **Calculate the total revenue:** $27 + $55 + $75 = $157\n\n\nAnswer: 157 \n",
+   "answer": "157",
+   "ok": true
+  },
+  {
+   "reply": "Here's how to solve the problem step-by-step:\n\n1. **Calculate the total number of eggs:** 3 dozen eggs is equal to 3 * 12 = 36 eggs.\n\n2. **Calculate Stacy's finds:** Stacy found twice as many eggs as Lamar, who found 5, so Stacy found 2 * 5 = 10 eggs.\n\n3. **Calculate Charlie's finds:** Charlie found 2 less eggs than Stacy, who found 10, so Charlie found 10 - 2 = 8 eggs.\n\n4. **Calculate Mei's finds:** Mei found half as many eggs as Charlie, who found 8, so Mei found 8 / 2 = 4 eggs.\n\n5. **Calculate the total number of eggs found:** Lamar (5) + Stacy (10) + Charlie (8) + Mei (4) = 27 eggs found.\n\n6. **Calculate the number of eggs remaining:**  36 (total eggs) - 27 (eggs found) = 9 eggs remaining.\n\n\nAnswer: 9 \n",
+   "answer": "9",
+   "ok": true
+  },
+  {
+   "reply": "Here's how to solve the problem step-by-step:\n\n1. **Calculate total reading time in the first week:** Judy read for 15 minutes/night * 7 nights/week = 105 minutes.\n\n2. **Calculate pages read in the first week:** 105 minutes / 1.5 minutes/page = 70 pages.\n\n3. **Calculate total pages read in two weeks:** 70 pages (week 1) + 100 pages (week 2) = 170 pages.\n\n\nAnswer: 170 \n",
+   "answer": "240",
+   "ok": false
+  },
+  {
+   "reply": "1. **Find how many video games Brian has left:** Brian had 20 video games and lost 5, so he has 20 - 5 = 15 video games.\n\n2. **Calculate 3 times the number of Brian's video games:** 3 * 15 = 45 video games.\n\n3. **Subtract 5 from the result:** 45 - 5 = 40 video games.\n\n\nAnswer: 40 \n",
+   "answer": "40",
+   "ok": true
+  },
+  {
+   "reply": "1. **Calculate the white fiber:** Half of 2 bolts of blue fiber is 2 / 2 = 1 bolt of white fiber.\n2. **Calculate the total fiber:**  2 bolts of blue fiber + 1 bolt of white fiber = 3 bolts total.\n\nAnswer: 3 \n",
+   "answer": "3",
+   "ok": true
+  },
+  {
+   "reply": "Here's how to solve the problem step-by-step:\n\n1. **Calculate daily time:** 10 dogs * 0.5 hours/dog = 5 hours/day\n\n2. **Calculate weekly time:** 5 hours/day * 7 days/week = 35 hours/week\n\nAnswer: 35 \n",
+   "answer": "35",
+   "ok": true
+  },
+  {
+   "reply": "1. **Calculate the total weight:** 1200 pounds (car) + 250 pounds (luggage) + 75 pounds/child * 2 children = 1200 + 250 + 150 = 1600 pounds\n\n2. **Calculate the force needed:** 1600 pounds * 0.01 (1%) = 16 pounds\n\nAnswer: 16 \n",
+   "answer": "16",
+   "ok": true
+  },
+  {
+   "reply": "1. **Calculate the extra pears:** 45% of 200 bananas is (45/100) * 200 = 90 pears.\n\n2. **Calculate the total number of pears:** George has 200 bananas + 90 pears = 290 pears.\n\n3. **Calculate the total number of fruits:** George has 200 bananas + 290 pears = 490 fruits.\n\n\nAnswer: 490 \n",
+   "answer": "490",
+   "ok": true
+  },
+  {
+   "reply": "1. **Calculate the number of yellow blocks:** Twice the number of blue blocks is 4 * 2 = 8 yellow blocks.\n\n2. **Calculate the total number of blue and yellow blocks:** There are 4 + 8 = 12 blue and yellow blocks.\n\n3. **Subtract the blue and yellow blocks from the total number of blocks to find the number of red blocks:** There are 32 - 12 = 20 red blocks.\n\nAnswer: 20 \n",
+   "answer": "20",
+   "ok": true
+  },
+  {
+   "reply": "Here's how to solve the problem step-by-step:\n\n1. **Calculate the original cost:** 10 CDs * $15/CD = $150\n\n2. **Calculate the discount amount:** $150 * 40% = $60\n\n3. **Calculate the price James paid:** $150 - $60 = $90\n\n4. **Calculate the value of the CDs he sold:** 5 CDs * $15/CD = $75\n\n5. **Calculate James' net loss:** $90 - $75 = $15\n\n\nAnswer: 15 \n",
+   "answer": "50",
+   "ok": false
+  },
+  {
+   "reply": "Here's how to solve the problem step-by-step:\n\n1. **Calculate the total number of pages per inch:** Since each inch has 100 pages, and each side of the paper is a page, there are 100 pages/inch * 2 sides/inch = 200 pages per inch.\n\n2. **Calculate the total number of pages:** Multiply the number of pages per inch by the thickness of the book: 200 pages/inch * 1.5 inches = 300 pages.\n\n\nAnswer: 300 \n",
+   "answer": "300",
+   "ok": true
+  },
+  {
+   "reply": "1. **Find the number of birds scared away:** 12 birds / 3 = 4 birds\n2. **Find the number of birds remaining:** 12 birds - 4 birds = 8 birds\n3. **Add the new birds:** 8 birds + 20 birds = 28 birds\n\nAnswer: 28 \n",
+   "answer": "28",
+   "ok": true
+  },
+  {
+   "reply": "1. **Find the number of cookies Josh made:**\n   * Suzanne made 36 cookies, and Josh made one-fourth that amount.\n   * Josh made 36 / 4 = 9 cookies.\n\n2. **Find the number of cookies Kelsie made:**\n   * Kelsie made two times the number of cookies Josh made.\n   * Kelsie made 9 * 2 = 18 cookies.\n\nAnswer: 18 \n",
+   "answer": "18",
+   "ok": true
+  },
+  {
+   "reply": "1. **Calculate the cost of the returned item:** $15.00\n2. **Calculate the new balance after the return:** $85.00 - $15.00 = $70.00\n3. **Calculate the discount on the frying pan:** $20.00 * 0.20 = $4.00\n4. **Calculate the price of the frying pan after the discount:** $20.00 - $4.00 = $16.00\n5. **Calculate the discount on the towels:** $30.00 * 0.10 = $3.00\n6. **Calculate the price of the towels after the discount:** $30.00 - $3.00 = $27.00\n7. **Calculate the total cost of the new purchases:** $16.00 + $27.00 = $43.00\n8. **Calculate the new balance on the credit card:** $70.00 + $43.00 = $113.00\n\n\nAnswer: 113.00 \n",
+   "answer": "113",
+   "ok": true
+  },
+  {
+   "reply": "Here's how to solve the problem step-by-step:\n\n1. **Calculate the total minimum payments:** $300 + $200 + $500 = $1000\n\n2. **Calculate the amount Jessica pays extra each month:** $1000 * 0.50 = $500\n\n3. **Calculate Jessica's total monthly payment:** $1000 + $500 = $1500\n\n4. **Calculate Jessica's total yearly payment:** $1500 * 12 = $18000\n\n\nAnswer: 18000 \n",
+   "answer": "18000",
+   "ok": true
+  },
+  {
+   "reply": "Here's how to solve the problem step-by-step:\n\n1. **Calculate the cost of the books:** 3 books * $16/book = $48\n\n2. **Calculate the cost of the pencils:** 3 pencils * $6/pencil = $18\n\n3. **Calculate the total cost:** $48 + $18 = $66\n\nAnswer: 66 \n",
+   "answer": "66",
+   "ok": true
+  },
+  {
+   "reply": "1. **Cats taken by boats:** 4 boats * 5 cats/boat = 20 cats\n2. **Cats remaining after boats:** 50 cats - 20 cats = 30 cats\n3. **Cats that ran after the mouse:** 30 cats * (3/5) = 18 cats\n4. **Cats left on the rock:** 30 cats - 18 cats = 12 cats\n\nAnswer: 12 \n",
+   "answer": "12",
+   "ok": true
+  },
+  {
+   "reply": "Here's how to solve the problem step-by-step:\n\n**Monday:**\n\n* **Hourly earnings:** 5 hours * $15/hour = $75\n* **Bonus for teaching more than 3 classes:** $5\n* **Total Monday earnings:** $75 + $5 = $80\n\n**Wednesday:**\n\n* **Hourly earnings:** 2 hours * $15/hour = $30\n* **Bonus for teaching more than 3 classes:** $0 (she only taught 2 classes)\n* **Total Wednesday earnings:** $30 + $0 = $30\n\n**Total Earnings:**\n\n* **Combined earnings:** $80 + $30 = $110\n\n\nAnswer: 110 \n",
+   "answer": "110",
+   "ok": true
+  },
+  {
+   "reply": "Here's how to solve the problem step-by-step:\n\n1. **Calculate the download progress before the restart:** 40% of 200 GB is (40/100) * 200 GB = 80 GB.\n\n2. **Calculate the time taken to download 80 GB:** Time = Size / Speed = 80 GB / 2 GB/minute = 40 minutes.\n\n3. **Calculate the remaining download size:** 200 GB - 80 GB = 120 GB.\n\n4. **Calculate the time taken to download the remaining 120 GB:** Time = Size / Speed = 120 GB / 2 GB/minute = 60 minutes.\n\n5. **Calculate the total download time:** 40 minutes (initial download) + 20 minutes (restart) + 60 minutes (remaining download) = 120 minutes.\n\n\nAnswer: 120 \n",
+   "answer": "160",
+   "ok": false
+  },
+  {
+   "reply": "1. **Find Izzy's medals:** Izzy has 22 - 5 = 17 medals.\n\n2. **Find the total medals Ali and Izzy have:** Together they have 22 + 17 = 39 medals.\n\n3. **Let 'x' represent the total medals given out:** We know 39 medals is 10 times less than 'x'.\n\n4. **Set up an equation:** 39 = x / 10\n\n5. **Solve for 'x':** Multiply both sides by 10: x = 39 * 10\n\n6. **Calculate:** x = 390\n\n\nAnswer: 390 \n",
+   "answer": "390",
+   "ok": true
+  },
+  {
+   "reply": "Here's how to solve the problem step-by-step:\n\n1. **Calculate the cost per session:**\n   - Studio rental: $25\n   - Cost per student: $1.50\n   - Total cost per session: $25 + (10 students * $1.50/student) = $25 + $15 = $40\n\n2. **Calculate the total cost per week:**\n   - Cost per session: $40\n   - Sessions per week: 3 days\n   - Total weekly cost: $40/session * 3 sessions/week = $120\n\n3. **Calculate the total monthly earnings:**\n   - Assuming a month has 4 weeks:\n   - Total monthly earnings: $120/week * 4 weeks/month = $480\n\n\nAnswer: 480 \n",
+   "answer": "480",
+   "ok": true
+  },
+  {
+   "reply": "1. **Calculate the total number of spaces:** 6 rows * 6 columns = 36 spaces\n2. **Double the number of spaces:** 36 spaces * 2 = 72\n3. **Add 20 more:** 72 + 20 = 92\n\nAnswer: 92 \n",
+   "answer": "92",
+   "ok": true
+  },
+  {
+   "reply": "Here's how to solve the problem step-by-step:\n\n1. **Daily food cost:** 3 fish * $1/fish = $3 per day\n\n2. **Days in May:** May has 31 days.\n\n3. **Total food cost:** $3/day * 31 days = $93\n\n\nAnswer: 93 \n",
+   "answer": "93",
+   "ok": true
+  },
+  {
+   "reply": "1. **Find the amount of the second medicine:** 14 mL * 3 = 42 mL\n2. **Find the total amount per dose:** 14 mL + 42 mL = 56 mL\n3. **Find the total amount for 8 doses:** 56 mL/dose * 8 doses = 448 mL\n\n\nAnswer: 448 \n",
+   "answer": "448",
+   "ok": true
+  },
+  {
+   "reply": "1. **Calculate the total cost of the bolts:** 16 bolts * $0.03/bolt = $0.48\n\n2. **Subtract the cost of the bolts from David's starting amount:** $12.48 - $0.48 = $12.00\n\nAnswer: 12.00 \n",
+   "answer": "12",
+   "ok": true
+  },
+  {
+   "reply": "1. **Calculate the total number of cookies:** 10 packs * 6 cookies/pack = 60 cookies\n2. **Calculate the total cost of the cookies:** 60 cookies * $0.10/cookie = $6.00\n3. **Calculate the change:** $10.00 - $6.00 = $4.00\n\nAnswer: 4.00 \n",
+   "answer": "4",
+   "ok": true
+  },
+  {
+   "reply": "Here's how to solve the problem step-by-step:\n\n1. **Calculate cookie earnings:** 80 cookies * $1/cookie = $80\n2. **Calculate cupcake earnings:** 60 cupcakes * $4/cupcake = $240\n3. **Calculate total earnings:** $80 + $240 = $320\n4. **Calculate total spent on sisters:** $10/sister * 2 sisters = $20\n5. **Calculate remaining earnings:** $320 - $20 = $300\n\n\nAnswer: 300 \n",
+   "answer": "300",
+   "ok": true
+  },
+  {
+   "reply": "Here's how to solve the problem step-by-step:\n\n* **Month 1:** Elaine collected 3 * 20 = 60 cards.\n* **Month 2:** She collected 60 - 20 = 40 cards.\n* **Month 1 & 2 Total:** Elaine collected a total of 60 + 40 = 100 cards in the first two months.\n* **Month 3:** She collected 2 * 100 = 200 cards.\n* **Total Cards:** Elaine now has 20 + 60 + 40 + 200 = 320 cards.\n\n\nAnswer: 320 \n",
+   "answer": "320",
+   "ok": true
+  },
+  {
+   "reply": "1. **Calculate the number of guests who were supposed to have two hot dogs:** Half of the 36 guests is 36 / 2 = 18 guests.\n\n2. **Determine the total number of hot dogs prepared:** Since 18 guests were supposed to have two hot dogs, a total of 18 * 2 = 36 hot dogs were prepared.\n\n3. **Calculate the number of hot dogs needed if everyone had a second:** With 40 guests, everyone wanting a second hot dog would require 40 * 2 = 80 hot dogs.\n\n4. **Find the shortage of hot dogs:** The caterer was short 80 - 36 = 44 hot dogs.\n\n5. **Determine the number of guests who didn't get a second hot dog:** Since each hot dog was intended for one guest, 44 guests did not get a second hot dog.\n\n\nAnswer: 44 \n",
+   "answer": "26",
+   "ok": false
+  },
+  {
+   "reply": "Here's how to solve the problem step-by-step:\n\n1. **Butter per day:** Juan wants to make 4 dozen croissants a day, and each dozen needs 1/4 pound of butter. So he'll need 4 * (1/4) = 1 pound of butter per day.\n\n2. **Butter for the week:** He wants to make croissants for a week, which is 7 days.  He'll need 1 * 7 = 7 pounds of butter for the week.\n\n\nAnswer: 7 \n",
+   "answer": "7",
+   "ok": true
+  },
+  {
+   "reply": "Here's how to solve the problem step-by-step:\n\n1. **Find the total apples eaten per day:** Marin eats 4 apples + Nancy eats 4 apples = 8 apples per day.\n\n2. **Calculate the total apples eaten in 30 days:** 8 apples per day * 30 days = 240 apples.\n\n\nAnswer: 240 \n",
+   "answer": "150",
+   "ok": false
+  },
+  {
+   "reply": "1. **Find the car's miles per gallon (MPG):** Divide the distance traveled by the gallons of gas used: 100 miles / 4 gallons = 25 miles per gallon.\n\n2. **Calculate the total miles on a full tank:** Multiply the car's MPG by the tank's capacity: 25 miles/gallon * 12 gallons = 300 miles.\n\n\nAnswer: 300 \n",
+   "answer": "300",
+   "ok": true
+  },
+  {
+   "reply": "Here's how to solve the problem step-by-step:\n\n1. **Find the number of onions Sophia bought:** Rose bought 12 onions, which is 4 times the number Sophia bought.  So, Sophia bought 12 onions / 4 = 3 onions.\n\n2. **Find the number of potatoes Sophia bought:** Rose bought 4 potatoes, which is 4 times the number Sophia bought. So, Sophia bought 4 potatoes / 4 = 1 potato.\n\n3. **Calculate the total number of onions and potatoes Sophia bought:** Sophia bought 3 onions + 1 potato = 4 onions and potatoes in total.\n\n\nAnswer: 4 \n",
+   "answer": "4",
+   "ok": true
+  },
+  {
+   "reply": "Here's how to solve this problem step-by-step:\n\n**Day 1:**\n\n* Start with 10 infected people.\n* Each infects 6 more, so there are 10 * 6 = 60 new infections.\n* Total infected: 10 + 60 = 70\n\n**Day 2:**\n\n*  70 infected people each infect 6 more.\n*  Total new infections: 70 * 6 = 420\n*  Total infected: 70 + 420 = 490\n\n**Day 3:**\n\n* 490 infected people each infect 6 more.\n* Total new infections: 490 * 6 = 2940\n* Total infected: 490 + 2940 = 3430\n\n\nAnswer: 3430 \n",
+   "answer": "3430",
+   "ok": true
+  },
+  {
+   "reply": "Here's how to solve the problem step-by-step:\n\n1. **Represent the unknown:** Let 'x' be the total amount of land Mr. Ruther had at first.\n\n2. **Set up the equation:**  He sold 3/5 of his land, leaving 12.8 hectares, which can be represented as: \n   x - (3/5)x = 12.8\n\n3. **Simplify the equation:**\n   (2/5)x = 12.8\n\n4. **Solve for x:** Multiply both sides of the equation by 5/2:\n   x = 12.8 * (5/2)\n\n5. **Calculate:**\n   x = 32\n\n\nAnswer: 32 \n",
+   "answer": "32",
+   "ok": true
+  },
+  {
+   "reply": "1. **Find Charmaine's current age:** Since she'll be 16 in 12 years, she is currently 16 - 12 = 4 years old.\n\n2. **Calculate her age in 4 years:** In 4 years, she will be 4 + 4 = 8 years old.\n\n\nAnswer: 8 \n",
+   "answer": "8",
+   "ok": true
+  },
+  {
+   "reply": "1. **Convert feet to inches:** 4 feet * 12 inches/foot = 48 inches\n\n2. **Find the height difference:** 48 inches - 40 inches = 8 inches\n\n3. **Calculate the number of years:** 8 inches / 2 inches/year = 4 years\n\nAnswer: 4 \n",
+   "answer": "4",
+   "ok": true
+  },
+  {
+   "reply": "1. **Find the total number of fruits:** 3 apples + 5 bananas + 6 oranges = 14 fruits\n2. **Subtract the fruits Lola ate:** 14 fruits - 2 fruits = 12 fruits\n\nAnswer: 12 \n",
+   "answer": "12",
+   "ok": true
+  },
+  {
+   "reply": "Here's how to solve the problem step-by-step:\n\n1. **Calculate the total number of razors:** 2 packs * 4 razors/pack = 8 razors\n\n2. **Calculate the original price:** 2 packs * $4.00/pack = $8.00\n\n3. **Calculate the discount:** Since it's buy one get one free, she gets 2 packs for the price of 1 pack, which is $4.00.\n\n4. **Calculate the price after the discount:** $8.00 - $4.00 = $4.00\n\n5. **Calculate the final price after the coupon:** $4.00 - $2.00 = $2.00\n\n6. **Calculate the price per razor:** $2.00 / 8 razors = $0.25/razor\n\n7. **Convert to cents:** $0.25 * 100 cents/$1.00 = 25 cents\n\n\nAnswer: 25 \n",
+   "answer": "25",
+   "ok": true
+  },
+  {
+   "reply": "1. **Find the total cost:** $320.00 (shoes) + $32.00 (belt) = $352.00\n\n2. **Divide the total cost by her hourly wage:** $352.00 / $8.00/hour = 44 hours\n\nAnswer: 44 \n",
+   "answer": "44",
+   "ok": true
+  },
+  {
+   "reply": "Here's how to solve the problem step-by-step:\n\n1. **Calculate the cost of the meals:** 2 meals * $5/meal = $10\n\n2. **Calculate the total cost per reservation:** $10 (meals) + $5 (wine) = $15\n\n3. **Calculate the total earnings per night:** 6 reservations * $15/reservation = $90\n\n4. **Calculate the total earnings per week:** $90/night * 2 nights/week = $180\n\nAnswer: 180 \n",
+   "answer": "180",
+   "ok": true
+  },
+  {
+   "reply": "1. **Find Richard's cherries:** Robert has 10 more cherries than Richard, so Richard has 30 - 10 = 20 cherries.\n\n2. **Find Jerry's cherries:**  Together, Richard and Robert have 20 + 30 = 50 cherries.  Since there are 60 cherries total, Jerry has 60 - 50 = 10 cherries.\n\n3. **Find the difference:** Robert has 30 - 10 = 20 more cherries than Jerry.\n\n\nAnswer: 20 \n",
+   "answer": "20",
+   "ok": true
+  },
+  {
+   "reply": "1. **Calculate the daily cost with the old vendor:** 500 tomatoes * $0.50/tomato = $250\n2. **Calculate the daily cost with the new vendor:** 500 tomatoes * $0.40/tomato = $200\n3. **Calculate the daily savings:** $250 - $200 = $50\n4. **Calculate the weekly savings:** $50/day * 7 days/week = $350\n\n\nAnswer: 350 \n",
+   "answer": "350",
+   "ok": true
+  },
+  {
+   "reply": "1. **Find Shelley's paintings:** Samantha has 12 fewer paintings than Shelley, and Samantha has 27 paintings. So, Shelley has 27 + 12 = 39 paintings.\n\n2. **Find Kim's paintings:** Shelley has 8 more paintings than Kim. So, Kim has 39 - 8 = 31 paintings.\n\n\nAnswer: 31 \n",
+   "answer": "31",
+   "ok": true
+  },
+  {
+   "reply": "Here's how to solve the problem step-by-step:\n\n1. **Calculate sugar for suckers:** 30 ounces of sugar per batch * 8 batches = 240 ounces of sugar.\n\n2. **Calculate total sugar needed:** 240 ounces (suckers) + 70 ounces (fudge) = 310 ounces of sugar.\n\n\nAnswer: 310 \n",
+   "answer": "310",
+   "ok": true
+  },
+  {
+   "reply": "Here's how to solve the problem step-by-step:\n\n1. **Let 'x' represent the original weight of the triceratops.**\n\n2. **After the T-Rex ate half, there was x/2 left.**\n\n3. **The velociraptors ate half of what was left, so there was (x/2)/2 = x/4 left.**\n\n4. **The Allosaurus ate the last 270 kilograms, which represents x/4.**\n\n5. **Set up the equation: x/4 = 270**\n\n6. **Multiply both sides by 4 to isolate x: x = 270 * 4**\n\n7. **Calculate the original weight: x = 1080**\n\n\nAnswer: 1080 \n",
+   "answer": "1080",
+   "ok": true
+  },
+  {
+   "reply": "1. **Calculate the cost of the yogurt:** The yogurt costs half the price of the salad, so it costs $6 / 2 = $3.\n\n2. **Calculate the combined cost of the salad and yogurt:** The salad and yogurt together cost $6 + $3 = $9.\n\n3. **Calculate the cost of the two carrots:** Since Ellen spends $11 in total and the salad and yogurt cost $9, the two carrots cost $11 - $9 = $2.\n\n4. **Calculate the cost of one carrot:**  The two carrots cost $2, so one carrot costs $2 / 2 = $1.\n\n\nAnswer: 1 \n",
+   "answer": "1",
+   "ok": true
+  },
+  {
+   "reply": "1. **Find the number of messages delivered to Mr. Yu:**\n   * Divide the number of messages to Ms. Thompson by 3: 66 messages / 3 = 22 messages\n\n2. **Calculate the total number of messages delivered:**\n   * Add the number of messages delivered to Ms. Thompson and Mr. Yu: 66 messages + 22 messages = 88 messages\n\nAnswer: 88 \n",
+   "answer": "88",
+   "ok": true
+  },
+  {
+   "reply": "1. **Calculate total cheese slices eaten:** 6 friends * 6 slices/friend = 36 cheese slices\n2. **Calculate total pepperoni slices eaten:** 6 friends * 4 slices/friend = 24 pepperoni slices\n3. **Calculate total cheese pizzas needed:** 36 slices / 12 slices/pizza = 3 cheese pizzas\n4. **Calculate total pepperoni pizzas needed:** 24 slices / 8 slices/pizza = 3 pepperoni pizzas\n5. **Calculate total pizzas needed:** 3 cheese pizzas + 3 pepperoni pizzas = 6 pizzas\n\n\nAnswer: 6 \n",
+   "answer": "6",
+   "ok": true
+  },
+  {
+   "reply": "Here's how to solve the problem step-by-step:\n\n* **Quarter:** A quarter is worth 25 cents.\n* **Nickels:** Two nickels are worth 2 * 5 = 10 cents.\n* **Dimes:** Seven dimes are worth 7 * 10 = 70 cents.\n* **Total:** James has 25 + 10 + 70 = 105 cents.\n\nAnswer: 105 \n",
+   "answer": "105",
+   "ok": true
+  },
+  {
+   "reply": "Here's how to solve the problem step-by-step:\n\n1. **Gifts for the first 2 friends:** 2 friends * 5 gifts/friend = 10 gifts\n2. **Gifts for the other 3 friends:** 3 friends * 2 gifts/friend = 6 gifts\n3. **Total gifts for friends:** 10 gifts + 6 gifts = 16 gifts\n4. **Total gifts including the surprise:** 16 gifts + 10 gifts = 26 gifts\n\n\nAnswer: 26 \n",
+   "answer": "26",
+   "ok": true
+  },
+  {
+   "reply": "Here's how to solve the problem step-by-step:\n\n1. **Calculate the total cost of the manicure and pedicure:** $35 + $40 = $75\n\n2. **Calculate the discount:** $75 * 0.20 = $15\n\n3. **Calculate the price after the discount:** $75 - $15 = $60\n\n4. **Calculate the cost of nail art:** 10 nails * $3/nail = $30\n\n5. **Calculate the total cost:** $60 + $30 = $90\n\n\nAnswer: 90 \n",
+   "answer": "90",
+   "ok": true
+  },
+  {
+   "reply": "1. **Find the number of lollipops Ray shared:** 25 lollipops - 5 lollipops = 20 lollipops\n2. **Divide the shared lollipops by the number of friends:** 20 lollipops / 4 friends = 5 lollipops/friend\n\nAnswer: 5 \n",
+   "answer": "5",
+   "ok": true
+  },
+  {
+   "reply": "Here's how to solve the problem step-by-step:\n\n1. **Beeswax needed:** Since Charlie makes 10 candles per pound of beeswax and he wants to make 20 candles, he'll need 20 candles / 10 candles/pound = 2 pounds of beeswax.\n\n2. **Total supplies cost:**  He needs 2 pounds of beeswax, and each pound costs $10.00, so his total supplies cost is 2 pounds * $10.00/pound = $20.00.\n\n3. **Total revenue:** He sells each candle for $2.00, and he's making 20 candles, so his total revenue is 20 candles * $2.00/candle = $40.00.\n\n4. **Net profit:**  His net profit is his total revenue minus his total supplies cost: $40.00 - $20.00 = $20.00.\n\nAnswer: 20 \n",
+   "answer": "20",
+   "ok": true
+  },
+  {
+   "reply": "1. **Calculate 4 times Grace's weight:** 4 * 125 pounds = 500 pounds\n2. **Calculate Alex's weight:** 500 pounds - 2 pounds = 498 pounds\n3. **Calculate their combined weight:** 125 pounds + 498 pounds = 623 pounds\n\nAnswer: 623 \n",
+   "answer": "623",
+   "ok": true
+  },
+  {
+   "reply": "Here's how to solve the problem step-by-step:\n\n1. **Calculate the total cost per gallon:** \n   Lemons cost $3 and sugar costs $2, so each gallon costs $3 + $2 = $5.\n\n2. **Calculate the total revenue per gallon:**\n   They sell 20 glasses per gallon at $0.50 each, so they make $0.50 * 20 = $10 per gallon.\n\n3. **Calculate the profit per gallon:**\n   Their profit per gallon is $10 (revenue) - $5 (cost) = $5.\n\n4. **Calculate the number of gallons made:**\n   They made a profit of $25, and each gallon yields a $5 profit, so they made $25 / $5 = 5 gallons.\n\n5. **Calculate the total cost of lemons:**\n   Since each gallon costs $3 for lemons and they made 5 gallons, they spent $3 * 5 = $15 on lemons.\n\n\nAnswer: 15 \n",
+   "answer": "15",
+   "ok": true
+  },
+  {
+   "reply": "Let's break this problem down step by step:\n\n1. **Define variables:**\n   * Let Peter's age be \"P\"\n   * Let Paul's age be \"Pa\"\n   * Let John's age be \"J\"\n\n2. **Set up equations based on the given information:**\n   *  P + Pa + J = 100  (The combined age is 100)\n   *  Pa = J + 10       (Paul is 10 years older than John)\n   *  P = Pa + J         (Peter's age is the sum of Paul and John's ages)\n\n3. **Solve for one variable in terms of the others:**\n   * We can use the second equation to express Paul's age (Pa) as J + 10.\n\n4. **Substitute to eliminate variables:**\n   * Substitute (J + 10) for Pa in the third equation: P = (J + 10) + J \n   * Simplify: P = 2J + 10\n\n5. **Substitute again:**\n   * Substitute (J + 10) for Pa and (2J + 10) for P in the first equation: \n      (2J + 10) + (J + 10) + J = 100\n\n6. **Solve for J:**\n   * Combine like terms: 4J + 20 = 100\n   * Subtract 20 from both sides: 4J = 80\n   * Divide both sides by 4: J = 20\n\n7. **Find Pa:**\n   * Substitute the value of J (20) back into the equation Pa = J + 10:\n      Pa = 20 + 10 = 30\n\n8. **Find P:**\n   * Substitute the value of J (20) back into the equation P = 2J + 10:\n      P = (2 * 20) + 10 = 40 + 10 = 50\n\nAnswer: 50 \n",
+   "answer": "50",
+   "ok": true
+  },
+  {
+   "reply": "Here's how to solve the problem step-by-step:\n\n**1. Calculate the chocolate ice cream production rate:**\n\n* The factory makes 100 quarts of chocolate ice cream in 2 hours.\n* Production rate: 100 quarts / 2 hours = 50 quarts per hour\n\n**2. Calculate the vanilla ice cream production rate:**\n\n* The factory makes 50 quarts of vanilla ice cream in 4 hours.\n* Production rate: 50 quarts / 4 hours = 12.5 quarts per hour\n\n**3. Calculate the total chocolate ice cream produced in 48 hours:**\n\n* Total chocolate ice cream: 50 quarts/hour * 48 hours = 2400 quarts\n\n**4. Calculate the total vanilla ice cream produced in 48 hours:**\n\n* Total vanilla ice cream: 12.5 quarts/hour * 48 hours = 600 quarts\n\n**5. Calculate the total ice cream produced:**\n\n* Total ice cream: 2400 quarts + 600 quarts = 3000 quarts\n\n\nAnswer: 3000 \n",
+   "answer": "3000",
+   "ok": true
+  },
+  {
+   "reply": "Here's how to solve the problem step-by-step:\n\n1. **Calculate the total brownies from Greta's batch:** A dozen has 12 items, so Greta made 12 brownies.\n\n2. **Calculate the brownies from the office party:** Half a dozen is 12 / 2 = 6 brownies.\n\n3. **Calculate the total brownies from the friends' party:** 4 dozen brownies is 4 * 12 = 48 brownies.\n\n4. **Calculate the total number of brownies Greta had:** 12 + 6 + 48 = 66 brownies.\n\n5. **Calculate the number of brownies eaten:** 1 1/2 dozen is 1.5 * 12 = 18 brownies.\n\n6. **Calculate the number of brownies left over:** 66 - 18 = 48 brownies.\n\n\nAnswer: 48 \n",
+   "answer": "48",
+   "ok": true
+  },
+  {
+   "reply": "Here's how to solve the problem step-by-step:\n\n* **Saturday's sales:** They sold double the amount on Friday, so they sold 14 * 2 = 28 pairs of shoes.\n* **Sunday's sales:** They sold half the amount from Saturday, so they sold 28 / 2 = 14 pairs of shoes.\n* **Sunday's sales after returns:** Six pairs were returned, so they actually sold 14 - 6 = 8 pairs of shoes on Sunday.\n* **Total sales:**  They sold 14 + 28 + 8 = 50 pairs of shoes over the weekend.\n\n\nAnswer: 50 \n",
+   "answer": "50",
+   "ok": true
+  },
+  {
+   "reply": "Here's how to solve the problem step-by-step:\n\n1. **Find the number of sentences edited for each publisher:** Mark edits 1000 sentences / 2 = 500 sentences for each publisher.\n\n2. **Calculate Publisher B's pay per sentence:** Publisher B pays twice what Publisher A pays, so they pay 5 cents * 2 = 10 cents per sentence.\n\n3. **Calculate Mark's earnings from Publisher A:** Mark earns 500 sentences * 5 cents/sentence = 2500 cents from Publisher A.\n\n4. **Calculate Mark's earnings from Publisher B:** Mark earns 500 sentences * 10 cents/sentence = 5000 cents from Publisher B.\n\n5. **Calculate Mark's total weekly earnings:** Mark's total earnings are 2500 cents + 5000 cents = 7500 cents.\n\n\nAnswer: 7500 \n",
+   "answer": "7500",
+   "ok": true
+  },
+  {
+   "reply": "Here's how to solve the problem step-by-step:\n\n1. **Calculate the total cost of the packs:** 3 packs * $1800/pack = $5400\n\n2. **Calculate the value of the two valuable cards:** $4000 + $1000 = $5000\n\n3. **Calculate the total value of the 30 other cards:** 30 cards * $50/card = $1500\n\n4. **Calculate the total value of all the cards:** $5000 + $1500 = $6500\n\n5. **Calculate the profit:** $6500 - $5400 = $1100\n\n\nAnswer: 1100 \n",
+   "answer": "1100",
+   "ok": true
+  },
+  {
+   "reply": "Here's how to solve the problem step-by-step:\n\n1. **Calculate the cost of plants per basket:**\n   * Petunias cost: 3 petunias * $3.00/petunia = $9.00\n   * Sweet potato vines cost: 2 vines * $2.50/vine = $5.00\n   * Total cost per basket: $9.00 + $5.00 = $14.00\n\n2. **Calculate the total cost for all baskets:**\n   * Total cost: $14.00/basket * 5 baskets = $70.00\n\nAnswer: 70.00 \n",
+   "answer": "70",
+   "ok": true
+  },
+  {
+   "reply": "Let's break this problem down step by step:\n\n1. **Define variables:**\n   * Let 'x' represent the measure of the smallest angle.\n   * The second angle is twice the smallest angle, so it measures 2x.\n   * The third angle is three times the smallest angle, so it measures 3x.\n\n2. **Set up an equation:**\n   * The sum of all angles in a triangle is 180 degrees.  Therefore: x + 2x + 3x = 180\n\n3. **Solve for x:**\n   * Combine like terms: 6x = 180\n   * Divide both sides by 6: x = 30\n\n4. **Find the measure of the largest angle:**\n   * The largest angle is 3 times the smallest angle, so it measures 3 * 30 = 90 degrees.\n\n\nAnswer: 90 \n",
+   "answer": "90",
+   "ok": true
+  },
+  {
+   "reply": "1. **Find out how much Sophia gave Jack:** \n   Sophia gave Jack (1/5) * $100 = $20.\n\n2. **Add the amount Sophia gave to Jack's original amount:**\n   Jack now has $100 + $20 = $120.\n\nAnswer: 120 \n",
+   "answer": "120",
+   "ok": true
+  },
+  {
+   "reply": "Here's how to solve the problem step-by-step:\n\n1. **Calculate the number of questions Audrey got right on the first test:** 70 questions * 60% = 42 questions\n\n2. **Calculate the total number of questions Audrey needs to answer correctly:** To get 70% on both tests combined, she needs 70% * (70 + 40) = 70% * 110 = 77 questions correct.\n\n3. **Calculate how many questions Audrey needs to get right on the second test:** 77 questions needed - 42 questions correct on the first test = 35 questions needed correct on the second test.\n\n\nAnswer: 35 \n",
+   "answer": "35",
+   "ok": true
+  },
+  {
+   "reply": "1. **Find the average enrollment at Butler High School:**\n   * Multiply Norman High School's enrollment by 3/4: 4000 students * (3/4) = 3000 students\n\n2. **Find the difference in enrollment:**\n   * Subtract Butler High School's enrollment from Norman High School's enrollment: 4000 students - 3000 students = 1000 students\n\nAnswer: 1000 \n",
+   "answer": "1000",
+   "ok": true
+  },
+  {
+   "reply": "1. **Find the total number of oranges:** 34 oranges + 22 oranges = 56 oranges\n2. **Find the total number of people:** Sitti and Juris + 6 friends = 8 people\n3. **Divide the total oranges by the number of people:** 56 oranges / 8 people = 7 oranges/person\n\nAnswer: 7 \n",
+   "answer": "7",
+   "ok": true
+  },
+  {
+   "reply": "1. **Find the number of cards the brother has:** The brother has 5 - 3 = 2 cards.\n\n2. **Find the total number of cards:** Together they have 5 + 2 = 7 cards.\n\nAnswer: 7 \n",
+   "answer": "7",
+   "ok": true
+  },
+  {
+   "reply": "1. **Calculate the total treats needed:** 5 people * 2 treats/person = 10 treats\n\n2. **Let 'c' represent the number of cupcakes:**  The number of brownies is 3c - 2.\n\n3. **Set up an equation:** c + (3c - 2) = 10\n\n4. **Solve for 'c':**\n   * 4c - 2 = 10\n   * 4c = 12\n   * c = 3\n\nAnswer: 3 \n",
+   "answer": "3",
+   "ok": true
+  },
+  {
+   "reply": "Here's how to solve the problem step-by-step:\n\n1. **Calculate the cost of the peaches:** 6 pounds * $2.00/pound = $12.00\n2. **Calculate the cost of the plums:** 8 pounds * $1.00/pound = $8.00\n3. **Calculate the cost of the apricots:** 6 pounds * $3.00/pound = $18.00\n4. **Add up the cost of all the fruit:** $12.00 + $8.00 + $18.00 = $38.00\n\nAnswer: 38 \n",
+   "answer": "38",
+   "ok": true
+  },
+  {
+   "reply": "Here's how to solve the problem step-by-step:\n\n1. **Maggie's spending:** Maggie spent 1/4 * $60 = $15.\n\n2. **Maggie's remaining money:** Maggie has $60 - $15 = $45 left.\n\n3. **Riza's spending:** Riza spent 1/3 * $60 = $20.\n\n4. **Riza's remaining money:** Riza has $60 - $20 = $40 left.\n\n5. **Total remaining money:** Together they have $45 + $40 = $85 left.\n\n\nAnswer: 85 \n",
+   "answer": "85",
+   "ok": true
+  },
+  {
+   "reply": "Here's how to solve the problem step-by-step:\n\n1. **Calculate the selling price of one device:** Linus sells each device for twice the original price, so he sells them for $20 * 2 = $40.\n\n2. **Calculate the profit per device:** His profit per device is the selling price minus the original price: $40 - $20 = $20.\n\n3. **Calculate the total profit from Monday's sales:** He bought 2 devices on Monday, so his profit from Monday is $20 * 2 = $40.\n\n4. **Calculate the total profit from Tuesday's sales:** He bought 4 devices on Tuesday, so his profit from Tuesday is $20 * 4 = $80.\n\n5. **Calculate the total profit:** His total profit is the sum of his Monday and Tuesday profits: $40 + $80 = $120.\n\n\nAnswer: 120 \n",
+   "answer": "120",
+   "ok": true
+  },
+  {
+   "reply": "Here's how to solve the problem step-by-step:\n\n1. **Days Josh works:** He's open 5 days a week (7 days - Sunday - Wednesday).\n\n2. **Cars serviced per week:** He services 3 cars/day * 5 days/week = 15 cars per week.\n\n3. **Weekly earnings:** He earns $4/car * 15 cars/week = $60 per week.\n\n4. **Earnings in two weeks:** He makes $60/week * 2 weeks = $120 in two weeks.\n\n\nAnswer: 120 \n",
+   "answer": "120",
+   "ok": true
+  },
+  {
+   "reply": "Here's how to solve the problem step-by-step:\n\n1. **Calculate the number of easy questions:** 60 questions * 40% = 24 easy questions\n\n2. **Calculate the number of average and difficult questions:** 60 questions - 24 questions = 36 questions\n\n3. **Calculate the number of average and difficult questions each:** 36 questions / 2 = 18 average and 18 difficult questions\n\n4. **Calculate the number of average and difficult questions Aries gets correct:** 18 questions * 50% = 9 questions\n\n5. **Calculate the total number of questions Aries gets correct:** 24 questions * 75% + 9 questions = 18 + 9 = 27 questions\n\nAnswer: 27 \n",
+   "answer": "36",
+   "ok": false
+  },
+  {
+   "reply": "1. **Jasper's blue paint:** Jasper has half as many tubes of blue paint as Ben, who has 4. So Jasper has 4 / 2 = 2 tubes of blue paint.\n\n2. **Jasper's yellow paint:** Jasper has three times as many tubes of yellow paint as Ben, who has 3. So Jasper has 3 * 3 = 9 tubes of yellow paint.\n\n3. **Total tubes for Jasper:** Jasper has 2 tubes of blue paint + 9 tubes of yellow paint = 11 tubes of paint.\n\nAnswer: 11 \n",
+   "answer": "11",
+   "ok": true
+  },
+  {
+   "reply": "Here's how to solve the problem step-by-step:\n\n1. **Calculate Peter's share:** Peter wants 1/4 of 12 kg, which is (1/4) * 12 kg = 3 kg.\n\n2. **Calculate Paul's share:** Paul wants 1/3 of 12 kg, which is (1/3) * 12 kg = 4 kg.\n\n3. **Calculate the total amount Pierre, Paul, and Jacques consumed:** Together they took 3 kg + 4 kg = 7 kg.\n\n4. **Calculate the amount remaining for James:**  James will have 12 kg - 7 kg = 5 kg left.\n\n\nAnswer: 5 \n",
+   "answer": "5",
+   "ok": true
+  },
+  {
+   "reply": "1. **Calculate the number of sandwiches:** 20 people / 4 people per sandwich = 5 sandwiches\n\n2. **Calculate the total meat needed:** 5 sandwiches * 1 pound of meat per sandwich = 5 pounds of meat\n\n3. **Calculate the total cheese needed:** 5 sandwiches * 1 pound of cheese per sandwich = 5 pounds of cheese\n\n4. **Calculate the cost of the meat:** 5 pounds of meat * $7.00 per pound = $35.00\n\n5. **Calculate the cost of the cheese:** 5 pounds of cheese * $3.00 per pound = $15.00\n\n6. **Calculate the total cost:** $35.00 + $15.00 = $50.00\n\nAnswer: 50.00 \n",
+   "answer": "50",
+   "ok": true
+  },
+  {
+   "reply": "Let's break this problem down:\n\n1. **Define variables:**\n   * Let 'x' represent the number of minutes Donovan spent cooking.\n   * Betsy's cooking time is 'x + 18' minutes.\n\n2. **Set up an equation:**\n   * The total cooking time is 98 minutes, so: x + (x + 18) = 98\n\n3. **Solve for x:**\n   * Combine like terms: 2x + 18 = 98\n   * Subtract 18 from both sides: 2x = 80\n   * Divide both sides by 2: x = 40\n\n4. **Find Betsy's cooking time:**\n   * Betsy's time is x + 18 = 40 + 18 = 58 minutes.\n\n\nAnswer: 58 \n",
+   "answer": "58",
+   "ok": true
+  },
+  {
+   "reply": "Here's the solution step-by-step:\n\n* **Second and third sides:** Each take 5 minutes * 2 = 10 minutes.\n* **Total time for second and third sides:** 10 minutes + 10 minutes = 20 minutes.\n* **Last two sides:** Each take 5 minutes / 2 = 2.5 minutes.\n* **Total time for last two sides:** 2.5 minutes + 2.5 minutes = 5 minutes.\n* **Total time to solve the Rubik's Cube:** 5 minutes + 20 minutes + 5 minutes = 30 minutes.\n\n\nAnswer: 30 \n",
+   "answer": "30",
+   "ok": true
+  },
+  {
+   "reply": "Here's how to solve the problem step-by-step:\n\n1. **Identify non-food items:**  Eggs, light bulbs, cups, and roach traps are non-food items.\n\n2. **Calculate the tax on non-food items:**\n   * Total cost of non-food items: $3 + $3 + $3 + $4 = $13\n   * Tax amount: $13 * 0.10 = $1.30\n\n3. **Calculate the total cost of non-food items with tax:** $13 + $1.30 = $14.30\n\n4. **Calculate the total cost of everything:** $2 (milk) + $14.30 (non-food items) = $16.30\n\n\nAnswer: 16.30 \n",
+   "answer": "16",
+   "ok": false
+  },
+  {
+   "reply": "1. **Find the total number of seashells:** 214 + 432 + 86 = 732 seashells\n2. **Subtract the cracked seashells:** 732 - 67 = 665 seashells\n\nAnswer: 665 \n",
+   "answer": "665",
+   "ok": true
+  },
+  {
+   "reply": "Here's how to solve the problem step-by-step:\n\n1. **Initial dogs:** James starts with 4 dogs.\n2. **New dogs:** 8 more dogs arrive, making a total of 4 + 8 = 12 dogs.\n3. **Toys needed after first purchase:** James needs 12 toys.\n4. **Dogs after second visit:** There are twice as many dogs as when James left, meaning there are 12 * 2 = 24 dogs.\n5. **Toys needed after second purchase:** James needs 24 toys.\n6. **Dogs after third visit:** 3 dogs leave, leaving 24 - 3 = 21 dogs.\n7. **Toys needed after third visit:** James needs 21 toys.\n\n\nAnswer: 21 \n",
+   "answer": "33",
+   "ok": false
+  },
+  {
+   "reply": "1. **Find the number of spots on a mamba:** A cobra has twice as many spots as a mamba, so a mamba has 70 spots / 2 = 35 spots.\n\n2. **Calculate the total spots on all cobras:** There are 40 cobras with 70 spots each, so they have a total of 40 * 70 = 2800 spots.\n\n3. **Calculate the total spots on all mambas:** There are 60 mambas with 35 spots each, so they have a total of 60 * 35 = 2100 spots.\n\n4. **Calculate the total spots on all snakes:** Together, all the snakes have 2800 + 2100 = 4900 spots.\n\n5. **Calculate half the total spots:** Half the total number of spots is 4900 / 2 = 2450.\n\nAnswer: 2450 \n",
+   "answer": "2450",
+   "ok": true
+  },
+  {
+   "reply": "1. **Calculate the cost to repave Monica's street:** 150 meters * $194/meter = $29,100\n\n2. **Calculate the cost to repave Lewis' street:** 490 meters * $194/meter = $95,060\n\n3. **Find the difference in cost:** $95,060 - $29,100 = $65,960\n\n\nAnswer: 65960 \n",
+   "answer": "65960",
+   "ok": true
+  },
+  {
+   "reply": "Here's how to solve the problem step-by-step:\n\n1. **Calculate the total revenue:** 10 cars * $25,000/car = $250,000\n\n2. **Calculate the total cost of the cars:** $250,000 * 30% = $75,000\n\n3. **Calculate the total profit:** $250,000 - $75,000 = $175,000\n\n4. **Calculate James' commission:** $175,000 * 10% = $17,500\n\n\nAnswer: 17500 \n",
+   "answer": "17500",
+   "ok": true
+  },
+  {
+   "reply": "1. **Volleyball players:** Twice the number of tennis players is 6 * 2 = 12 students.\n2. **Total tennis and volleyball players:**  6 + 12 = 18 students.\n3. **Total students:** 18 + 16 + 22 = 56 students. \n\nAnswer: 56 \n",
+   "answer": "56",
+   "ok": true
+  },
+  {
+   "reply": "Here's how to solve the problem step-by-step:\n\n1. **Total lessons:** 4 teachers * 2 lessons/teacher = 8 lessons\n2. **Total cleanings per day:** 8 lessons * 3 cleanings/lesson = 24 cleanings\n\nAnswer: 24 \n",
+   "answer": "24",
+   "ok": true
+  },
+  {
+   "reply": "1. **Start with Raymond's initial amount:** $21\n2. **Add his savings:** $21 + $11 = $32\n3. **Subtract the cost of the comic book:** $32 - $5 = $27\n4. **Subtract the cost of the puzzle:** $27 - $19 = $8\n\nAnswer: 8 \n",
+   "answer": "8",
+   "ok": true
+  },
+  {
+   "reply": "1. **Calculate the total marbles in the boxes:** 5 boxes * 50 marbles/box = 250 marbles\n2. **Add the marbles from her friend:** 250 marbles + 20 marbles = 270 marbles\n\nAnswer: 270 \n",
+   "answer": "270",
+   "ok": true
+  },
+  {
+   "reply": "Here's how to solve the problem step-by-step:\n\n1. **Calculate Rissa's starting amount:** Rissa was given thrice as much as Ronnie, who received $5. So Rissa received 3 * $5 = $15.\n\n2. **Determine the amount given to their sister:** Let 'x' be the amount of money each gave to their sister.\n\n3. **Set up an equation for Rissa's remaining money:** Rissa started with $15 and gave away 'x'. She is left with 4/5 of her money, which can be represented as (4/5) * $15 = $12.  This means $12 = $15 - x\n\n4. **Solve for x:**  Subtract $15 from both sides of the equation: - $3 = -x.  Multiply both sides by -1: x = $3.\n\n5. **Calculate Ronnie's remaining money:** Ronnie started with $5 and gave away $3, leaving him with $5 - $3 = $2.\n\n\nAnswer: 2 \n",
+   "answer": "2",
+   "ok": true
+  },
+  {
+   "reply": "Here's how to solve the problem step-by-step:\n\n**1. Calculate the days needed for large-sized scenes:**\n\n* Days for large scenes = Total large scenes / Scenes per day\n* Days for large scenes = 45 / 5 = 9 days\n\n**2. Calculate the days needed for medium-sized scenes:**\n\n* Days for medium scenes = Total medium scenes / Scenes per day\n* Days for medium scenes = 36 / 6 = 6 days\n\n**3. Calculate the days needed for small-sized scenes:**\n\n* Days for small scenes = Total small scenes / Scenes per day\n* Days for small scenes = 49 / 7 = 7 days\n\n**4. Calculate the total number of days:**\n\n* Total days = Days for large scenes + Days for medium scenes + Days for small scenes\n* Total days = 9 + 6 + 7 = 22 days\n\n\nAnswer: 22 \n",
+   "answer": "22",
+   "ok": true
+  },
+  {
+   "reply": "1. **Calculate the total number of days:** March has 31 days, and April has 19 days, for a total of 31 + 19 = 50 days.\n\n2. **Calculate the number of days off:** Billy takes 20% of the days off, so he takes 50 * 0.20 = 10 days off.\n\n3. **Calculate the number of days working:** Billy works on 50 - 10 = 40 days.\n\n4. **Calculate the total hours worked:** He works 3 hours per day for 40 days, for a total of 3 * 40 = 120 hours.\n\n5. **Calculate the total number of people helped:** He helps 2 people per hour for 120 hours, so he helps 2 * 120 = 240 people.\n\n\nAnswer: 240 \n",
+   "answer": "240",
+   "ok": true
+  },
+  {
+   "reply": "Let's break this problem down step by step:\n\n1. **Define variables:**\n   * Let 'x' represent the number of large stuffed animals sold.\n   * Since she sold twice as many small stuffed animals as large ones, she sold 2x small stuffed animals.\n\n2. **Set up the equations:**\n   * The price of a large stuffed animal is 3 * $4 = $12.\n   * Total earnings from small stuffed animals: 2x * $4 = $8x\n   * Total earnings from large stuffed animals: x * $12 = $12x\n   * Total earnings: $8x + $12x = $120\n\n3. **Solve for x:**\n   * Combine like terms: $20x = $120\n   * Divide both sides by $20: x = 6\n\n4. **Find the number of small stuffed animals:**\n   * She sold 2x small stuffed animals, so she sold 2 * 6 = 12 small stuffed animals.\n\n\nAnswer: 12 \n",
+   "answer": "12",
+   "ok": true
+  },
+  {
+   "reply": "Here's how to solve the problem step-by-step:\n\n* **Week 2 production:** Boris produces half as much in week 2 as week 1, so he produces 8,000 / 2 = 4,000 bars.\n* **Week 3 production:** Boris produces three times as much in week 3 as week 1, so he produces 8,000 * 3 = 24,000 bars.\n* **Total production for weeks 1-3:** Boris produces a total of 8,000 + 4,000 + 24,000 = 36,000 bars.\n* **Week 4 production:** To reach his monthly goal of 50,000 bars, Boris needs to produce 50,000 - 36,000 = 14,000 bars in week 4.\n\n\nAnswer: 14,000 \n",
+   "answer": "14000",
+   "ok": true
+  },
+  {
+   "reply": "Here's how to solve the problem step-by-step:\n\n1. **Calculate monthly fuel cost:** James spends twice the hanger rental cost on fuel, so he spends $5000 * 2 = $10,000 per month on fuel.\n\n2. **Calculate total monthly maintenance cost:** The total monthly cost of maintaining the plane is the hanger rental plus the fuel cost: $5000 + $10,000 = $15,000.\n\n3. **Calculate yearly maintenance cost:** Over a year, the maintenance cost is $15,000 * 12 months = $180,000.\n\n4. **Calculate total cost for the first year:**  Add the initial purchase price and the yearly maintenance cost: $150,000 + $180,000 = $330,000.\n\n\nAnswer: 330000 \n",
+   "answer": "330000",
+   "ok": true
+  },
+  {
+   "reply": "Here's how to solve the problem step-by-step:\n\n1. **Calculate the total vehicles from the first day:** 2 containers * 5 vehicles/container = 10 vehicles\n\n2. **Calculate the number of vehicles imported on the second day:** 30 total vehicles - 10 vehicles (from day 1) = 20 vehicles\n\n3. **Calculate the number of containers imported on the second day:** 20 vehicles / 5 vehicles/container = 4 containers\n\n\nAnswer: 4 \n",
+   "answer": "4",
+   "ok": true
+  },
+  {
+   "reply": "1. **Retirement Savings:** Greta saves 50% of $2400.00, which is (0.50) * $2400.00 = $1200.00\n\n2. **Car Payment:** She spends 20% of $2400.00 on her car payment, which is (0.20) * $2400.00 = $480.00\n\n3. **Total Spending:** Greta spends a total of $1200.00 + $480.00 = $1680.00\n\n4. **Money Left:** She has $2400.00 - $1680.00 = $720.00 left to spend.\n\nAnswer: 720.00 \n",
+   "answer": "720",
+   "ok": true
+  },
+  {
+   "reply": "Here's how to solve the problem step-by-step:\n\n1. **Calculate the total time Vince worked:**\n   - From 8:00 AM to 11:00 PM is 15 hours.\n\n2. **Convert hours to minutes:**\n   - 15 hours * 60 minutes/hour = 900 minutes\n\n3. **Determine the number of 15-minute intervals:**\n   - 900 minutes / 15 minutes/interval = 60 intervals\n\n4. **Calculate the total number of reports stapled:**\n   - 60 intervals * 30 reports/interval = 1800 reports\n\n\nAnswer: 1800 \n",
+   "answer": "360",
+   "ok": false
+  },
+  {
+   "reply": "Here's how to solve the problem step-by-step:\n\n1. **Calculate total games played:** Ara played 40 games/year * 4 years = 160 games.\n\n2. **Calculate total points scored:** Ara scored 21 points/game * 160 games = 3360 points.\n\n\nAnswer: 3360 \n",
+   "answer": "3360",
+   "ok": true
+  },
+  {
+   "reply": "1. **Calculate the potato salad needed for the children:** Each child eats half as much as an adult, so they eat 10 lbs / 2 = 5 lbs of potato salad.\n\n2. **Calculate the total potato salad needed for the children:**  5 children * 5 lbs/child = 25 lbs of potato salad.\n\n3. **Calculate the total potato salad needed for the adults:** 20 adults * 10 lbs/adult = 200 lbs of potato salad.\n\n4. **Calculate the total potato salad needed:** 200 lbs + 25 lbs = 225 lbs of potato salad.\n\n\nAnswer: 225 \n",
+   "answer": "225",
+   "ok": true
+  },
+  {
+   "reply": "1. **Find the number who like music:**\n   - Twice the number who like basketball is 5 * 2 = 10 students.\n\n2. **Find the total number who like video games or music:**\n   -  Subtract the number who like baking and basketball from the total class size: 50 - 10 - 5 = 35 students.\n\n3. **Find the number who like video games:**\n   - Subtract the number who like music from the total who like video games or music: 35 - 10 = 25 students.\n\n\nAnswer: 25 \n",
+   "answer": "25",
+   "ok": true
+  },
+  {
+   "reply": "1. **Calculate the perimeter:** \n   Perimeter = 2 * (length + width)\n   Perimeter = 2 * (15 feet + 10 feet)\n   Perimeter = 2 * 25 feet\n   Perimeter = 50 feet\n\n2. **Calculate the total number of slats:**\n   Number of slats = Perimeter * slats per foot\n   Number of slats = 50 feet * 2 slats/foot\n   Number of slats = 100 slats\n\nAnswer: 100 \n",
+   "answer": "100",
+   "ok": true
+  },
+  {
+   "reply": "Here's how to solve the problem step-by-step:\n\n1. **Calculate the cost of half a dozen plates:**\n   * Half a dozen plates is 6 plates.\n   * Cost of half a dozen plates = 6 plates * $6000/plate = $36000\n\n2. **Calculate the cost of twenty dozen cups:**\n   * Twenty dozen cups is 20 * 12 = 240 cups.\n   * Cost of twenty dozen cups = $36000 - $1200 = $34800\n\n3. **Calculate the cost of each cup:**\n   * Cost per cup = $34800 / 240 cups = $145/cup\n\n\nAnswer: 145 \n",
+   "answer": "145",
+   "ok": true
+  },
+  {
+   "reply": "1. **Find the number of cookies Celinda baked:** Celinda baked twice as many cookies as Greta, who baked 30. So Celinda baked 2 * 30 = 60 cookies.\n\n2. **Find the total number of cookies:** Together, they baked 30 + 60 = 90 cookies.\n\n3. **Find the number of cookies left after eating some:** They ate 10 cookies, leaving 90 - 10 = 80 cookies.\n\nAnswer: 80 \n",
+   "answer": "80",
+   "ok": true
+  },
+  {
+   "reply": "Here's how to solve the problem step-by-step:\n\n1. **Calculate the number of unripe oranges:** 25 oranges * 20% = 5 unripe oranges\n\n2. **Calculate the total number of bad oranges:** 1 bad orange + 5 unripe oranges + 2 sour oranges = 8 bad oranges\n\n3. **Calculate the number of good oranges:** 25 total oranges - 8 bad oranges = 17 good oranges\n\n\nAnswer: 17 \n",
+   "answer": "17",
+   "ok": true
+  },
+  {
+   "reply": "Here's how to solve the problem step-by-step:\n\n**Step 1: Calculate questions completed on the first test**\n\n* Mark completed 5 questions per hour for 8 hours: 5 questions/hour * 8 hours = 40 questions\n\n**Step 2: Calculate questions left incomplete on the first test**\n\n*  Subtract the completed questions from the total questions: 75 questions - 40 questions = 35 questions\n\n**Step 3: Calculate questions completed on the second test**\n\n* Mark completed 5 questions per hour for 6 hours: 5 questions/hour * 6 hours = 30 questions\n\n**Step 4: Calculate questions left incomplete on the second test**\n\n* Subtract the completed questions from the total questions: 100 questions - 30 questions = 70 questions\n\n**Step 5: Calculate the total number of questions left incomplete**\n\n* Add the incomplete questions from both tests: 35 questions + 70 questions = 105 questions\n\n\nAnswer: 105 \n",
+   "answer": "105",
+   "ok": true
+  },
+  {
+   "reply": "Here's how to solve the problem step-by-step:\n\n1. **Calculate the total number of movies Deepa saw:** 9 movies * 3 viewings = 27 viewings\n\n2. **Divide the total spent by the number of viewings:** $216 / 27 viewings = $8 per ticket\n\nAnswer: 8 \n",
+   "answer": "8",
+   "ok": true
+  },
+  {
+   "reply": "1. **Find the total number of glue sticks needed:** 27 students * 2 glue sticks/student = 54 glue sticks\n2. **Divide the total glue sticks by the number of glue sticks per pack:** 54 glue sticks / 8 glue sticks/pack = 6.75 packs\n3. **Round up to the nearest whole number:** Since Mr. Jackson can only buy whole packs, he'll need to buy 7 packs. \n\nAnswer: 7 \n",
+   "answer": "7",
+   "ok": true
+  },
+  {
+   "reply": "1. **Find the number of silver coins:** Gretchen has 30 fewer silver coins than gold coins, so she has 70 - 30 = 40 silver coins.\n\n2. **Calculate the total number of coins:** Gretchen has 70 gold coins + 40 silver coins = 110 coins in total.\n\nAnswer: 110 \n",
+   "answer": "110",
+   "ok": true
+  },
+  {
+   "reply": "1. **Find the number of semi-automatic cars:** \n   20 total cars - 12 automatic cars - 4 manual cars = 4 semi-automatic cars\n\n2. **Calculate the percentage of semi-automatic cars:**\n   (4 semi-automatic cars / 20 total cars) * 100% = 20%\n\nAnswer: 20 \n",
+   "answer": "20",
+   "ok": true
+  }
+ ]
+}

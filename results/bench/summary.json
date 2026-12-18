@@ -1,0 +1,68 @@
+[
+  {
+    "model": "qwen2.5:7b-instruct-q6_K",
+    "mmlu_acc": 0.718,
+    "gsm8k_acc": 0.908,
+    "decode_tps": 117.836305300918,
+    "prompt_tps": 1757.4035297636854,
+    "load_s": 3.9385039,
+    "size_gb": 6.254212578,
+    "seconds": 561.2215540409088,
+    "quiz_acc": 0.813
+  },
+  {
+    "model": "qwen2.5:7b-instruct-q8_0",
+    "mmlu_acc": 0.716,
+    "gsm8k_acc": 0.908,
+    "decode_tps": 94.90031791485504,
+    "prompt_tps": 1542.3489646572375,
+    "load_s": 52.442002,
+    "size_gb": 8.098538978,
+    "seconds": 706.5239453315735,
+    "quiz_acc": 0.812
+  },
+  {
+    "model": "llama3.1:8b-instruct-q3_K_M",
+    "mmlu_acc": 0.636,
+    "gsm8k_acc": 0.836,
+    "decode_tps": 149.81333418788353,
+    "prompt_tps": 1200.2031112957577,
+    "load_s": 26.3500641,
+    "size_gb": 4.018937008,
+    "seconds": 399.0193967819214,
+    "quiz_acc": 0.736
+  },
+  {
+    "model": "llama3.1:8b-instruct-q4_K_M",
+    "mmlu_acc": 0.648,
+    "gsm8k_acc": 0.848,
+    "decode_tps": 130.58908212590669,
+    "prompt_tps": 1184.0247734414136,
+    "load_s": 30.0345773,
+    "size_gb": 4.920753328,
+    "seconds": 453.9403727054596,
+    "quiz_acc": 0.748
+  },
+  {
+    "model": "llama3.1:8b-instruct-q6_K",
+    "mmlu_acc": 0.662,
+    "gsm8k_acc": 0.888,
+    "decode_tps": 110.45832293208542,
+    "prompt_tps": 935.2517985611512,
+    "load_s": 39.6123298,
+    "size_gb": 6.596025518,
+    "seconds": 547.1867001056671,
+    "quiz_acc": 0.775
+  },
+  {
+    "model": "llama3.1:8b-instruct-q8_0",
+    "mmlu_acc": 0.658,
+    "gsm8k_acc": 0.884,
+    "decode_tps": 90.97541839055233,
+    "prompt_tps": 879.8646362098139,
+    "load_s": 50.6738752,
+    "size_gb": 8.540789934,
+    "seconds": 630.4296848773956,
+    "quiz_acc": 0.771
+  }
+]

@@ -28,14 +28,32 @@ def _rocm_friendly_env() -> None:
     os.environ.setdefault("USE_HUB_KERNELS", "NO")
 
 
+def _quiet_libraries() -> None:
+    """Hide library chatter (progress bars, symlink and deprecation warnings): only the result shows."""
+    import warnings
+
+    os.environ.setdefault("HF_HUB_DISABLE_PROGRESS_BARS", "1")
+    os.environ.setdefault("HF_HUB_DISABLE_SYMLINKS_WARNING", "1")
+    os.environ.setdefault("TRANSFORMERS_VERBOSITY", "error")
+    os.environ.setdefault("DIFFUSERS_VERBOSITY", "error")
+    os.environ.setdefault("MIOPEN_LOG_LEVEL", "1")  # ROCm: no workspace warnings
+    for module in ("diffusers", "transformers", "huggingface_hub", "torch"):
+        warnings.filterwarnings("ignore", category=FutureWarning, module=module)
+        warnings.filterwarnings("ignore", category=UserWarning, module=module)
+
+
 class Generator:
     """Loads SD-Turbo once, then makes images. One step, no guidance: that is how SD-Turbo is trained."""
 
     def __init__(self, model_id: str = MODEL_ID, device: str | None = None):
         _rocm_friendly_env()
+        _quiet_libraries()
         try:
             import torch
             from diffusers import AutoPipelineForText2Image
+            from diffusers.utils import logging as diffusers_logging
+
+            diffusers_logging.disable_progress_bar()
         except ImportError as err:  # pragma: no cover - depends on the environment
             raise ImageError(
                 "q img needs PyTorch and Diffusers: pip install 'q-local[img]' "
