@@ -53,9 +53,7 @@ def main() -> None:
     (ROOT / "results" / "bench_summary.json").write_text(json.dumps(summary, indent=2))
     print()
     for fam, p in pairs.items():
-        print(
-            f"{fam}: Q4_K_M keeps {p['acc_kept']:.1%} of Q8_0 accuracy at {p['speedup']:.2f}x speed"
-        )
+        print(f"{fam}: Q4_K_M keeps {p['acc_kept']:.1%} of Q8_0 accuracy at {p['speedup']:.2f}x speed")
     if pairs:
         print(
             f"mean over {len(pairs)} models: {summary['mean_acc_kept']:.1%} at {summary['mean_speedup']:.2f}x"

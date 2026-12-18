@@ -1,4 +1,4 @@
-# How Q works: 16 short lessons
+# How Q works: 18 short lessons
 
 Think of this as a course where the project is the textbook. Each lesson covers one piece of Q: **what** it is, **how** it works, **why** it is built that way, and then **Try it yourself**, small exercises to do on your PC with the code open. Most lessons end with **Say it in an interview**, a two-line answer you should be able to give without notes.
 
@@ -32,7 +32,8 @@ Lessons
 14. Searching a folder with BM25 (`search.py`, `commands/find.py`)
 15. Questions to a database: `q sql` and SQL-Sathi as a GGUF (`sql.py`)
 16. From q find to PaperPilot: hybrid search and a reranker
-17. What is not built yet
+17. Measuring quantization: q bench
+18. What is not built yet
 
 ---
 
@@ -506,6 +507,24 @@ Quantizing to a third of the size cost 1.6 points. The last row is the number to
 
 ---
 
-## 17. What is not built yet
+## 17. Measuring quantization: `q bench` (`bench.py`, `commands/bench.py`)
 
-From the guidebook, in order: Milestone 6 (`q bench`, your unique angle: speed vs accuracy across quantizations, measured on your PC), Milestone 7 (publish to PyPI). Built since: `q img` (13), `q find` (14), `q sql` (15). Every number on your resume must come from your own runs.
+**What:** the same model saved at different precisions. Q8_0 keeps about 8 bits per weight, Q4_K_M about 4.5, Q3_K_M about 3.5. Fewer bits means a smaller file and faster decoding, because decoding one token reads every weight from GPU memory once. The question is what it costs in answers.
+
+**How:** `run_model` unloads the model, loads it again (load time), times three 300-word replies one at a time (decode tokens/s = `eval_count / eval_duration` from Ollama), then asks 500 MMLU and 250 GSM8K questions four at a time at temperature 0. Letters and final numbers are parsed from the replies (`parse_letter`, `parse_number`) and every reply is saved, so any score can be checked by hand.
+
+**Measured (2026-12-18), 6 models x 4 quants:** Q4_K_M kept **99.2%** of Q8_0's quiz accuracy on average (97.0% to 101.1%) at **1.42x** the decode speed and 58% of the size. Q3_K_M broke Qwen2.5-3B on maths (GSM8K 87.6% to 57.2%) but barely touched Gemma 2 9B. Full table in the README.
+
+**What went wrong:** the first run died on Qwen2.5-3B at Q3_K_M: one reply repeated itself until Ollama stopped it with an error, and the error ended all 20 models. Now `_answer` counts an aborted reply as wrong and keeps going (a 404, a missing model, still stops the run). The JSON records how many replies were aborted. A benchmark that crashes on bad answers is measuring nothing about bad answers.
+
+**Why the speedup is 1.4x, not 2x:** halving the bits halves the bytes read per token, but each token also pays fixed costs (attention over the KV cache, kernel launches, sampling), and Q4_K_M needs extra work to unpack its blocks.
+
+**Try it yourself:** run `q bench llama3.2:3b-instruct-q4_K_M --limit 20` (a quick smoke test), then open its JSON and find a GSM8K reply that was marked wrong. Was the model wrong, or the parser?
+
+**Say it in an interview:** "I benchmarked 6 models at 4 quantization levels on my GPU. Q4_K_M kept 99% of Q8_0 accuracy at 1.4x the speed and 58% of the size, but Q3_K_M wrecked a 3B model on maths while 7-9B models barely noticed. So I default to Q4_K_M and test small models before going lower."
+
+---
+
+## 18. What is not built yet
+
+Milestones 1 to 7 of the guidebook are done, including `q bench` (17) and PyPI (`pipx install q-local`). Next ideas: `q find --rerank` (lesson 16), and a `q bench` chart. Every number on your resume must come from your own runs.
