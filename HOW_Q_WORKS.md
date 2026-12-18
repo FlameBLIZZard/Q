@@ -31,7 +31,8 @@ Lessons
 13. Images on your own GPU (`img.py`, `commands/img.py`)
 14. Searching a folder with BM25 (`search.py`, `commands/find.py`)
 15. Questions to a database: `q sql` and SQL-Sathi as a GGUF (`sql.py`)
-16. What is not built yet
+16. From q find to PaperPilot: hybrid search and a reranker
+17. What is not built yet
 
 ---
 
@@ -480,6 +481,31 @@ Quantizing to a third of the size cost 1.6 points. The last row is the number to
 
 ---
 
-## 16. What is not built yet
+## 16. From q find to PaperPilot: what hybrid search and a reranker buy (lesson from a sister project)
+
+**What:** PaperPilot (github.com/FlameBLIZZard/paperpilot) takes the BM25 idea from `q find` (lesson 14) and asks how much better search gets with embeddings and a reranker. Corpus: the 308-page SPPU Computer Engineering syllabus. Test: 100 questions, each labelled with the page that answers it; settings chosen on 40 separate validation questions.
+
+**Measured (2026-12-18), recall@5 = right page in the top 5:**
+
+| Retriever | recall@5 | ms per question (CPU) |
+|---|---|---|
+| BM25 on raw page text (baseline) | 84% | 1 |
+| Dense, bge-small-en-v1.5 | 80% | 21 |
+| Hybrid, BM25 + dense with reciprocal rank fusion | 80% | 11 |
+| **Hybrid + cross-encoder reranker (bge-reranker-base)** | **92%** | 3,149 |
+
+**Three things that surprised me:**
+
+1. **BM25 is a hard baseline.** On a syllabus full of exact course names and codes, keywords beat embeddings. Hybrid only helped once a reranker read the question and passage together.
+2. **The wrong reranker hurts.** `ms-marco-MiniLM-L-6-v2` (trained on web search) dropped validation recall@5 from 77.5% to 67.5%. A reranker is a model with its own training data, not a free upgrade.
+3. **Validation and test can disagree.** Adding the course name to each passage helped hybrid on validation (72.5% to 77.5%) but dropped plain BM25 on test (84% to 77%). With 100 questions, one question is one point; I kept the validation choice and reported both.
+
+**Try it yourself:** add `--rerank` to `q find`: take its top 30 passages and re-score them with a cross-encoder. Does it help on your own folder? (Ask before adding the dependency: sentence-transformers pulls in PyTorch.)
+
+**Say it in an interview:** "BM25 got 84% recall@5 on my syllabus test set, and embeddings alone did worse. A cross-encoder reranker over the hybrid top 30 took it to 92%, at 3 s per question on a CPU. I picked the reranker on a validation set, because the popular MS MARCO one made things worse on this data."
+
+---
+
+## 17. What is not built yet
 
 From the guidebook, in order: Milestone 6 (`q bench`, your unique angle: speed vs accuracy across quantizations, measured on your PC), Milestone 7 (publish to PyPI). Built since: `q img` (13), `q find` (14), `q sql` (15). Every number on your resume must come from your own runs.
