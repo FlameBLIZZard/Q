@@ -2,9 +2,19 @@
 
 A terminal assistant that chats with local LLMs through [Ollama](https://ollama.com). Everything runs on your own machine: no API keys, no data leaves your PC.
 
-> Status: early (v0.0.1). Streaming chat, one-shot questions about files, saved history, a tool-using agent, folder search, text-to-SQL and local image generation work. A quantization benchmark is on the roadmap below.
+> Status: v0.1.0, on PyPI. Streaming chat, one-shot questions about files, saved history, a tool-using agent, folder search, text-to-SQL, local image generation and a quantization benchmark work.
 >
-> New to the code? Read [HOW_Q_WORKS.md](HOW_Q_WORKS.md): 16 short lessons, one per piece.
+> New to the code? Read [HOW_Q_WORKS.md](HOW_Q_WORKS.md): 17 short lessons, one per piece.
+
+## Install
+
+You need Python 3.12+ and [Ollama](https://ollama.com).
+
+```bash
+pipx install q-local             # or: uv tool install q-local
+ollama pull llama3.2:3b
+q chat
+```
 
 ## Install (for development)
 

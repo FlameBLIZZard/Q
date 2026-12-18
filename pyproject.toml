@@ -1,6 +1,6 @@
 [project]
 name = "q-local"
-version = "0.0.1"
+version = "0.1.0"
 description = "Q: a terminal assistant that chats with local LLMs through Ollama, all on your own machine."
 readme = "README.md"
 license = "MIT"
