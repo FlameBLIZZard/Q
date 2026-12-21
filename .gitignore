@@ -10,3 +10,12 @@ chat.md
 .venv-gpu/
 bench/pull.log
 results/bench_smoke/
+
+# Secrets and local config (never commit)
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+.dev.vars
