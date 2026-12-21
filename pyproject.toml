@@ -1,17 +1,32 @@
 [project]
 name = "q-local"
-version = "0.1.0"
+version = "0.1.1"
 description = "Q: a terminal assistant that chats with local LLMs through Ollama, all on your own machine."
 readme = "README.md"
 license = "MIT"
 authors = [{ name = "Aditya Bhoite" }]
 requires-python = ">=3.12"
+keywords = ["llm", "ollama", "local-llm", "cli", "agent", "tool-calling", "rag", "text-to-sql", "stable-diffusion", "quantization"]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Environment :: Console",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3.12",
+    "Topic :: Scientific/Engineering :: Artificial Intelligence",
+]
 dependencies = [
     "ollama>=0.4",
     "httpx>=0.27",
     "typer>=0.12",
     "rich>=13",
 ]
+
+[project.urls]
+Homepage = "https://github.com/FlameBLIZZard/Q"
+Source = "https://github.com/FlameBLIZZard/Q"
+Issues = "https://github.com/FlameBLIZZard/Q/issues"
+Author = "https://portfolio.aditya-dev.com"
 
 [project.optional-dependencies]
 pdf = ["pypdf>=4"]

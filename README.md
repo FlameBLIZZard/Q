@@ -2,7 +2,7 @@
 
 A terminal assistant that chats with local LLMs through [Ollama](https://ollama.com). Everything runs on your own machine: no API keys, no data leaves your PC.
 
-> Status: v0.1.0, on PyPI. Streaming chat, one-shot questions about files, saved history, a tool-using agent, folder search, text-to-SQL, local image generation and a quantization benchmark work.
+> Status: v0.1.1, on PyPI. Streaming chat, one-shot questions about files, saved history, a tool-using agent, folder search, text-to-SQL, local image generation and a quantization benchmark work.
 >
 > New to the code? Read [HOW_Q_WORKS.md](HOW_Q_WORKS.md): 18 short lessons, one per piece.
 
